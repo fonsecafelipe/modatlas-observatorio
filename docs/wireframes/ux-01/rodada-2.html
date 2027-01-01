@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Felipe Fonseca -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UX-01 · Rodada 2: vistas com tema</title>
+<link rel="stylesheet" href="wireframe.css">
+<link rel="stylesheet" href="vistas.css">
+</head>
+<body data-tela="pc">
+<header class="prancha-topo">
+  <h1>UX-01 · Rodada 2</h1>
+  <i data-controles></i>
+  <a href="index.html">Rodada 1</a>
+  <p id="aviso" role="status"></p>
+</header>
+<main id="quadros"></main>
+<script type="module">
+import { iniciar } from './vistas.mjs';
+iniciar();
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "contract_version": "0.2.0",
+  "package_id": "usda-algodao",
+  "version": "1.0.0",
+  "history": {
+    "debut_reason": "Algodão de 2025/26, para o card de Aprender (#7)"
+  },
+  "state": "scientific",
+  "maintainers": {
+    "primary": "curadoria",
+    "backup": "apoio"
+  },
+  "cadence": "annual",
+  "first_review": "2027-08-31",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 88,
+      "records": null,
+      "sha256": "b7c2268ce1d1a8dafbaf0404330ec090bc62d1858e1325c60de6dab8162ea8dc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1837,
+      "records": null,
+      "sha256": "c4763c330d4283bf25f1cca4080e88e63388ca1c8bc3e707af7e2a4f4dad9d48"
+    },
+    {
+      "path": "entities.json",
+      "bytes": 6436,
+      "records": 67,
+      "sha256": "180d0f3f2068324ebceb945ccb6a745ea4f722498c66aa556ef0936ae5ca6839"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 346,
+      "records": 1,
+      "sha256": "aa7f5a274215e6fca7d08a8e4440e530bbfb97711e217c195d0941f9b505c4e0"
+    },
+    {
+      "path": "methods.json",
+      "bytes": 273,
+      "records": 1,
+      "sha256": "17f430c2fdeedfa4aa7f307100a06a8cdb06517b2b9db538b6f4933df15c4599"
+    },
+    {
+      "path": "observations.json",
+      "bytes": 42192,
+      "records": 77,
+      "sha256": "21ce0ee04cd3b9baf57f0248a9bce1c562a5439ec290db5d51217a65eeba02ea"
+    },
+    {
+      "path": "series.json",
+      "bytes": 2682,
+      "records": 2,
+      "sha256": "b6b34aec251c5863a4654b20993e84ce15449843d19ee6637d50de356d909365"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 655,
+      "records": 1,
+      "sha256": "580f691eef8f5aa24dab7c5fad7f8f68defca9cfb8ba5f14c49dbc50b29a28f9"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "release_id": "demo-b",
+  "contract_version": "0.1.0",
+  "converter_version": "0.1.0",
+  "registry_sha256": "83c521394f4bc6a80162a10eefe3dc057565212dd4795eb1894bcf7d63215324",
+  "rights_sha256": "c73141d5447cadfbef104280bedd7005d0bb6323cb7cd8da0319c926a4475502",
+  "packages": [
+    {
+      "package_id": "demo-celulose",
+      "version": "1.1.0",
+      "manifest_sha256": "0e7dbc3d88ff4919a2f1bc70e906692efd429b09723e71455d8f8cd39aec1303"
+    }
+  ]
+}

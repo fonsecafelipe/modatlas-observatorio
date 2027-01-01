@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ModAtlas 0.2.0 · sources",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "source_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "edition_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "product_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "publisher": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "role": {
+        "enum": [
+          "canonical",
+          "validator",
+          "national_detail",
+          "candidate",
+          "context"
+        ]
+      },
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://[^\\s|/]+"
+      },
+      "accessed_at": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      },
+      "locator": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "coverage": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "rights": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "component": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]*$"
+            },
+            "rights_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+            }
+          },
+          "required": [
+            "component",
+            "rights_id"
+          ]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      }
+    },
+    "required": [
+      "source_id",
+      "edition_id",
+      "product_id",
+      "publisher",
+      "role",
+      "url",
+      "accessed_at",
+      "locator",
+      "coverage",
+      "rights"
+    ]
+  },
+  "minItems": 1,
+  "uniqueItems": true
+}

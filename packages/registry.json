@@ -1,0 +1,32 @@
+[
+  {
+    "series_id": "eletricidade-geracao",
+    "package_id": "ember-eletricidade",
+    "indicator_id": "electricity_generation",
+    "definition_version": "1.0.0"
+  },
+  {
+    "series_id": "eletricidade-intensidade-carbono",
+    "package_id": "ember-eletricidade",
+    "indicator_id": "electricity_carbon_intensity",
+    "definition_version": "1.0.0"
+  },
+  {
+    "series_id": "eletricidade-renovaveis",
+    "package_id": "ember-eletricidade",
+    "indicator_id": "renewable_share_electricity",
+    "definition_version": "1.0.0"
+  },
+  {
+    "series_id": "algodao-producao",
+    "package_id": "usda-algodao",
+    "indicator_id": "cotton_lint_production",
+    "definition_version": "1.0.0"
+  },
+  {
+    "series_id": "algodao-mill-use",
+    "package_id": "usda-algodao",
+    "indicator_id": "cotton_domestic_use",
+    "definition_version": "1.0.0"
+  }
+]

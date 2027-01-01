@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "territory",
+    "id": "XAA",
+    "name": "Território fictício A",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "XAB",
+    "name": "Território fictício B",
+    "mappable": false
+  },
+  {
+    "kind": "territory",
+    "id": "XAC",
+    "name": "Território fictício C",
+    "mappable": true
+  }
+]

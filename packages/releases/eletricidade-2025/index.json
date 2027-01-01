@@ -1,0 +1,16 @@
+{
+  "release_id": "eletricidade-2025",
+  "contract_version": "0.3.0",
+  "converter_version": "0.1.0",
+  "date": "2026-12-24",
+  "registry_sha256": "98fcc1b8a7c0a75b309b3ff6f5baf9ec2f81934eeacffad28dbd268fd3142e31",
+  "rights_sha256": "8515eaf41092fe4f6c5fd4388f55bd21b646297804534c1bd8e6e33edfcce741",
+  "selection_sha256": "75eda88682c35a403dc9770254d9ffea9f4afe006171e1c5dca7791ae3aa6d39",
+  "packages": [
+    {
+      "package_id": "ember-eletricidade",
+      "version": "1.0.0",
+      "manifest_sha256": "fb8912a5ea4b2af16770afb63ecd24a0c8daa5b3e8d6a190f74e557270d46f4c"
+    }
+  ]
+}

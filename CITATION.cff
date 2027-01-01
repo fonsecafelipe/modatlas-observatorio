@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite o software e identifique separadamente a configuração consultada e as fontes dos dados."
+title: "ModAtlas: observatório para ensino e pesquisa em Moda"
+type: software
+authors:
+  - family-names: "Fonseca"
+    given-names: "Felipe"
+    orcid: "https://orcid.org/0000-0003-2130-9739"
+repository-code: "https://github.com/fonsecafelipe/modatlas-observatorio"
+url: "https://modatlas.duckdns.org/"
+abstract: "Observatório para ensino e pesquisa em Moda. No mapa, cada pessoa monta a própria vista para investigar relações materiais, energéticas, territoriais e comerciais da produção têxtil."
+keywords:
+  - "moda"
+  - "produção têxtil"
+  - "mapas"
+  - "visualização de dados"
+  - "ensino"
+  - "pesquisa"
+version: "1.0.0"
+date-released: 2027-01-01
+doi: 10.5281/zenodo.25842007
+license: AGPL-3.0-only

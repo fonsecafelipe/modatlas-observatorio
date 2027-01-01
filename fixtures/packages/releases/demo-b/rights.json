@@ -1,0 +1,34 @@
+[
+  {
+    "id": "demo-alfa",
+    "source_id": "alfa",
+    "edition_id": "ed-a",
+    "component": "values",
+    "estado": "pending_review",
+    "license_id": null,
+    "license_url": null,
+    "verified_at": null,
+    "redistribution_allowed": null,
+    "commercial_use_allowed": null,
+    "derivatives_allowed": null,
+    "attribution_required": null,
+    "evidence_url": null,
+    "notes": "Exercício fictício sem autorização de distribuição científica"
+  },
+  {
+    "id": "demo-beta",
+    "source_id": "beta",
+    "edition_id": "ed-a",
+    "component": "values",
+    "estado": "pending_review",
+    "license_id": null,
+    "license_url": null,
+    "verified_at": null,
+    "redistribution_allowed": null,
+    "commercial_use_allowed": null,
+    "derivatives_allowed": null,
+    "attribution_required": null,
+    "evidence_url": null,
+    "notes": "Exercício fictício sem autorização de distribuição científica"
+  }
+]

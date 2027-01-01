@@ -1,0 +1,31 @@
+[
+  {
+    "series_id": "demo-polpa",
+    "theme_id": "celulose-dissolvente",
+    "indicator_id": "dissolving_wood_pulp_production",
+    "definition_version": "1.0.0",
+    "product": "Polpa fictícia",
+    "process": "Produção",
+    "unit": "t",
+    "basis": "Massa seca fictícia",
+    "universe": "Empresas fictícias cadastradas",
+    "frequency": "annual",
+    "calendar": "civil",
+    "dimensions": [
+      "grade",
+      "form"
+    ],
+    "operations": [
+      {
+        "operation": "table",
+        "allowed": true,
+        "reason": "Separar por fonte no ensaio interno"
+      },
+      {
+        "operation": "map",
+        "allowed": false,
+        "reason": "Sem recorte territorial validado"
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "release_id": "eletricidade-2025-algodao-2025-26",
+  "contract_version": "0.4.0",
+  "converter_version": "0.1.0",
+  "date": "2026-12-31",
+  "registry_sha256": "bcd9842400e3c470c1f60e4615a27f29868cc015df338f16bc6e5eec92b35659",
+  "rights_sha256": "37b430ae4937b875cab2876403d97a87166189b397a400d198acf0b1c3b9351b",
+  "selection_sha256": "91555d206e3a46919a5d6a7103f247e9dc91b10862f31f9e0f7ae51a2387794c",
+  "packages": [
+    {
+      "package_id": "ember-eletricidade",
+      "version": "1.0.0",
+      "manifest_sha256": "fb8912a5ea4b2af16770afb63ecd24a0c8daa5b3e8d6a190f74e557270d46f4c"
+    },
+    {
+      "package_id": "usda-algodao",
+      "version": "1.0.0",
+      "manifest_sha256": "cbd159715a5ffdfa50f9f4b072f628e682c4a9f81525be5016365c80bc3371e8"
+    }
+  ]
+}

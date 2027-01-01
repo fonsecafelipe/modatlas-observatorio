@@ -1,0 +1,212 @@
+/* SPDX-FileCopyrightText: 2026 Felipe Fonseca */
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Quadros da rodada 2. As variáveis sem valor aqui (--fundo, --t1…) são preenchidas por ../direcao-visual; sem elas, vale o cinza do wireframe. */
+.defs{position:absolute;width:0;height:0}
+.direcao>p{min-height:0!important}
+.mapa path{stroke:var(--borda,#999);stroke-width:.4}
+.mapa path[data-dado]{stroke:var(--borda2,#777)}
+.mapa .linhas,.mapa .realce{pointer-events:none}
+.mapa .realce{fill:none!important;stroke:var(--realce,#000);stroke-width:2.2}
+.controles{display:contents}
+.acoes{position:absolute;left:24px;top:20px;display:flex;gap:8px;z-index:2}
+.acoes button,.cartao button,.gav-acoes button,.etapa select{border:1px solid var(--g3);background:var(--fundo,#fff);border-radius:4px;padding:9px 14px}
+.acoes button:first-child{border:2px solid var(--g1);font-weight:700}
+.acoes button:disabled,.gav-acoes button:disabled{color:var(--apagado,#767676);border-color:var(--g4);cursor:not-allowed}
+.vista{z-index:2}.vista button[aria-pressed=true]{background:var(--g5);font-weight:600}
+.pilha{position:absolute;left:24px;bottom:56px;width:312px;display:grid;gap:8px;z-index:2}
+.cartao{background:var(--fundo,#fff);border:1px solid var(--g2);border-radius:6px;padding:11px 12px}
+.cartao h3{font-size:16px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.cartao h3 small{font-size:12px;font-weight:400;color:var(--g2);white-space:nowrap}
+.cartao p{font-size:13px;color:var(--tx2,#333)}
+.cartao .bt{display:flex;gap:5px;margin-top:8px}
+.cel .cartao .bt{flex-wrap:wrap}
+.cartao .bt button{padding:5px 7px;white-space:nowrap;font-size:13px;min-height:32px}
+.leg{margin-top:7px;font-size:12px;color:var(--tx2,#333);display:flex;gap:12px;align-items:flex-end}
+.leg svg{display:block}
+.leg span{display:block;margin-top:2px;white-space:nowrap}
+.leg .pontas{display:flex;justify-content:space-between}
+.analise{width:364px;flex:none;border-left:1px solid var(--g4);background:var(--fundo,#fff);overflow-y:auto;padding:16px 14px}
+.analise h3,.gaveta .corpo-g h3{font-size:16px;margin:0 0 2px}
+.analise section{margin-top:18px}
+.analise .cartao+.cartao{margin-top:8px}
+.nota{font-size:13px;color:var(--tx2,#444);margin-bottom:8px}
+.barra{display:grid;grid-template-columns:1fr auto;font-size:14px;padding:4px 0;gap:0 8px}
+.barra i{grid-column:1/-1;height:6px;background:var(--g3)}
+.tab-area{flex:1;min-height:0;overflow:auto;padding:76px 24px 16px;background:var(--fundo,#fff)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+caption{text-align:left;padding-bottom:8px;color:var(--tx2,#333)}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--g5);vertical-align:top}
+td.n,th.n{text-align:right}
+.lado{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;background:var(--fundo,#fff);padding-top:76px}
+.etapa+.etapa{border-left:1px solid var(--g4)}
+.acoes strong{align-self:center;font-size:20px;margin-left:8px}
+.etapa{background:var(--g6);display:flex;flex-direction:column;min-width:0;padding:14px 18px}
+.etapa header{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.etapa select{font:inherit;font-weight:700;max-width:100%}
+.etapa header span{font-size:13px;color:var(--tx2,#333)}
+.etapa .mapa{padding:6px 0}
+.etapa .leg{background:var(--fundo,#fff);border:1px solid var(--g4);border-radius:5px;padding:8px 12px;margin:0}
+.limite{flex:none;background:var(--fundo,#fff);border-top:1px solid var(--g4);padding:9px 24px;font-size:14px}
+.pc .mapa svg{height:auto;aspect-ratio:1000/520;max-height:100%}
+.pc .simples .mapa svg{height:100%;width:auto;max-width:100%}
+.cel .cab{flex:none}
+.cel .fonte{height:56px;line-height:1.3}
+.cel .tab-area{padding:0 14px 12px;height:270px;flex:none}
+.cel .lado{display:flex;flex-direction:column;padding:0;gap:0;flex:none}
+.cel .etapa{padding:8px 14px 6px;border-top:1px solid var(--g4)}
+.cel .etapa .mapa{height:174px;padding:2px}
+.cel .etapa .leg{padding:5px 10px}
+.cel .etapa header span{font-size:12px}
+.cel .etapa select{min-height:44px;padding:5px 8px}
+.cel .cartao .bt button,.gav-acoes button{min-height:44px;font-size:15px}
+.cel .cartao{margin-bottom:10px}
+.cel .leg svg{max-width:100%}
+.gaveta{transition:none}
+.gaveta .puxar{border:0;border-bottom:1px solid var(--g4);background:none;min-height:36px;font-size:14px;color:var(--g2)}
+.gaveta .corpo-g{flex:1;min-height:0;overflow-y:auto;padding:12px 14px}
+.gaveta .corpo-g.plano{padding:0;display:flex;flex-direction:column;overflow:hidden}
+.gav-acoes{display:grid;gap:8px}
+.intencao{grid-column:1/-1;font-weight:700}
+.prancha-topo select{font:inherit;padding:6px 10px;border:1px solid var(--g3);border-radius:4px;background:var(--fundo,#fff)}
+.marca{border:0;background:none;font-size:20px;font-weight:700;padding:6px 0}
+.cel .cab .marca{margin-right:auto;text-align:left}
+.cel .cab .marca.volta{font-size:16px;text-decoration:underline}
+.mapa path[data-iso]{cursor:pointer}
+.sitio{cursor:pointer;stroke:var(--pt,#000);stroke-width:2.5;fill:var(--fundo,#fff)}.sitio.prod{fill:var(--pt,#000)}.halo{fill:none;stroke:var(--pt,#000);stroke-width:1.4;stroke-dasharray:3 3}
+.faixa{position:absolute;z-index:4;top:78px;left:50%;transform:translateX(-50%);width:600px;background:var(--fundo,#fff);border:2px solid var(--g1);border-radius:6px;padding:13px 16px}
+.faixa div{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.faixa button,.tira button,.fichario button,.texto-amb button.sec{border:1px solid var(--g3);background:var(--fundo,#fff);border-radius:4px;padding:8px 13px}
+.cel .faixa{top:62px;left:10px;right:10px;width:auto;transform:none}
+.cel .faixa button,.cel .fichario button{min-height:44px}
+.tira{flex:none;display:flex;gap:10px;align-items:center;padding:7px 24px;border-bottom:1px solid var(--g4);background:var(--fundo,#fff)}
+.tira p{margin-right:auto;font-weight:700}
+.fichario{margin-bottom:18px}
+.fichario .tit-f{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:8px}
+.fichario h3{font-size:19px!important}
+.fichario h4{margin:12px 0 2px;font-size:15px}
+.fichario dl{margin:0;display:grid;grid-template-columns:96px 1fr;gap:4px 10px;font-size:14px}
+.fichario dt{color:var(--g2)}.fichario dd{margin:0}
+.fichario p{font-size:14px;margin-top:10px}
+.fichario details{margin-top:12px;font-size:14px}.fichario summary,.texto-amb summary{cursor:pointer;padding:6px 0}
+.fichario li{padding:4px 0;border-bottom:1px solid var(--g5);display:flex;justify-content:space-between;gap:8px}
+.texto-l{border:0;background:none;padding:0;text-decoration:underline;text-align:left}
+.cel .texto-l{min-height:32px}
+.busca-pais{width:300px;max-width:100%;border:1px solid var(--g2);border-radius:4px;padding:9px 11px;margin-bottom:12px;background:var(--fundo,#fff)}
+.texto-amb{flex:1;min-height:0;overflow-y:auto;position:relative;background:var(--fundo,#fff)}
+.miolo{max-width:1120px;margin:0 auto;padding:32px 24px 60px}
+.miolo h2{font-size:26px}.miolo>.abre{max-width:70ch;margin:6px 0 20px;color:var(--tx2,#333)}
+.pergunta{display:grid;grid-template-columns:400px 1fr;gap:12px 48px;padding:24px 0;border-top:1px solid var(--g3)}
+.pergunta h3{font-size:22px;line-height:1.25}
+.pergunta small{display:block;color:var(--g2);margin:8px 0 14px;font-size:14px}
+.pergunta p{max-width:68ch}
+.pergunta details{border-top:1px solid var(--g5);margin-top:8px}
+.pergunta li{padding:4px 0}
+.sobre{display:grid;grid-template-columns:250px 1fr;gap:56px}
+.indice{position:sticky;top:0;align-self:start;padding-top:32px}
+.indice button{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 12px}
+.indice [aria-current]{box-shadow:inset 3px 0 var(--g1)}
+.sobre section{padding:32px 0 28px;border-bottom:1px solid var(--g4);max-width:70ch;min-height:210px}
+.sobre section h2{font-size:22px;margin-bottom:8px}.sobre section ul{list-style:disc;padding-left:20px;color:var(--tx2,#333)}
+.cel .miolo{padding:18px 14px 30px}
+.cel .pergunta{grid-template-columns:1fr;gap:8px;padding:18px 0}.cel .pergunta h3{font-size:19px}
+.cel .pergunta summary{min-height:44px;padding-top:11px}
+.cel .sobre{display:block}.cel .indice{background:var(--fundo,#fff);padding:0 0 10px;z-index:1}.cel .indice select{font:inherit;width:100%;min-height:44px;padding:8px}
+.cel .texto-amb .ver,.cel .cab button,.cel [data-puxar]{min-height:44px}
+.cel .busca-pais{min-height:44px}
+.cel .halo{stroke-width:3;stroke-dasharray:7 6}
+
+/* Rodada 2: tamanhos críticos. As molduras são dimensões CSS exatas,
+   independentes da escala de apresentação da prancha. */
+body[data-formato=pc-compacto] .pc .tela{width:1024px;height:768px}
+body[data-formato=celular-compacto] .cel.direcao{width:min(320px,100%)}
+body[data-formato=celular-compacto] .prancha-topo .grupo{flex-wrap:wrap;max-width:100%}
+body[data-formato=celular-compacto] #quadros{grid-template-columns:minmax(0,320px)}
+body[data-formato=celular-compacto] .cel .tela{width:320px;height:700px}
+body[data-formato=pc-compacto] .pc .cab{gap:12px;padding:0 16px}
+body[data-formato=pc-compacto] .pc .cab nav button{padding:10px}
+body[data-formato=pc-compacto] .pc .corpo{min-width:0}
+body[data-formato=pc-compacto] .pc .palco{overflow:hidden}
+body[data-formato=pc-compacto] .pc .acoes,
+body[data-formato=pc-compacto] .pc .vista,
+body[data-formato=pc-compacto] .pc .inicio{position:static;transform:none;width:auto;flex:none;display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px;background:var(--fundo,#fff)}
+body[data-formato=pc-compacto] .pc .inicio{align-items:center;order:0}
+body[data-formato=pc-compacto] .pc .inicio .abrir{width:auto}
+body[data-formato=pc-compacto] .pc .inicio p{padding:4px}
+body[data-formato=pc-compacto] .pc .controles{order:0;flex:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;padding:8px 12px;background:var(--fundo,#fff);border-bottom:1px solid var(--g4)}
+body[data-formato=pc-compacto] .pc .controles>div{padding:0}
+body[data-formato=pc-compacto] .pc .acoes button,
+body[data-formato=pc-compacto] .pc .vista button{padding:6px 10px}
+body[data-formato=pc-compacto] .pc .faixa{position:static;transform:none;width:auto;margin:6px 12px;order:2;flex:none;padding:8px 12px}
+body[data-formato=pc-compacto] .pc .mapa,
+body[data-formato=pc-compacto] .pc .lado,
+body[data-formato=pc-compacto] .pc .tab-area{order:3;min-height:0}
+body[data-formato=pc-compacto] .pc .tab-area{padding:12px}
+body[data-formato=pc-compacto] .pc .lado{padding:0}
+body[data-formato=pc-compacto] .pc .etapa{padding:10px;min-height:0}
+body[data-formato=pc-compacto] .pc .etapa .mapa{order:0}
+body[data-formato=pc-compacto] .pc .etapa header{order:-1}
+body[data-formato=pc-compacto] .pc .etapa .leg{order:1;flex-wrap:wrap}
+body[data-formato=pc-compacto] .pc .pilha{position:static;order:4;width:auto;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px;flex:none;padding:8px 12px;background:var(--g6);max-height:42%;overflow:auto}
+body[data-formato=pc-compacto] .pc .pilha .cartao{padding:8px 12px}
+body[data-formato=pc-compacto] .pc .pilha .cartao:only-child{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:16px}
+body[data-formato=pc-compacto] .pc .pilha .cartao:only-child>*{grid-column:1}
+body[data-formato=pc-compacto] .pc .pilha .cartao:only-child .bt{grid-column:2;grid-row:1/span 4}
+body[data-formato=pc-compacto] .pc .cartao .bt{flex-wrap:wrap}
+body[data-formato=pc-compacto] .pc .cartao h3{flex-wrap:wrap}
+body[data-formato=pc-compacto] .pc .leg{flex-wrap:wrap;gap:8px}
+body[data-formato=pc-compacto] .pc .analise{width:300px;padding:12px;overflow-x:hidden}
+body[data-formato=pc-compacto] .pc .fichario dd{min-width:0;overflow-wrap:anywhere}
+body[data-formato=pc-compacto] .pc .painel{left:12px;top:12px;width:min(800px,calc(100% - 24px));height:calc(100% - 24px);grid-template-columns:minmax(0,1fr) minmax(0,44%);min-height:0}
+body[data-formato=pc-compacto] .pc .painel .topo{padding:10px}
+body[data-formato=pc-compacto] .pc .painel .previa{padding:12px;min-width:0}
+body[data-formato=pc-compacto] .pc .fonte{order:6;padding:8px 12px;gap:8px;flex-wrap:wrap}
+body[data-formato=pc-compacto] .pc .limite{order:5;padding:8px 12px}
+body[data-formato=pc-compacto] .pc .tira{padding:6px 12px;flex-wrap:wrap}
+body[data-formato=pc-compacto] .pc .tira p{font-size:13px;flex:1;min-width:120px}
+body[data-formato=pc-compacto] .pc .pergunta{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:16px 24px}
+body[data-formato=pc-compacto] .pc .sobre{grid-template-columns:220px minmax(0,1fr);gap:24px}
+
+/* Mobile estreito: sem gaveta sobre o mapa. O corpo tem duas áreas
+   verticais, cada qual rola internamente; a base permanece disponível. */
+body[data-formato=celular-compacto] .cel .demo{font-size:12px;padding:4px 8px}
+body[data-formato=celular-compacto] .cel .cab{padding:0 8px;gap:6px}
+body[data-formato=celular-compacto] .cel .cab .marca{min-width:0;font-size:18px}
+body[data-formato=celular-compacto] .cel .cab .marca.volta{font-size:15px;white-space:normal}
+body[data-formato=celular-compacto] .cel .cab .util{padding:6px 8px}
+body[data-formato=celular-compacto] .cel .base button{min-width:0;padding:8px 4px;min-height:44px}
+body[data-formato=celular-compacto] .cel .corpo{overflow:hidden}
+body[data-formato=celular-compacto] .cel .palco{flex:1 1 0;min-height:0;overflow-y:auto;overflow-x:hidden}
+body[data-formato=celular-compacto] .cel .vista{padding:6px 8px;gap:6px;flex-wrap:wrap;flex:none;justify-content:space-between}
+body[data-formato=celular-compacto] .cel .vista button{padding:6px 8px;font-size:14px;white-space:normal}
+body[data-formato=celular-compacto] .cel .mapa{height:170px;flex:none}
+body[data-formato=celular-compacto] .cel .mapa svg{width:100%;max-height:100%}
+body[data-formato=celular-compacto] .cel .fonte{height:auto;min-height:44px;flex-wrap:wrap;padding:5px 8px;gap:3px}
+body[data-formato=celular-compacto] .cel .gaveta{position:relative;top:auto!important;bottom:auto;flex:none;max-height:calc(100% - 72px);min-height:0}
+body[data-formato=celular-compacto] .cel .gaveta[data-gaveta=baixa]{height:82px}
+body[data-formato=celular-compacto] .cel .gaveta[data-gaveta=media]{height:274px}
+body[data-formato=celular-compacto] .cel .gaveta[data-gaveta=alta]{height:calc(100% - 72px)}
+body[data-formato=celular-compacto] .cel .gaveta .corpo-g{padding:8px}
+body[data-formato=celular-compacto] .cel .gaveta .corpo-g.plano{padding:0}
+body[data-formato=celular-compacto] .cel .gaveta .topo{padding:8px;gap:6px}
+body[data-formato=celular-compacto] .cel .cartao{padding:10px 8px}
+body[data-formato=celular-compacto] .cel .cartao h3{flex-wrap:wrap;gap:2px 6px;overflow-wrap:anywhere}
+body[data-formato=celular-compacto] .cel .cartao .bt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+body[data-formato=celular-compacto] .cel .cartao .bt button{white-space:normal;overflow-wrap:anywhere;min-width:0;min-height:44px;padding:5px 4px;font-size:14px}
+body[data-formato=celular-compacto] .cel .leg{flex-wrap:wrap;gap:8px}
+body[data-formato=celular-compacto] .cel .leg span{white-space:normal;overflow-wrap:anywhere}
+body[data-formato=celular-compacto] .cel .etapa{padding:8px}
+body[data-formato=celular-compacto] .cel .etapa .mapa{height:150px}
+body[data-formato=celular-compacto] .cel .etapa .leg{flex-wrap:wrap}
+body[data-formato=celular-compacto] .cel .tab-area{flex:none;height:auto;padding:8px;overflow:visible}
+body[data-formato=celular-compacto] .cel .palco:has(.tab-area) .vista{position:sticky;top:0;z-index:2;border-bottom:1px solid var(--g4)}
+body[data-formato=celular-compacto] .cel table{font-size:13px}
+body[data-formato=celular-compacto] .cel th,body[data-formato=celular-compacto] .cel td{padding:6px;overflow-wrap:break-word}
+body[data-formato=celular-compacto] .cel .faixa{position:static;transform:none;width:auto;margin:6px 8px;padding:10px;order:-1;flex:none}
+body[data-formato=celular-compacto] .cel .faixa div{display:grid;grid-template-columns:1fr}
+body[data-formato=celular-compacto] .cel .fichario dl{grid-template-columns:minmax(0,80px) minmax(0,1fr)}
+body[data-formato=celular-compacto] .cel .fichario dd{overflow-wrap:anywhere}
+body[data-formato=celular-compacto] .cel .miolo{padding:14px 10px 24px;overflow-wrap:anywhere}
+body[data-formato=celular-compacto] .cel .pergunta{min-width:0}
+body[data-formato=celular-compacto] .cel .pergunta .ver{width:100%}
+.p-linha{stroke:var(--linha,#000);stroke-width:1.6}.p-anel{stroke:var(--linha,#000);stroke-width:.9}
+.p-halo{stroke:var(--halo,none);stroke-width:3}.p-vazio{fill:var(--vazio,#fff)}.p-ponto{fill:var(--ponto,#000)}

@@ -1,0 +1,140 @@
+[
+  {
+    "series_id": "eletricidade-geracao",
+    "theme_id": "eletricidade",
+    "indicator_id": "electricity_generation",
+    "definition_version": "1.0.0",
+    "product": "Eletricidade",
+    "process": "geração bruta no ano",
+    "unit": "TWh",
+    "basis": "Soma de todas as fontes no país, sem a eletricidade importada",
+    "universe": "Países e economias com valor de 2025 na fonte e contorno no mapa do ModAtlas, sem Kosovo, Malta e Singapura",
+    "frequency": "annual",
+    "calendar": "civil",
+    "dimensions": [],
+    "operations": [
+      {
+        "operation": "table",
+        "allowed": true,
+        "reason": "Valores publicados pela fonte"
+      },
+      {
+        "operation": "map",
+        "allowed": true,
+        "reason": "Um valor por território no mesmo ano"
+      },
+      {
+        "operation": "rank",
+        "allowed": true,
+        "reason": "Mesma definição e ano para os territórios"
+      },
+      {
+        "operation": "sum",
+        "allowed": true,
+        "reason": "Quantidades na mesma unidade"
+      },
+      {
+        "operation": "share",
+        "allowed": false,
+        "reason": "O recorte não traz total mundial"
+      },
+      {
+        "operation": "compare",
+        "allowed": false,
+        "reason": "A comparação com outra série ou fonte não foi avaliada"
+      }
+    ]
+  },
+  {
+    "series_id": "eletricidade-intensidade-carbono",
+    "theme_id": "eletricidade",
+    "indicator_id": "electricity_carbon_intensity",
+    "definition_version": "1.0.0",
+    "product": "Gases de efeito estufa",
+    "process": "geração de eletricidade",
+    "unit": "gCO₂e/kWh",
+    "basis": "Estimativa da Ember em gramas de CO₂ equivalente por quilowatt-hora, com fatores de ciclo de vida que incluem o fornecimento de combustíveis e a fabricação dos equipamentos",
+    "universe": "Países e economias com valor de 2025 na fonte e contorno no mapa do ModAtlas, sem Kosovo, Malta e Singapura",
+    "frequency": "annual",
+    "calendar": "civil",
+    "dimensions": [],
+    "operations": [
+      {
+        "operation": "table",
+        "allowed": true,
+        "reason": "Valores publicados pela fonte"
+      },
+      {
+        "operation": "map",
+        "allowed": true,
+        "reason": "Um valor por território no mesmo ano"
+      },
+      {
+        "operation": "rank",
+        "allowed": true,
+        "reason": "Mesma definição e ano para os territórios"
+      },
+      {
+        "operation": "sum",
+        "allowed": false,
+        "reason": "Razões não se somam"
+      },
+      {
+        "operation": "share",
+        "allowed": false,
+        "reason": "O recorte não traz total mundial"
+      },
+      {
+        "operation": "compare",
+        "allowed": false,
+        "reason": "A comparação com outra série ou fonte não foi avaliada"
+      }
+    ]
+  },
+  {
+    "series_id": "eletricidade-renovaveis",
+    "theme_id": "eletricidade",
+    "indicator_id": "renewable_share_electricity",
+    "definition_version": "1.0.0",
+    "product": "Fontes renováveis",
+    "process": "geração de eletricidade",
+    "unit": "%",
+    "basis": "Parcela de hidrelétrica, eólica, solar, bioenergia e outras renováveis na geração total. A Ember conta a bioenergia como renovável e registra ressalvas sobre essa classificação",
+    "universe": "Países e economias com valor de 2025 na fonte e contorno no mapa do ModAtlas, sem Kosovo, Malta e Singapura",
+    "frequency": "annual",
+    "calendar": "civil",
+    "dimensions": [],
+    "operations": [
+      {
+        "operation": "table",
+        "allowed": true,
+        "reason": "Valores publicados pela fonte"
+      },
+      {
+        "operation": "map",
+        "allowed": true,
+        "reason": "Um valor por território no mesmo ano"
+      },
+      {
+        "operation": "rank",
+        "allowed": true,
+        "reason": "Mesma definição e ano para os territórios"
+      },
+      {
+        "operation": "sum",
+        "allowed": false,
+        "reason": "Razões não se somam"
+      },
+      {
+        "operation": "share",
+        "allowed": false,
+        "reason": "O recorte não traz total mundial"
+      },
+      {
+        "operation": "compare",
+        "allowed": false,
+        "reason": "A comparação com outra série ou fonte não foi avaliada"
+      }
+    ]
+  }
+]

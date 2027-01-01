@@ -1,0 +1,34 @@
+[
+  {
+    "id": "usda-fas-cotton-wmt--ed-2026-12--values",
+    "source_id": "usda-fas-cotton-wmt",
+    "edition_id": "ed-2026-12",
+    "component": "values",
+    "estado": "verified_open",
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "verified_at": "2026-12-30",
+    "redistribution_allowed": true,
+    "commercial_use_allowed": true,
+    "derivatives_allowed": true,
+    "attribution_required": true,
+    "evidence_url": "https://catalog.data.gov/dataset/production-supply-and-distribution-database",
+    "notes": "Decisão do responsável em 30/12/2026 (comentário 8240363420 da issue 7 do repositório anterior). Cobre só os valores de algodão de 2025/26 das Tabelas 06A (produção, pp. 24–27), 02 (consumo industrial, p. 10) e 01 (exportações e total mundial do consumo industrial, p. 9) da circular de dezembro de 2026, inclusive os totais mundiais publicados nelas. O total mundial do consumo industrial é o da Tabela 01, em mil toneladas, como o responsável aprovou (comentário 8244915486 da mesma issue). Os valores de 2025/26 são estimativas sujeitas a revisão. Crédito: USDA/FAS–PSD, edição de dezembro de 2026 e, nos valores por país e em “Outros” do consumo industrial, a conversão de mil fardos de 480 lb para mil toneladas. PDF integral, textos e gráficos ficam fora. Conferir as tabelas na revisão do pacote. Limite da evidência: a CC BY 4.0 está declarada para a base PSD, e não para a circular. A edição e o destino pedem autorização própria."
+  },
+  {
+    "id": "ember-yearly-electricity--ed-2026-12-01--values",
+    "source_id": "ember-yearly-electricity",
+    "edition_id": "ed-2026-12-01",
+    "component": "values",
+    "estado": "verified_open",
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "verified_at": "2026-12-22",
+    "redistribution_allowed": true,
+    "commercial_use_allowed": true,
+    "derivatives_allowed": true,
+    "attribution_required": true,
+    "evidence_url": "https://ember-energy.org/creative-commons/",
+    "notes": "Decisão herdada do inventário por fonte. Ver source-rights.json."
+  }
+]

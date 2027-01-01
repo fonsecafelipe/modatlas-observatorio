@@ -1,0 +1,402 @@
+[
+  {
+    "kind": "territory",
+    "id": "AFG",
+    "name": "Afeganistão",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "AGO",
+    "name": "Angola",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "ARG",
+    "name": "Argentina",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "AUS",
+    "name": "Austrália",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "AZE",
+    "name": "Azerbaijão",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "BEN",
+    "name": "Benim",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "BFA",
+    "name": "Burkina Faso",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "BGD",
+    "name": "Bangladesh",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "BGR",
+    "name": "Bulgária",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "BOL",
+    "name": "Bolívia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "BRA",
+    "name": "Brasil",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "CAF",
+    "name": "República Centro-Africana",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "CHN",
+    "name": "China",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "CIV",
+    "name": "Costa do Marfim",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "CMR",
+    "name": "Camarões",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "COD",
+    "name": "República Democrática do Congo",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "COL",
+    "name": "Colômbia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "CUB",
+    "name": "Cuba",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "EGY",
+    "name": "Egito",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "ESP",
+    "name": "Espanha",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "ETH",
+    "name": "Etiópia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "GHA",
+    "name": "Gana",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "GIN",
+    "name": "Guiné",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "GRC",
+    "name": "Grécia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "HTI",
+    "name": "Haiti",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "IDN",
+    "name": "Indonésia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "IND",
+    "name": "Índia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "IRN",
+    "name": "Irã",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "IRQ",
+    "name": "Iraque",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "ISR",
+    "name": "Israel",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "KAZ",
+    "name": "Cazaquistão",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "KEN",
+    "name": "Quênia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "KGZ",
+    "name": "Quirguistão",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "LKA",
+    "name": "Sri Lanka",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "MDG",
+    "name": "Madagáscar",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "MEX",
+    "name": "México",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "MLI",
+    "name": "Mali",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "MMR",
+    "name": "Mianmar",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "MOZ",
+    "name": "Moçambique",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "MWI",
+    "name": "Malawi",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "NER",
+    "name": "Níger",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "NGA",
+    "name": "Nigéria",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "PAK",
+    "name": "Paquistão",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "PER",
+    "name": "Peru",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "PRK",
+    "name": "Coreia do Norte",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "PRY",
+    "name": "Paraguai",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "SDN",
+    "name": "Sudão",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "SEN",
+    "name": "Senegal",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "SOM",
+    "name": "Somália",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "SYR",
+    "name": "Síria",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "TCD",
+    "name": "Chade",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "TGO",
+    "name": "Togo",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "TJK",
+    "name": "Tajiquistão",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "TKM",
+    "name": "Turcomenistão",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "TUR",
+    "name": "Turquia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "TZA",
+    "name": "Tanzânia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "UGA",
+    "name": "Uganda",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "USA",
+    "name": "Estados Unidos",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "UZB",
+    "name": "Uzbequistão",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "VEN",
+    "name": "Venezuela",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "VNM",
+    "name": "Vietnã",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "YEM",
+    "name": "Iêmen",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "ZAF",
+    "name": "África do Sul",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "ZMB",
+    "name": "Zâmbia",
+    "mappable": true
+  },
+  {
+    "kind": "territory",
+    "id": "ZWE",
+    "name": "Zimbábue",
+    "mappable": true
+  },
+  {
+    "kind": "global",
+    "id": "mundo",
+    "name": "Mundo"
+  },
+  {
+    "kind": "global",
+    "id": "outros",
+    "name": "Outros"
+  }
+]

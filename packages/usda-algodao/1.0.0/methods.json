@@ -1,0 +1,13 @@
+[
+  {
+    "method_id": "fardos-para-mil-t",
+    "version": "1.0.0",
+    "operation": "multiply",
+    "factor": 0.2177243376,
+    "input_unit": "mil fardos de 480 lb",
+    "output_unit": "mil t",
+    "precision": 1,
+    "tolerance": 0,
+    "missing": "propagate_null"
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "source_rights": {
+    "iea-gcmo-2025": [
+      "https://www.iea.org/terms/creative-commons-cc-licenses"
+    ],
+    "icac-world-cotton-statistics": [
+      "https://icac.org/home/terms-and-conditions",
+      "https://icac.org/publications/statistics"
+    ],
+    "fao-forestry-production-trade": [
+      "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+    ],
+    "iwto-statistics": [
+      "https://www.member.iwto.org/",
+      "https://iwto.org/disclaimer/"
+    ],
+    "unido-indstat4": [
+      "https://stat.unido.org/data/database-descriptions"
+    ],
+    "anm-ral": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm",
+      "https://www.gov.br/anm/pt-br/assuntos/economia-mineral/publicacoes/anuario-mineral/anuario-mineral-brasileiro/amb_metalicos__rev_2.pdf"
+    ],
+    "cochilco-lithium": [
+      "https://www.cochilco.cl/web/"
+    ],
+    "jodi-oil": [
+      "https://www.jodidata.org/oil/support/user-guide.aspx",
+      "https://www.jodidata.org/gas/support/user-guide.aspx"
+    ],
+    "jodi-gas": [
+      "https://www.jodidata.org/oil/support/user-guide.aspx",
+      "https://www.jodidata.org/gas/support/user-guide.aspx"
+    ],
+    "anp-anuario-2026": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm"
+    ],
+    "comex-stat": [
+      "https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/estatisticas/base-de-dados-bruta"
+    ],
+    "cobalt-institute-market-report": [
+      "https://www.cobaltinstitute.org/wp-content/uploads/2025/05/Cobalt-Market-Report-2024.pdf"
+    ],
+    "asfi-mmf-statistics-2025": [
+      "https://asfiindia.com/",
+      "https://asfiindia.com/assets/Monthly-Statistics-Bulletin-November-2026-2.12.2026.pdf"
+    ],
+    "matexil-annual-report-2023-24": [
+      "https://matexil.org/website/default.aspx"
+    ],
+    "taiwan-moea-industrial-production-mmf": [
+      "https://www.moea.gov.tw/mns/english/content/Content.aspx?menu_id=13962",
+      "https://service.moea.gov.tw/EE520/investigate/InvestigateDA.aspx?lang=E"
+    ],
+    "taiwan-moea-industrial-product-classification-revision-2026": [
+      "https://www.moea.gov.tw/mns/english/content/Content.aspx?menu_id=13962"
+    ],
+    "canopy-hot-button-lenzing-2025": [
+      "https://canopyplanet.org/tools-and-resources/hot-button-report/disclaimer"
+    ],
+    "usda-fas-cotton-wmt": [
+      "https://apps.fas.usda.gov/psdonline/circulars/2026/08/cotton.pdf",
+      "https://fas-prod.azureedge.us/sites/default/files/2026-12/cotton.pdf",
+      "https://www.usda.gov/about-usda/policies-and-links"
+    ],
+    "faostat-qcl": [
+      "https://data.fao.org/catalog/iso/55375b1e-51d0-47db-ac9b-536ac8a1c738",
+      "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+    ],
+    "usgs-mcs-2026": [
+      "https://doi.org/10.5066/P1WKQ63T"
+    ],
+    "energy-institute-statistical-review": [
+      "https://www.energyinst.org/statistical-review/resources-and-data-downloads"
+    ],
+    "owid-electricity-mix": [
+      "https://ourworldindata.org/grapher/electricity-mix.metadata.json",
+      "https://api.ourworldindata.org/v1/indicators/1295558.metadata.json"
+    ],
+    "ember-yearly-electricity": [
+      "https://ember-energy.org/data/yearly-electricity-data/"
+    ],
+    "mapcarta-purwakarta-coordinate": [
+      "https://mapcarta.com/About_Mapcarta",
+      "https://www.openstreetmap.org/node/3307637471/history",
+      "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Substantial_-_Guideline"
+    ],
+    "ibge-pia-produto-2024": [
+      "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html",
+      "https://sidra.ibge.gov.br/tabela/10476"
+    ],
+    "japan-meti-estat-chemical-fibres": [
+      "https://www.meti.go.jp/main/rules_02.html",
+      "https://www.meti.go.jp/statistics/tyo/seidou/result/ichiran/08_seidou.html",
+      "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+    ],
+    "ibge-pam-2025": [
+      "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html",
+      "https://sidra.ibge.gov.br/tabela/1612",
+      "https://sidra.ibge.gov.br/tabela/1613"
+    ],
+    "ibge-pevs-2025": [
+      "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html",
+      "https://sidra.ibge.gov.br/tabela/289"
+    ],
+    "ibge-ppm-2025": [
+      "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html",
+      "https://sidra.ibge.gov.br/tabela/74"
+    ],
+    "anm-sumario-mineral-2026": [
+      "https://www.gov.br/anm/pt-br/assuntos/economia-mineral/publicacoes/sumario-mineral/sumario-mineral-brasileiro-2026/sumario-mineral-2026-pt-completo-compactado.pdf"
+    ],
+    "bgr-energy-data": [
+      "https://www.bgr.bund.de/DE/Service/Impressum/benutzungshinweise.html"
+    ],
+    "destatis-electricity-2025": [
+      "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Energy/Production/Tables/gross-electricity-production.html",
+      "https://ag-energiebilanzen.de/en/imprint/"
+    ],
+    "sfoe-electricity-2025": [
+      "https://www.admin.ch/en/terms-and-conditions"
+    ],
+    "sfoe-enstat-electricity-balance": [
+      "https://opendata.swiss/en/terms-of-use"
+    ],
+    "eia-international-crude-oil": [
+      "https://www.eia.gov/international/data/"
+    ]
+  },
+  "component_rights": {
+    "iea-gcmo-2025--ed-2025--values": [
+      "https://www.iea.org/terms/creative-commons-cc-licenses"
+    ],
+    "fao-forestry-production-trade--ed-2026-01-09--values": [
+      "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+    ],
+    "anm-ral--ed-2025-v2--values": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm"
+    ],
+    "anp-anuario-2026--ed-2026--values": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm"
+    ],
+    "asfi-mmf-statistics-2025--ed-2025--values": [
+      "https://asfiindia.com/"
+    ],
+    "asfi-mmf-statistics-2025--ed-2025--audit": [
+      "https://asfiindia.com/"
+    ],
+    "matexil-annual-report-2023-24--ed-2023-24--values": [
+      "https://matexil.org/website/default.aspx"
+    ],
+    "taiwan-moea-industrial-production-mmf--ed-nao-identificada--audit": [
+      "https://www.moea.gov.tw/mns/english/content/Content.aspx?menu_id=13962",
+      "https://service.moea.gov.tw/EE520/investigate/InvestigateDA.aspx?lang=E"
+    ],
+    "taiwan-moea-industrial-product-classification-revision-2026--ed-2026--audit": [
+      "https://www.moea.gov.tw/mns/english/content/Content.aspx?menu_id=13962"
+    ],
+    "usda-fas-cotton-wmt--ed-2026-12--values": [
+      "https://fas-prod.azureedge.us/sites/default/files/2026-12/cotton.pdf"
+    ],
+    "usda-fas-cotton-wmt--ed-2026-08--values": [
+      "https://apps.fas.usda.gov/psdonline/circulars/2026/08/cotton.pdf",
+      "https://www.usda.gov/about-usda/policies-and-links"
+    ],
+    "faostat-qcl--ed-2025-12-31--values": [
+      "https://data.fao.org/catalog/iso/55375b1e-51d0-47db-ac9b-536ac8a1c738",
+      "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+    ],
+    "usgs-mcs-2026--ed-2026-pdf--values": [
+      "https://doi.org/10.5066/P1WKQ63T"
+    ],
+    "energy-institute-statistical-review--ed-2025--values": [
+      "https://www.energyinst.org/statistical-review/resources-and-data-downloads"
+    ],
+    "energy-institute-statistical-review--ed-2026--values": [
+      "https://www.energyinst.org/statistical-review/resources-and-data-downloads"
+    ],
+    "ember-yearly-electricity--ed-2026-12-01--values": [
+      "https://ember-energy.org/data/yearly-electricity-data/"
+    ],
+    "eia-international-crude-oil--ed-2026-12-18--values": [
+      "https://www.eia.gov/international/data/"
+    ]
+  }
+}

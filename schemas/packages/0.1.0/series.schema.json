@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ModAtlas 0.1.0 · series",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "series_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "theme_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "indicator_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "definition_version": {
+        "type": "string",
+        "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+      },
+      "product": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "process": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "unit": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "basis": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "universe": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "frequency": {
+        "enum": [
+          "annual",
+          "monthly",
+          "irregular"
+        ]
+      },
+      "calendar": {
+        "enum": [
+          "civil",
+          "fiscal",
+          "crop"
+        ]
+      },
+      "dimensions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]*$"
+        },
+        "minItems": 0,
+        "uniqueItems": true
+      },
+      "operations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "operation": {
+              "enum": [
+                "table",
+                "map",
+                "rank",
+                "sum",
+                "share",
+                "compare",
+                "points"
+              ]
+            },
+            "allowed": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "operation",
+            "allowed",
+            "reason"
+          ]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      }
+    },
+    "required": [
+      "series_id",
+      "theme_id",
+      "indicator_id",
+      "definition_version",
+      "product",
+      "process",
+      "unit",
+      "basis",
+      "universe",
+      "frequency",
+      "calendar",
+      "dimensions",
+      "operations"
+    ]
+  },
+  "minItems": 1,
+  "uniqueItems": true
+}

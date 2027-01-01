@@ -1,0 +1,88 @@
+/* SPDX-FileCopyrightText: 2026 Felipe Fonseca */
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Refinamentos da B. Herdam a prancha UX-01 e o estudo Arquivo de investigação. */
+.movimento input{accent-color:#234877;width:18px;height:18px}
+body[data-proposta=arquivo][data-refino] .cab{background:var(--cab-fundo);color:var(--cab-texto);border-bottom:1px solid var(--cab-borda)}
+body[data-proposta=arquivo][data-refino] .cab .util{background:transparent;color:var(--cab-texto);border-color:var(--cab-borda)}
+body[data-proposta=arquivo][data-refino] .cab [aria-current=page]{box-shadow:inset 0 -3px var(--cab-ativo)}
+.tela :is(button,select,input):focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.tela .cab :is(button,select,input):focus-visible{outline-color:var(--foco-cab)}
+.tela .ico-funcao{width:17px;height:17px;vertical-align:-3px;margin-right:6px}
+.tela .base .ico-funcao{display:block;margin:0 auto 3px}
+.tela .base button{font-size:13px}
+.tela :is(.acoes,.vista,.cartao .bt,.gav-acoes,.eixos) button{border-color:var(--linha-ui)}
+.tela button:not(:disabled):hover{border-color:var(--acao)}
+.tela .cab button:not(:disabled):hover{border-color:var(--cab-borda)}
+.tela .cab button:not(:disabled):hover .ico-funcao{color:var(--cab-ativo)}
+.tela .lista .linha[aria-pressed=true],.tela .linha[aria-expanded=true]{box-shadow:inset 3px 0 var(--acao)}
+.tela .par button[aria-pressed=false]{background:var(--fundo);font-weight:400}
+.tela .par button[aria-pressed=true]{font-weight:700;color:var(--acao)}
+.tela .ver,.tela .abrir{font-weight:650}
+.tela .puxar{color:var(--g2)}
+.tela .pergunta{overflow-wrap:anywhere}
+.tela .cartao h3{min-width:0;overflow-wrap:anywhere}
+.tela .cartao h3 small{white-space:normal;text-align:right}
+.tela .marca.volta{letter-spacing:0}
+body[data-movimento=normal] .tela :is(button,input,select){transition:border-color var(--tempo) ease-out}
+body[data-movimento=normal] .tela [data-entra]{animation:entrada var(--tempo) ease-out both}
+@keyframes entrada{from{opacity:.76;translate:0 var(--distancia)}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){.tela *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* B1 · Acervo — continuidade de B, espaçamento editorial e seleção discreta. */
+body[data-refino=institucional] .tela{--texto:'Segoe UI',Arial,sans-serif;--titulo:'Segoe UI',Arial,sans-serif}
+body[data-refino=institucional] .cartao{border-radius:9px;padding:13px 14px;box-shadow:0 4px 12px #172d2512}
+body[data-refino=institucional] .analise{background:var(--fundo)}
+body[data-refino=institucional] .pergunta{border-radius:8px}
+body[data-refino=institucional] .pc .miolo h2{font-size:36px;letter-spacing:-.045em}
+body[data-refino=institucional] .tela .fonte{font-size:13px}
+/* B2 · Conexões — cor de ação franca, títulos expressivos, leitura por blocos. */
+body[data-refino=expressivo] .tela{--texto:'Segoe UI',Arial,sans-serif;--titulo:'Arial',sans-serif}
+body[data-refino=expressivo] .cab .marca{font-size:29px;font-weight:800;letter-spacing:-.06em}
+body[data-proposta=arquivo][data-refino=expressivo] .cab nav button[aria-current=page]{background:var(--cab-ativo);color:var(--cab-fundo);border-radius:5px;box-shadow:none}
+body[data-proposta=arquivo][data-refino=expressivo] .cab nav button[aria-current=page]:hover .ico-funcao{color:var(--cab-fundo)}
+body[data-refino=expressivo] .cartao{border:1px solid var(--g3);border-radius:12px;padding:12px 14px;box-shadow:0 5px 16px #173cbb18}
+body[data-refino=expressivo] .cartao h3{font-weight:800;letter-spacing:-.045em;font-size:22px}
+body[data-refino=expressivo] .cartao .bt button:first-child{background:var(--selecao);color:var(--acao);border-color:var(--acao);font-weight:650}
+body[data-refino=expressivo] .painel{border-color:var(--acao);border-radius:12px}
+body[data-refino=expressivo] .painel .topo,body[data-refino=expressivo] .gaveta .topo{background:var(--g6)}
+body[data-refino=expressivo] .analise{background:var(--g6)}
+body[data-refino=expressivo] .eixos button[aria-pressed=true],body[data-refino=expressivo] .abas button[aria-pressed=true]{background:var(--acao);color:var(--inverso);box-shadow:none}
+body[data-refino=expressivo] .base [aria-current=page]{background:var(--selecao);color:var(--acao)}
+body[data-refino=expressivo] .pc .miolo h2{font-size:42px;font-weight:800;letter-spacing:-.05em}
+body[data-refino=expressivo] .pergunta{border-radius:12px;border-color:var(--g3);border-left:4px solid var(--acao)}
+body[data-refino=expressivo] .pergunta h3{letter-spacing:-.04em;font-size:26px}
+body[data-refino=expressivo] .ver{border-radius:8px}
+/* B3 · Instrumento — régua de leitura numérica, hierarquia funcional e painéis planos. */
+body[data-refino=analitico] .tela{--texto:'Segoe UI',Arial,sans-serif;--titulo:'Bahnschrift','Segoe UI',Arial,sans-serif}
+body[data-refino=analitico] .cab .marca{font-size:27px;letter-spacing:-.04em;font-weight:700}
+body[data-refino=analitico] .cab nav button[aria-current=page]{color:var(--cab-ativo)}
+body[data-refino=analitico] .cartao{border:1px solid var(--g3);border-left:4px solid var(--acao);box-shadow:none;border-radius:3px;padding:10px 12px}
+body[data-refino=analitico] .cartao h3{font-size:20px;letter-spacing:-.02em;font-weight:650}
+body[data-refino=analitico] .cartao .leg{border-top:1px solid var(--g3);padding-top:8px}
+body[data-refino=analitico] .tela :is(.leg .pontas,td.n,.barra>span:last-of-type){font-family:Consolas,'Courier New',monospace;font-size:13px}
+body[data-refino=analitico] .tela :is(.painel,.faixa,.ind,.ver,.abrir,.vista button,.acoes button,.cab .util,.busca,.fechar,.cartao .bt button){border-radius:3px}
+body[data-refino=analitico] .analise{background:var(--g6);border-left:2px solid var(--g3)}
+body[data-refino=analitico] .analise section{border-top:1px solid var(--g3);padding-top:12px}
+body[data-refino=analitico] .tab-area tbody tr:nth-child(even){background:var(--g6)}
+body[data-refino=analitico] .barra{border-bottom:1px solid var(--g4);padding-bottom:6px}
+body[data-refino=analitico] .barra i{height:4px}
+body[data-refino=analitico] .pc .miolo h2{font-size:38px;letter-spacing:-.025em}
+body[data-refino=analitico] .pergunta{border:0;border-bottom:1px solid var(--g3);border-radius:0;background:transparent}
+body[data-refino=analitico] .pergunta h3{font-size:24px}
+/* Não aumentam dimensões fixas dos quadros; ícones complementares se recolhem. */
+body[data-formato=pc-compacto] .pc :is(.acoes,.vista,.cab nav) .ico-funcao{display:none}
+.cel :is(.vista,.gav-acoes) .ico-funcao{display:none}
+.cel .base{min-height:54px}
+.cel .base button{min-height:44px;padding:7px 5px}
+.cel .base .ico-funcao{width:18px;height:18px}
+.cel .cartao .bt button{min-height:44px}
+body[data-refino=institucional] .cel .pergunta,body[data-refino=expressivo] .cel .pergunta{padding:16px 12px!important}
+body[data-refino] .cel .marca{font-size:24px}
+body[data-refino] .cel .marca.volta{font-size:16px;letter-spacing:0}
+body[data-formato=celular-compacto][data-refino] .cel .cab .marca{font-size:21px}
+body[data-formato=celular-compacto][data-refino] .cel .cab .marca.volta{font-size:15px}
+body[data-formato=celular-compacto] .cel .cartao h3{font-size:18px}
+body[data-formato=celular-compacto] .cel .cartao{padding:9px 8px}
+body[data-formato=celular-compacto] .cel .leg{flex-wrap:wrap}
+@media(max-width:420px){.prancha-topo{padding:10px}.prancha-topo .grupo{max-width:100%}.prancha-topo button{padding:6px 8px}}
+/* Na largura maior, também deixa a faixa de ferramentas fora da superfície cartográfica. */
+body[data-formato=pc] .pc .palco>.mapa{padding-top:64px}

@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "ember-yearly-electricity",
+    "edition_id": "ed-2026-12-01",
+    "product_id": "ember-yearly-electricity",
+    "publisher": "Ember",
+    "role": "canonical",
+    "url": "https://ember-energy.org/data/yearly-electricity-data/",
+    "accessed_at": "2026-12-22",
+    "locator": "Yearly Electricity Data, arquivo global anual, linhas Total generation e Renewables de 2025",
+    "coverage": "92 países e economias do recorte",
+    "rights": [
+      {
+        "component": "values",
+        "rights_id": "ember-yearly-electricity--ed-2026-12-01--values"
+      }
+    ]
+  }
+]

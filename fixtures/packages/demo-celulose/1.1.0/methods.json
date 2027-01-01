@@ -1,0 +1,13 @@
+[
+  {
+    "method_id": "demo-conversao",
+    "version": "1.0.0",
+    "operation": "divide",
+    "factor": 1000,
+    "input_unit": "kg",
+    "output_unit": "t",
+    "precision": 3,
+    "tolerance": 0,
+    "missing": "propagate_null"
+  }
+]

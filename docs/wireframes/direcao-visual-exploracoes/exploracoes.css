@@ -1,0 +1,116 @@
+/* SPDX-FileCopyrightText: 2026 Felipe Fonseca */
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Estudos autorais. A composição e os fluxos da UX-01 são compartilhados. */
+.prancha-topo{background:#fff;padding:12px 20px;gap:10px 20px}
+.prancha-topo h1{font-size:15px;letter-spacing:.01em}
+.prancha-topo .grupo{flex-wrap:wrap}
+#aviso:empty{display:none}
+#quadros{background:#e2e3df}
+.tela{font-family:var(--texto);font-variant-numeric:tabular-nums;color:var(--g1);background:var(--fundo)}
+.tela button,.tela select,.tela input{font-family:inherit}
+.tela button:focus-visible,.tela input:focus-visible,.tela select:focus-visible{outline:3px solid var(--acao);outline-offset:2px}
+.tela button:not(:disabled):hover{border-color:var(--acao)}
+.tela .demo{font-weight:600;font-size:12px;letter-spacing:.015em;background:var(--aviso);color:var(--avisoTxt)}
+.tela .marca{font-family:var(--titulo);font-size:28px;line-height:1;letter-spacing:-.035em}
+.tela .palco,.tela .etapa{background:var(--mar)}
+.tela .mapa svg{--terra:var(--vazio);--borda:var(--fronteira);--borda2:var(--fronteira)}
+.tela .mapa path.linhas{stroke:var(--linha)}
+.tela .mapa .realce{stroke-width:2.5}
+.p-linha{stroke-width:1.05}.p-halo{stroke-width:2.6}
+[id$=l1] path{transform:translateX(5.5px)}
+[id$=l2] path{transform:translateX(3.25px)}
+[id$=l3] path{transform:translateX(1.8px)}
+[id$=l3] .p-halo{stroke-width:2.1}
+.tela :is(.marca,.miolo h2,.pergunta h3,.cartao h3,.fichario h3,.ficha h3,.analise h3,.acoes strong){font-family:var(--titulo)}
+.tela :is(.ver:not(.leve),.abrir,.acoes button:first-child){background:var(--acao);color:var(--inverso);border-color:var(--acao)}
+.tela :is(.vista,.lista,.eixos) button[aria-pressed=true],.tela .linha[aria-expanded=true]{background:var(--selecao);color:var(--g1);border-color:var(--acao)}
+.tela [aria-current=page],.tela .abas button[aria-pressed=true]{box-shadow:inset 0 -3px var(--acao)}
+.tela .base [aria-current=page]{box-shadow:inset 0 3px var(--acao)}
+.tela .indice [aria-current]{box-shadow:inset 3px 0 var(--acao)}
+.tela .barra i{background:var(--t3)}
+.tela .cartao h3{align-items:center;justify-content:flex-start;font-weight:650;line-height:1.15}
+.tela .cartao h3 small{margin-left:auto;font-family:var(--texto)}
+.tela .cartao p{line-height:1.38}
+.tela .cartao .bt button{font-size:13px}
+.tela .icone{width:1.18em;height:1.18em;flex:none;vertical-align:-.2em}
+.tela .lista .linha>span,.tela .lista h3{display:flex;align-items:center;gap:8px}
+.tela .leg{font-variant-numeric:tabular-nums}
+.tela .leg svg{max-width:100%}
+.tela .gaveta{border-top:2px solid var(--g3)}
+.tela .faixa{border-color:var(--acao)}
+.tela .faixa button:first-child{background:var(--acao);color:var(--inverso);border-color:var(--acao)}
+.tela .fichario dl{overflow-wrap:anywhere}
+.tela .sobre section h2{font-size:25px}
+/* 1. Atlas editorial — papel, tinta, hierarquia tipográfica, linhas finas. */
+body[data-proposta=atlas] .tela{
+ --texto: 'Segoe UI',Arial,sans-serif;--titulo: Georgia,'Times New Roman',serif;
+ --g1:#202b2b;--g2:#505d59;--g3:#89918b;--g4:#c3c9c0;--g5:#e1e5dc;--g6:#f0f0e6;
+ --fundo:#faf8f0;--tx2:#46534e;--apagado:#686f68;--inverso:#fffdf7;
+ --acao:#234c4b;--selecao:#dce8e1;--fronteira:#9aa79c;--aviso:#f2e3bc;--avisoTxt:#4b3917;
+}
+body[data-proposta=atlas] .cab{border-bottom:1px solid var(--g1)}
+body[data-proposta=atlas] .marca{font-weight:400;font-size:31px;letter-spacing:-.06em}
+body[data-proposta=atlas] .cartao{border:1px solid var(--g4);border-top:3px solid var(--t3);border-radius:0;padding:12px 14px;box-shadow:0 2px 8px #172d2510}
+body[data-proposta=atlas] .cartao+.cartao{border-top-color:var(--linha)}
+body[data-proposta=atlas] .cartao h3{font-size:22px;font-weight:400}
+body[data-proposta=atlas] .cartao button{border-width:0 0 1px;border-radius:0;background:none;text-decoration:none;padding-inline:6px}
+body[data-proposta=atlas] :is(.painel,.faixa,.ind,.ver,.abrir,.vista button,.acoes button,.cab .util,.busca,.fechar){border-radius:0}
+body[data-proposta=atlas] .miolo h2{font-size:44px;font-weight:400;letter-spacing:-.04em}
+body[data-proposta=atlas] .pergunta h3{font-size:29px;font-weight:400}
+body[data-proposta=atlas] .pergunta{border-top:1px solid var(--g1)}
+body[data-proposta=atlas] .analise{border-left:1px solid var(--g1)}
+/* 2. Arquivo — branco mineral, cobalto da informação, hierarquia de interface clara. */
+body[data-proposta=arquivo] .tela{
+ --texto: 'Segoe UI',Arial,sans-serif;--titulo:'Segoe UI',Arial,sans-serif;
+ --g1:#182333;--g2:#4a596e;--g3:#9baabd;--g4:#ccd5df;--g5:#e4e9ef;--g6:#f1f4f8;
+ --fundo:#fff;--tx2:#435168;--apagado:#687489;--inverso:#fff;
+ --acao:#234877;--selecao:#e2eaf4;--fronteira:#a6b1bc;--aviso:#fff0ce;--avisoTxt:#523714;
+}
+body[data-proposta=arquivo] .cab{background:#182333;color:#fff;border-bottom:0}
+body[data-proposta=arquivo] .cab .util{background:transparent;border-color:#8b9aaf;color:#fff}
+body[data-proposta=arquivo] .cab [aria-current=page]{box-shadow:inset 0 -3px #b7d0f9}
+body[data-proposta=arquivo] .marca{font-size:26px;letter-spacing:-.06em;font-weight:750}
+body[data-proposta=arquivo] .cartao{border:1px solid var(--g4);border-radius:8px;padding:13px 14px;box-shadow:0 4px 12px #172d2512}
+body[data-proposta=arquivo] .cartao h3{font-size:19px;letter-spacing:-.02em}
+body[data-proposta=arquivo] .cartao .leg{border-top:1px solid var(--g5);padding-top:8px}
+body[data-proposta=arquivo] .cartao .bt button{border-color:var(--g4);border-radius:4px}
+body[data-proposta=arquivo] :is(.painel,.faixa,.ind,.ver,.abrir,.acoes button,.cab .util,.busca,.fechar){border-radius:7px}
+body[data-proposta=arquivo] .miolo h2{font-size:36px;letter-spacing:-.05em}
+body[data-proposta=arquivo] .pergunta{padding:20px 18px;border:1px solid var(--g4);border-radius:8px;margin-bottom:12px;background:var(--fundo)}
+body[data-proposta=arquivo] .texto-amb{background:var(--g6)}
+body[data-proposta=arquivo] .pergunta h3{font-size:24px;line-height:1.2}
+body[data-proposta=arquivo] .sobre section{background:var(--fundo)}
+/* 3. Laboratório — mapa técnico sem futurismo, tipografia humanista e dados monoespaçados. */
+body[data-proposta=laboratorio] .tela{
+ --texto: 'Trebuchet MS','Segoe UI',sans-serif;--titulo:'Trebuchet MS','Segoe UI',sans-serif;
+ --g1:#272b22;--g2:#50584a;--g3:#8c9680;--g4:#c5ccbc;--g5:#dfe4d8;--g6:#eef0e8;
+ --fundo:#f9faf5;--tx2:#414e3c;--apagado:#68715f;--inverso:#fff;
+ --acao:#423044;--selecao:#e9e1e9;--fronteira:#a0a995;--aviso:#f1e9cb;--avisoTxt:#473918;
+}
+body[data-proposta=laboratorio] .cab{background:var(--g6);border-bottom:2px solid var(--g1)}
+body[data-proposta=laboratorio] .marca{font-size:28px;font-weight:700;letter-spacing:-.07em}
+body[data-proposta=laboratorio] .cartao{border:1px solid var(--g3);border-left:5px solid var(--t3);border-radius:2px;padding:10px 12px;box-shadow:none}
+body[data-proposta=laboratorio] .cartao+.cartao{border-left-color:var(--linha)}
+body[data-proposta=laboratorio] .cartao h3{font-size:19px}
+body[data-proposta=laboratorio] .leg .pontas,body[data-proposta=laboratorio] td.n,body[data-proposta=laboratorio] .barra>span{font-family:Consolas,'Courier New',monospace;font-size:13px}
+body[data-proposta=laboratorio] :is(.painel,.faixa,.ind,.ver,.abrir,.vista button,.acoes button,.cab .util,.busca,.fechar){border-radius:2px}
+body[data-proposta=laboratorio] .analise{background:var(--g6);border-left:2px solid var(--g3)}
+body[data-proposta=laboratorio] .analise .cartao{background:var(--fundo)}
+body[data-proposta=laboratorio] .miolo h2{font-size:36px;letter-spacing:-.04em}
+body[data-proposta=laboratorio] .pergunta h3{font-size:25px}
+body[data-proposta=laboratorio] .pergunta{border-top:2px solid var(--g3)}
+/* Refluxo: mesma arquitetura em todas as propostas e sem animações de mapa. */
+.pc .pilha{width:332px}
+.cel .cab .marca{font-size:25px}
+.cel .cab .marca.volta{font-size:16px;letter-spacing:0}
+.cel .cartao .bt button{min-height:44px;padding:5px 7px}
+.cel .miolo h2{font-size:32px!important}
+.cel .pergunta h3{font-size:22px!important}
+.cel .pergunta{padding:16px 0!important}
+body[data-formato=celular-compacto] .cel .cab .marca{font-size:21px}
+body[data-formato=celular-compacto] .cel .cab .marca.volta{font-size:15px}
+body[data-formato=celular-compacto] .cel .cartao{padding:9px 8px}
+body[data-formato=celular-compacto] .cel .cartao h3{font-size:18px}
+body[data-formato=celular-compacto] .cel .leg{flex-wrap:wrap}
+body[data-formato=celular-compacto] .cel .cab .util{min-width:44px}
+@media(prefers-reduced-motion:reduce){.tela *{scroll-behavior:auto!important}}

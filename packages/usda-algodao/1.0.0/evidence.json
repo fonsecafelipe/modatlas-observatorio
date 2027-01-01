@@ -1,0 +1,11 @@
+[
+  {
+    "evidence_id": "conversao-de-fardos",
+    "source_id": "usda-fas-cotton-wmt",
+    "edition_id": "ed-2026-12",
+    "theme_id": "algodao",
+    "series_id": "algodao-mill-use",
+    "decision": "supports_value",
+    "reason": "Valores lidos em mil fardos de 480 lb na Tabela 02 e convertidos para mil toneladas, com uma casa decimal"
+  }
+]

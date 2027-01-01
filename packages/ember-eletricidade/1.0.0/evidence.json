@@ -1,0 +1,20 @@
+[
+  {
+    "evidence_id": "modelo-intensidade",
+    "source_id": "ember-yearly-electricity",
+    "edition_id": "ed-2026-12-01",
+    "theme_id": "eletricidade",
+    "series_id": "eletricidade-intensidade-carbono",
+    "decision": "supports_value",
+    "reason": "A metodologia da Ember calcula a intensidade com fatores de emissão de ciclo de vida"
+  },
+  {
+    "evidence_id": "razao-renovavel-2025",
+    "source_id": "ember-yearly-electricity",
+    "edition_id": "ed-2026-12-01",
+    "theme_id": "eletricidade",
+    "series_id": "eletricidade-renovaveis",
+    "decision": "supports_value",
+    "reason": "Geração renovável e total iguais em TWh no CSV da edição"
+  }
+]

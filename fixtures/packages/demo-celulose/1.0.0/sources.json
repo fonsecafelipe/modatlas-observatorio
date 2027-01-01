@@ -1,0 +1,36 @@
+[
+  {
+    "source_id": "alfa",
+    "edition_id": "ed-a",
+    "product_id": "produto-alfa",
+    "publisher": "Instituto fictício alfa",
+    "role": "canonical",
+    "url": "https://alfa.invalid/demo",
+    "accessed_at": "2026-01-15",
+    "locator": "Tabela inventada A",
+    "coverage": "Universo fictício de polpa",
+    "rights": [
+      {
+        "component": "values",
+        "rights_id": "demo-alfa"
+      }
+    ]
+  },
+  {
+    "source_id": "beta",
+    "edition_id": "ed-a",
+    "product_id": "produto-beta",
+    "publisher": "Instituto fictício beta",
+    "role": "validator",
+    "url": "https://beta.invalid/demo",
+    "accessed_at": "2026-01-15",
+    "locator": "Tabela inventada A",
+    "coverage": "Universo fictício de polpa",
+    "rights": [
+      {
+        "component": "values",
+        "rights_id": "demo-beta"
+      }
+    ]
+  }
+]

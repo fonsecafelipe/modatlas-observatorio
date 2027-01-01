@@ -1,0 +1,321 @@
+[
+  {
+    "id": "algodao",
+    "label": "Algodão",
+    "family": "materiais",
+    "hue": 42,
+    "stages": [
+      {
+        "id": "producao",
+        "label": "Produção agrícola",
+        "stage_type": "origin",
+        "metric": "cotton_lint_production"
+      },
+      {
+        "id": "mill-use",
+        "label": "Consumo industrial / fiação (mill use)",
+        "stage_type": "manufacturing",
+        "metric": "cotton_domestic_use"
+      },
+      {
+        "id": "exportacao",
+        "label": "Exportação de algodão em pluma",
+        "stage_type": "trade",
+        "metric": "cotton_lint_exports"
+      }
+    ]
+  },
+  {
+    "id": "celulose-dissolvente",
+    "label": "Celulose dissolvente",
+    "family": "materiais",
+    "hue": 118,
+    "stages": [
+      {
+        "id": "producao",
+        "label": "Produção de celulose dissolvente",
+        "stage_type": "primary_processing",
+        "metric": "dissolving_wood_pulp_production"
+      }
+    ]
+  },
+  {
+    "id": "la",
+    "label": "Lã",
+    "family": "materiais",
+    "hue": 28,
+    "stages": [
+      {
+        "id": "producao",
+        "label": "Produção de lã bruta",
+        "stage_type": "origin",
+        "metric": "shorn_wool_greasy_production"
+      }
+    ]
+  },
+  {
+    "id": "linho",
+    "label": "Linho (fibra)",
+    "family": "materiais",
+    "hue": 88,
+    "stages": [
+      {
+        "id": "producao",
+        "label": "Produção de fibra de linho",
+        "stage_type": "origin",
+        "metric": "flax_fibre_production"
+      }
+    ]
+  },
+  {
+    "id": "canhamo",
+    "label": "Cânhamo (fibra)",
+    "family": "materiais",
+    "hue": 102,
+    "stages": [
+      {
+        "id": "producao",
+        "label": "Produção de fibra de cânhamo",
+        "stage_type": "origin",
+        "metric": "hemp_fibre_production"
+      }
+    ]
+  },
+  {
+    "id": "borracha-natural",
+    "label": "Borracha natural",
+    "family": "materiais",
+    "hue": 64,
+    "stages": [
+      {
+        "id": "producao",
+        "label": "Produção de borracha natural",
+        "stage_type": "origin",
+        "metric": "natural_rubber_production"
+      }
+    ]
+  },
+  {
+    "id": "fibras-manufaturadas",
+    "label": "Fibras químicas (agregado)",
+    "family": "materiais",
+    "hue": 190,
+    "stages": []
+  },
+  {
+    "id": "poliester",
+    "label": "Poliéster",
+    "family": "materiais",
+    "hue": 204,
+    "stages": []
+  },
+  {
+    "id": "poliamida-nylon",
+    "label": "Poliamida / nylon",
+    "family": "materiais",
+    "hue": 226,
+    "stages": []
+  },
+  {
+    "id": "fibras-celulosicas-manufaturadas",
+    "label": "Fibras celulósicas manufaturadas",
+    "family": "materiais",
+    "hue": 154,
+    "stages": [
+      {
+        "id": "industrial-sites",
+        "label": "Evidência industrial localizada",
+        "stage_type": "industrial_points",
+        "metric": "mmcf_industrial_site_evidence"
+      }
+    ]
+  },
+  {
+    "id": "litio",
+    "label": "Lítio",
+    "family": "infraestrutura",
+    "hue": 210,
+    "stages": [
+      {
+        "id": "mineracao",
+        "label": "Mineração",
+        "stage_type": "origin",
+        "metric": "litio_mine_production"
+      },
+      {
+        "id": "refino",
+        "label": "Refino químico",
+        "stage_type": "refining",
+        "metric": "litio_chemicals_production"
+      }
+    ]
+  },
+  {
+    "id": "cobalto",
+    "label": "Cobalto",
+    "family": "infraestrutura",
+    "hue": 255,
+    "stages": [
+      {
+        "id": "mineracao",
+        "label": "Mineração",
+        "stage_type": "origin",
+        "metric": "cobalto_mine_production"
+      },
+      {
+        "id": "refino",
+        "label": "Refino / transformação",
+        "stage_type": "refining",
+        "metric": "cobalto_refined_production"
+      }
+    ]
+  },
+  {
+    "id": "grafite",
+    "label": "Grafite",
+    "family": "infraestrutura",
+    "hue": 205,
+    "stages": [
+      {
+        "id": "mineracao",
+        "label": "Mineração",
+        "stage_type": "origin",
+        "metric": "grafite_mine_production"
+      }
+    ]
+  },
+  {
+    "id": "manganes",
+    "label": "Manganês",
+    "family": "infraestrutura",
+    "hue": 355,
+    "stages": [
+      {
+        "id": "mineracao",
+        "label": "Mineração",
+        "stage_type": "origin",
+        "metric": "manganes_mine_production"
+      }
+    ]
+  },
+  {
+    "id": "niquel",
+    "label": "Níquel",
+    "family": "infraestrutura",
+    "hue": 165,
+    "stages": [
+      {
+        "id": "mineracao",
+        "label": "Mineração",
+        "stage_type": "origin",
+        "metric": "niquel_mine_production"
+      }
+    ]
+  },
+  {
+    "id": "terras-raras",
+    "label": "Terras-raras",
+    "family": "infraestrutura",
+    "hue": 320,
+    "stages": [
+      {
+        "id": "mineracao",
+        "label": "Mineração",
+        "stage_type": "origin",
+        "metric": "terras-raras_mine_production"
+      },
+      {
+        "id": "refino",
+        "label": "Separação e refino",
+        "stage_type": "refining",
+        "metric": "terras_raras_magnet_refined_production"
+      }
+    ]
+  },
+  {
+    "id": "petroleo",
+    "label": "Petróleo",
+    "family": "energia",
+    "hue": 18,
+    "stages": [
+      {
+        "id": "producao",
+        "label": "Produção de petróleo",
+        "stage_type": "origin",
+        "metric": "oil_production"
+      }
+    ]
+  },
+  {
+    "id": "gas-natural",
+    "label": "Gás natural",
+    "family": "energia",
+    "hue": 200,
+    "stages": [
+      {
+        "id": "producao",
+        "label": "Produção de gás natural",
+        "stage_type": "origin",
+        "metric": "natural_gas_production"
+      }
+    ]
+  },
+  {
+    "id": "carvao",
+    "label": "Carvão",
+    "family": "energia",
+    "hue": 0,
+    "stages": [
+      {
+        "id": "producao",
+        "label": "Produção de carvão",
+        "stage_type": "origin",
+        "metric": "coal_production"
+      }
+    ]
+  },
+  {
+    "id": "eletricidade",
+    "label": "Eletricidade",
+    "family": "energia",
+    "hue": 52,
+    "stages": [
+      {
+        "id": "geracao",
+        "label": "Geração de eletricidade",
+        "stage_type": "energy_context",
+        "metric": "electricity_generation"
+      },
+      {
+        "id": "intensidade-carbono",
+        "label": "Intensidade de carbono da eletricidade",
+        "stage_type": "energy_context",
+        "metric": "electricity_carbon_intensity"
+      },
+      {
+        "id": "renovaveis",
+        "label": "Participação renovável na geração",
+        "stage_type": "energy_context",
+        "metric": "renewable_share_electricity"
+      },
+      {
+        "id": "capacidade-solar",
+        "label": "Capacidade instalada — energia solar fotovoltaica",
+        "stage_type": "energy_context",
+        "metric": "solar_pv_installed_capacity"
+      },
+      {
+        "id": "capacidade-eolica",
+        "label": "Capacidade instalada — energia eólica",
+        "stage_type": "energy_context",
+        "metric": "wind_installed_capacity"
+      },
+      {
+        "id": "capacidade-hidrica",
+        "label": "Capacidade instalada — energia hídrica renovável",
+        "stage_type": "energy_context",
+        "metric": "hydropower_installed_capacity"
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Felipe Fonseca -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ModAtlas · Explorações de direção visual</title>
+<link rel="stylesheet" href="../ux-01/wireframe.css">
+<link rel="stylesheet" href="../ux-01/vistas.css">
+<link rel="stylesheet" href="exploracoes.css">
+</head>
+<body data-tela="pc" data-proposta="atlas">
+<header class="prancha-topo">
+  <h1>ModAtlas / Estudos visuais</h1>
+  <div class="grupo escolhas" role="group" aria-label="Direção visual">
+    <button data-estudo="atlas" aria-pressed="true">Atlas editorial</button>
+    <button data-estudo="arquivo" aria-pressed="false">Arquivo de investigação</button>
+    <button data-estudo="laboratorio" aria-pressed="false">Laboratório cartográfico</button>
+  </div>
+  <i data-controles></i>
+  <label class="grupo"><span>Paleta</span><select id="paleta"><option value="original">Proposta</option><option value="cinza">Sem cor</option></select></label>
+  <p id="aviso" role="status"></p>
+</header>
+<main id="quadros"></main>
+<script type="module" src="exploracoes.mjs"></script>
+</body>
+</html>

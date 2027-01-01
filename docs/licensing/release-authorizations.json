@@ -1,0 +1,72 @@
+[
+  {
+    "release_id": "eletricidade-2025",
+    "payload_sha256": "e0b78b2f2b86b84e7c7647d7d512f9cbdb401453f1e72788965a414dc76c4467",
+    "data_sha256": "2f00b404098a528f81452d205683a270f4610558d664e70246b67c65675c6a27",
+    "target": "web",
+    "assets_sha256": "3fb04a1abd75f3c2930f4e53a5802bfaff192df9e92634f25115d47109d57a03",
+    "html_sha256": "ff286232e63e1150d1d3cb6bf34184a9b72b461365d154a9cb65f269d4738c6d",
+    "rights_ids": [
+      "ember-yearly-electricity--ed-2026-12-01--values",
+      "mapa-base--ed-atual--geometry",
+      "icones-recursos--ed-atual--icons",
+      "modatlas--ed-atual--editorial",
+      "modatlas--ed-atual--code",
+      "fonte-wdxl-lubrifont--ed-atual--font",
+      "fonte-saira--ed-atual--font",
+      "fonte-saira-condensed--ed-atual--font",
+      "fonte-saira-extra-condensed--ed-atual--font",
+      "fonte-ubuntu-mono--ed-atual--font"
+    ],
+    "decided_by": "Felipe Fonseca da Silva",
+    "decided_at": "2026-12-29"
+  },
+  {
+    "release_id": "eletricidade-2025-algodao-2025-26",
+    "payload_sha256": "51933a4c80e7da8d66f884e64786a34ea858d842145e48fd6405823360acb3de",
+    "data_sha256": "8175d925650964299b64d9433c61c631b6fa5c724b7771bb57ef08e1187db2d6",
+    "target": "web",
+    "assets_sha256": "2d3f35799d20ce2077721bdd0786bf2cd6cb8ce247d1c83ad67b6de3bc98d1e0",
+    "html_sha256": "19c2f591ed3418180aaa5b3bd63523ae8f7e7630d19c7bbf34951925f566aa99",
+    "rights_ids": [
+      "ember-yearly-electricity--ed-2026-12-01--values",
+      "usda-fas-cotton-wmt--ed-2026-12--values",
+      "mapa-base--ed-atual--geometry",
+      "icones-recursos--ed-atual--icons",
+      "modatlas--ed-atual--editorial",
+      "modatlas--ed-atual--code",
+      "fonte-wdxl-lubrifont--ed-atual--font",
+      "fonte-saira--ed-atual--font",
+      "fonte-saira-condensed--ed-atual--font",
+      "fonte-saira-extra-condensed--ed-atual--font",
+      "fonte-ubuntu-mono--ed-atual--font",
+      "unicode-cldr--ed-48--names"
+    ],
+    "decided_by": "Felipe Fonseca da Silva",
+    "decided_at": "2026-12-31"
+  },
+  {
+    "release_id": "eletricidade-2025-algodao-2025-26",
+    "payload_sha256": "1a0c0f29c65f1f7116c77d5c61076ffead9e7df692e9322ce4a559fd028f78e4",
+    "data_sha256": "afe94ac2f1eaef6e669916e0160fe39e382fc71cffaa876ca178f883da3562dd",
+    "target": "web",
+    "assets_sha256": "19e83854628ab2de70ee96bdce56088aa6d89386c1c294d957f8d7596c7a0d7e",
+    "html_sha256": "7b4656682ecc6c92c7bd8597960f3ae44c064b2141bb038ebdfddd100caea61a",
+    "rights_ids": [
+      "ember-yearly-electricity--ed-2026-12-01--values",
+      "usda-fas-cotton-wmt--ed-2026-12--values",
+      "mapa-base--ed-atual--geometry",
+      "icones-recursos--ed-atual--icons",
+      "modatlas--ed-atual--editorial",
+      "modatlas--ed-atual--code",
+      "fonte-wdxl-lubrifont--ed-atual--font",
+      "fonte-saira--ed-atual--font",
+      "fonte-saira-condensed--ed-atual--font",
+      "fonte-saira-extra-condensed--ed-atual--font",
+      "fonte-ubuntu-mono--ed-atual--font",
+      "unicode-cldr--ed-48--names"
+    ],
+    "decided_by": "Felipe Fonseca da Silva",
+    "decided_at": "2027-01-01"
+  }
+]

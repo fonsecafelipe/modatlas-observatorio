@@ -1,0 +1,8 @@
+{
+  "release_id": "demo-b",
+  "index_sha256": "e71b4a736b1e717097d0a5e812736bb73bc2f2f48e85e2514a3fb63772259f5c",
+  "previous_release_id": "demo-a",
+  "decided_on": "2026-12-22",
+  "reason": "Seleção inicial do ensaio fictício (#56)",
+  "reference": null
+}

@@ -1,0 +1,10 @@
+{
+  "package_id": "demo-celulose",
+  "primary": "curadoria",
+  "backup": "apoio",
+  "state": "active",
+  "last_check": null,
+  "result": null,
+  "evidence": null,
+  "next_review": "2027-01-15"
+}

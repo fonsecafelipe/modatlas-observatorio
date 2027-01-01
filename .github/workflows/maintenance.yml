@@ -1,0 +1,34 @@
+# SPDX-FileCopyrightText: 2026 Felipe Fonseca
+# SPDX-License-Identifier: AGPL-3.0-only
+name: Data maintenance
+
+# Só abre issues quando a variável de repositório MAINTENANCE_ISSUES vale "true". Sem ela, apenas simula.
+on:
+  schedule:
+    - cron: '17 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+# Duas execuções simultâneas poderiam abrir o mesmo alerta.
+concurrency:
+  group: data-maintenance
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: Check review schedule
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          APPLY: ${{ vars.MAINTENANCE_ISSUES == 'true' && '--apply' || '' }}
+        run: node scripts/check-maintenance.mjs $APPLY

@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Felipe Fonseca -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ModAtlas · Direção visual: propostas B e C</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500..800&family=Archivo:wdth,wght@100..125,400..800&family=Inter:wght@400..700&display=swap">
+<link rel="stylesheet" href="../ux-01/wireframe.css">
+<link rel="stylesheet" href="../ux-01/vistas.css">
+<link rel="stylesheet" href="direcao.css">
+</head>
+<body data-tela="pc" data-proposta="B">
+<header class="prancha-topo">
+  <h1>Direção visual</h1>
+  <div class="grupo" role="group" aria-label="Proposta">
+    <button data-proposta="B">B · Tintas têxteis</button><button data-proposta="C">C · Digital</button></div>
+  <i data-controles></i>
+  <div class="grupo" role="group" aria-label="Ver movimento"><span>Ver movimento</span>
+    <button data-momento="entrada">Entrada do mapa</button><button data-momento="segundo">Segundo tema</button><button data-momento="divisao">Divisão</button></div>
+  <label class="grupo"><span>Ver como</span><select id="visao">
+    <option value="">visão típica</option><option value="protanopia">protanopia</option><option value="deuteranopia">deuteranopia</option><option value="tritanopia">tritanopia</option><option value="cinza">escala de cinza</option></select></label>
+  <p id="aviso" role="status"></p>
+</header>
+<main id="quadros"></main>
+<script type="module" src="propostas.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+[
+  {
+    "method_id": "razao-renovavel",
+    "version": "1.0.0",
+    "operation": "ratio",
+    "factor": 100,
+    "input_unit": "TWh",
+    "output_unit": "%",
+    "precision": 3,
+    "tolerance": 0,
+    "missing": "propagate_null"
+  }
+]

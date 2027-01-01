@@ -1,0 +1,9 @@
+LICENSE text eol=lf
+LICENSES/* text eol=lf
+src/map-detail.json text eol=lf
+src/map.svg text eol=lf
+packages/** text eol=lf
+packages-nao-comercial/** text eol=lf
+# Entram na página, e a autorização fixa os bytes dela (docs/HOSPEDAGEM.md).
+src/** text=auto eol=lf
+CITATION.cff text eol=lf

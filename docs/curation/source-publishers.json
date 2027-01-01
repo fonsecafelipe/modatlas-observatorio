@@ -1,0 +1,452 @@
+[
+  {
+    "source_id": "icac-world-cotton-statistics",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "fao-forestry-production-trade",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "fao-pulp-paper-capacities",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "eurostat-agricultural-production",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "usda-nass-hemp-2026",
+    "publisher_type": "state",
+    "publisher_territory": "USA",
+    "note": null
+  },
+  {
+    "source_id": "alliance-flax-linen-hemp",
+    "publisher_type": "sector_association",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "iwto-statistics",
+    "publisher_type": "sector_association",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "rubber-board-india",
+    "publisher_type": "state",
+    "publisher_territory": "IND",
+    "note": null
+  },
+  {
+    "source_id": "thai-oae-rubber",
+    "publisher_type": "state",
+    "publisher_territory": "THA",
+    "note": null
+  },
+  {
+    "source_id": "irsg-statistics",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "china-nbs-2025",
+    "publisher_type": "state",
+    "publisher_territory": "CHN",
+    "note": null
+  },
+  {
+    "source_id": "eurostat-prodcom",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": "Órgão estatístico da União Europeia."
+  },
+  {
+    "source_id": "unido-indstat4",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "bgs-world-mineral-statistics",
+    "publisher_type": "state",
+    "publisher_territory": "GBR",
+    "note": null
+  },
+  {
+    "source_id": "world-mining-data-2026",
+    "publisher_type": "state",
+    "publisher_territory": "AUT",
+    "note": null
+  },
+  {
+    "source_id": "anm-ral",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "iea-critical-minerals-2026",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "cochilco-lithium",
+    "publisher_type": "state",
+    "publisher_territory": "CHL",
+    "note": null
+  },
+  {
+    "source_id": "china-miit-rare-earths",
+    "publisher_type": "state",
+    "publisher_territory": "CHN",
+    "note": null
+  },
+  {
+    "source_id": "jodi-oil",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "jodi-gas",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "anp-anuario-2026",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "epe-ben-2026",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "destatis-electricity-2025",
+    "publisher_type": "state",
+    "publisher_territory": "DEU",
+    "note": "Publicação do Destatis com dados do grupo setorial AGEB."
+  },
+  {
+    "source_id": "uba-electricity-carbon-2025",
+    "publisher_type": "state",
+    "publisher_territory": "DEU",
+    "note": null
+  },
+  {
+    "source_id": "sfoe-electricity-2025",
+    "publisher_type": "state",
+    "publisher_territory": "CHE",
+    "note": null
+  },
+  {
+    "source_id": "sfoe-enstat-electricity-balance",
+    "publisher_type": "state",
+    "publisher_territory": "CHE",
+    "note": null
+  },
+  {
+    "source_id": "bgr-energy-data",
+    "publisher_type": "state",
+    "publisher_territory": "DEU",
+    "note": null
+  },
+  {
+    "source_id": "comex-stat",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "swissimpex",
+    "publisher_type": "state",
+    "publisher_territory": "CHE",
+    "note": null
+  },
+  {
+    "source_id": "cobalt-institute-market-report",
+    "publisher_type": "sector_association",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "irenastat-power-capacity",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "textile-exchange-mmr-2026",
+    "publisher_type": "nonprofit",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "the-fiber-year-2026",
+    "publisher_type": "company",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "cntac-ccfa-chemical-fiber-2025",
+    "publisher_type": "sector_association",
+    "publisher_territory": "CHN",
+    "note": null
+  },
+  {
+    "source_id": "acfif-chemical-fiber-industry",
+    "publisher_type": "sector_association",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "jcfa-chemical-fiber-trends-2025",
+    "publisher_type": "sector_association",
+    "publisher_territory": "JPN",
+    "note": "Também publica volumes de outros países, que não são estatística oficial deles."
+  },
+  {
+    "source_id": "asfi-mmf-statistics-2025",
+    "publisher_type": "sector_association",
+    "publisher_territory": "IND",
+    "note": null
+  },
+  {
+    "source_id": "matexil-annual-report-2023-24",
+    "publisher_type": "sector_association",
+    "publisher_territory": "IND",
+    "note": "Conselho de promoção de exportações que representa o setor. Classificação aprovada em 22/12/2026 com base no relatório 2023–24, pp. 6 e 23 (ver docs/REVISAO-DADOS.md)."
+  },
+  {
+    "source_id": "un-comtrade",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "oec-baci",
+    "publisher_type": "company",
+    "publisher_territory": null,
+    "note": "Plataforma privada que redistribui a base do CEPII."
+  },
+  {
+    "source_id": "eurostat-prodcom-sold-2025",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "cepii-baci-hs22-202601",
+    "publisher_type": "research",
+    "publisher_territory": "FRA",
+    "note": null
+  },
+  {
+    "source_id": "textile-exchange-mmr-2026-release",
+    "publisher_type": "nonprofit",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "ccfa-polyester-filament-2025-public",
+    "publisher_type": "media",
+    "publisher_territory": "CHN",
+    "note": "Dado setorial da CCFA conhecido por republicação na imprensa."
+  },
+  {
+    "source_id": "ccfa-polyester-staple-2025-public",
+    "publisher_type": "media",
+    "publisher_territory": "CHN",
+    "note": "Dado setorial da CCFA conhecido por republicação na imprensa."
+  },
+  {
+    "source_id": "textile-commissioner-mmf-2024-25",
+    "publisher_type": "state",
+    "publisher_territory": "IND",
+    "note": null
+  },
+  {
+    "source_id": "japan-meti-estat-chemical-fibres",
+    "publisher_type": "state",
+    "publisher_territory": "JPN",
+    "note": null
+  },
+  {
+    "source_id": "taiwan-moea-industrial-production-mmf",
+    "publisher_type": "state",
+    "publisher_territory": "TWN",
+    "note": null
+  },
+  {
+    "source_id": "taiwan-moea-industrial-product-classification-revision-2026",
+    "publisher_type": "state",
+    "publisher_territory": "TWN",
+    "note": null
+  },
+  {
+    "source_id": "kcfa-chemical-fiber-handbook-2025",
+    "publisher_type": "sector_association",
+    "publisher_territory": "KOR",
+    "note": null
+  },
+  {
+    "source_id": "statista-kcfa-polyester-filament-historical",
+    "publisher_type": "company",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "statista-kcfa-polyester-staple-historical",
+    "publisher_type": "company",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "apr-sustainability-report-2025",
+    "publisher_type": "company",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "lenzing-annual-report-2025-capacities",
+    "publisher_type": "company",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "canopy-hot-button-lenzing-2025",
+    "publisher_type": "nonprofit",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "wikidata-pangkalan-kerinci-coordinate",
+    "publisher_type": "community",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "mapcarta-purwakarta-coordinate",
+    "publisher_type": "company",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "usda-fas-cotton-wmt",
+    "publisher_type": "state",
+    "publisher_territory": "USA",
+    "note": null
+  },
+  {
+    "source_id": "faostat-qcl",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "usgs-mcs-2026",
+    "publisher_type": "state",
+    "publisher_territory": "USA",
+    "note": null
+  },
+  {
+    "source_id": "iea-gcmo-2025",
+    "publisher_type": "intergovernmental",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "energy-institute-statistical-review",
+    "publisher_type": "nonprofit",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "owid-electricity-mix",
+    "publisher_type": "research",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "ember-yearly-electricity",
+    "publisher_type": "nonprofit",
+    "publisher_territory": null,
+    "note": null
+  },
+  {
+    "source_id": "abrafas-estatisticas-anuais-2025",
+    "publisher_type": "sector_association",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "ibge-pia-produto-2024",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "abipet-censo-reciclagem-pet-2024",
+    "publisher_type": "sector_association",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "conab-safra-graos-2026-27-3",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "ibge-pam-2025",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "ibge-pevs-2025",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "ibge-ppm-2025",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "anm-sumario-mineral-2026",
+    "publisher_type": "state",
+    "publisher_territory": "BRA",
+    "note": null
+  },
+  {
+    "source_id": "usgs-myb-cobalt-2023",
+    "publisher_type": "state",
+    "publisher_territory": "USA",
+    "note": null
+  },
+  {
+    "source_id": "eia-international-crude-oil",
+    "publisher_type": "state",
+    "publisher_territory": "USA",
+    "note": null
+  }
+]

@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Felipe Fonseca -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ModAtlas · Refinamentos da direção B</title>
+<link rel="stylesheet" href="../ux-01/wireframe.css">
+<link rel="stylesheet" href="../ux-01/vistas.css">
+<link rel="stylesheet" href="../direcao-visual-exploracoes/exploracoes.css">
+<link rel="stylesheet" href="refinamentos.css">
+</head>
+<body data-tela="pc" data-proposta="arquivo" data-refino="institucional">
+<header class="prancha-topo">
+  <h1>ModAtlas / Direção B</h1>
+  <div class="grupo escolhas" role="group" aria-label="Refinamento">
+    <button data-refino="institucional" aria-pressed="true">B1 · Acervo</button>
+    <button data-refino="expressivo" aria-pressed="false">B2 · Conexões</button>
+    <button data-refino="analitico" aria-pressed="false">B3 · Instrumento</button>
+  </div>
+  <i data-controles></i>
+  <label class="grupo"><span>Mapa</span><select id="paleta"><option value="original">Padrão</option><option value="cinza">Sem cor</option></select></label>
+  <label class="grupo movimento"><input id="reduzir" type="checkbox"> Reduzir movimento</label>
+  <p id="aviso" role="status"></p>
+</header>
+<main id="quadros"></main>
+<script type="module" src="refinamentos.mjs"></script>
+</body>
+</html>

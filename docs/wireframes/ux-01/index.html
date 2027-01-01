@@ -1,0 +1,147 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Felipe Fonseca -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UX-01 · Rodada 1: direções A e B</title>
+<link rel="stylesheet" href="wireframe.css">
+</head>
+<body data-tela="pc">
+<header class="prancha-topo">
+  <h1>UX-01 · Rodada 1: A e B</h1>
+  <div class="grupo" role="group" aria-label="Quadro"><span>Quadro</span>
+    <button data-quadro="1">1. Mapa neutro</button><button data-quadro="2">2. Temas aberto</button></div>
+  <div class="grupo" role="group" aria-label="Tela"><span>Tela</span>
+    <button data-tela="pc">Computador</button><button data-tela="celular">Celular</button></div>
+  <a href="rodada-2.html">Ir para a rodada 2</a>
+  <p id="aviso" role="status"></p>
+</header>
+<main id="quadros"></main>
+<script type="module">
+import { ficha, eixosHtml, buscaHtml, listaHtml, carregar } from './comum.mjs';
+const DICA = 'Os botões funcionam: abra Temas, busque, filtre por eixo e escolha um tema.';
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const estado = { quadro: 1, tela: 'pc', tema: null };
+let temas = [], mapa = '';
+const avisar = t => { $('#aviso').textContent = t; };
+
+const demo = '<div class="demo">Demonstração: dados fictícios, não usar em pesquisa</div>';
+const nav = '<button aria-current="page">Explorar</button><button>Aprender</button><button>Sobre</button>';
+const vista = '<div class="vista"><div class="par" role="group" aria-label="Representação"><button aria-pressed="true">Mapa</button><button disabled title="Disponível depois de escolher um tema">Tabela</button></div><button>Compartilhar</button></div>';
+const fonte = '<div class="fonte"><span>Nenhum tema no mapa</span><span>Base: Natural Earth</span></div>';
+const convite = '<div class="inicio"><button class="abrir" data-abrir>Temas</button><p>Escolha um tema para começar.</p></div>';
+const leitura = q => `<div class="abas" role="group" aria-label="Leitura da vista">${(q.abas).map(a => `<button data-aba="${a}" aria-pressed="${q.aba === a}">${a}</button>`).join('')}</div>`;
+const vazioLeitura = a => `<p>${a === 'Legenda' ? 'A legenda aparece' : 'A análise aparece'} quando houver um tema no mapa.</p>`;
+
+function montarA(q, pc, aberto) {
+  if (pc) return `${demo}<div class="cab"><strong>ModAtlas</strong><nav aria-label="Principal">${nav}</nav><button class="util">Português</button><button class="util">Ajuda</button></div>
+    <div class="corpo"><div class="palco"><div class="mapa">${mapa}</div>${vista}${aberto ? `<section class="painel" aria-label="Temas"><div class="topo">${buscaHtml}<button class="fechar" data-fechar>Fechar</button>${eixosHtml(q)}</div><div class="rolagem lista"></div><div class="rolagem previa"></div></section>` : convite}${fonte}</div></div>`;
+  return `${demo}<div class="cab"><strong>ModAtlas</strong><button class="util">PT</button><button class="util">Ajuda</button></div>
+    <div class="corpo"><div class="palco">${vista}<div class="mapa">${mapa}</div>${fonte}</div>${convite}${aberto ? `<section class="gaveta" style="top:72px" aria-label="Temas"><div class="topo"><div class="tit"><span>Temas</span><button class="fechar" data-fechar>Voltar ao mapa</button></div>${buscaHtml}${eixosHtml(q)}</div><div class="rolagem lista"></div></section>` : ''}</div><nav class="base" aria-label="Principal">${nav}</nav>`;
+}
+function montarB(q, pc, aberto) {
+  if (pc) return `${demo}<div class="cab"><strong>ModAtlas</strong><nav aria-label="Principal">${nav}</nav><button class="util">Português</button><button class="util">Ajuda</button></div>
+    <div class="corpo"><aside class="coluna" aria-label="Temas e leitura"><div class="topo"><h3>Temas</h3>${buscaHtml}</div><div class="rolagem lista"></div><div class="leitura">${leitura(q)}<div data-leitura></div></div></aside>
+    <div class="palco"><div class="mapa" style="padding-top:64px">${mapa}</div>${vista}${fonte}</div></div>`;
+  return `${demo}<div class="cab"><strong>ModAtlas</strong><button class="util">PT</button><button class="util">Ajuda</button></div>
+    <div class="corpo"><div class="palco">${vista}<div class="mapa">${mapa}</div>${fonte}</div><section class="gaveta" style="top:${aberto ? 72 : 338}px" aria-label="Temas e leitura">${leitura(q)}<div data-temas style="display:contents"><div class="topo">${buscaHtml}</div><div class="rolagem lista"></div></div><div data-leitura></div>${aberto ? '<button class="fechar" data-fechar style="margin:10px 14px">Voltar ao mapa</button>' : ''}</section></div><nav class="base" aria-label="Principal">${nav}</nav>`;
+}
+
+const NOTAS = {
+  A: { pc: ['O mapa usa toda a largura. Temas abre por cima, com prévia antes da escolha.', 'Ao passar por um tema, a prévia mostra unidade, período e tipo de mapa.'],
+    celular: ['Só o mapa e o botão Temas, embaixo, ao alcance do polegar.', 'Temas sobe em uma gaveta alta. Só aparece quando é chamada.'] },
+  B: { pc: ['Os temas ficam sempre à vista. Legenda e análise têm lugar fixo na mesma coluna.', 'Os indicadores abrem dentro da própria lista, sem cobrir o mapa.'],
+    celular: ['A gaveta fica sempre presente, com abas para temas, legenda e análise.', 'Ao tocar em um tema, a gaveta sobe e mostra os indicadores.'] },
+};
+const NOMES = { A: 'Direção A: mapa amplo', B: 'Direção B: coluna fixa' };
+
+function desenhar(focoEm) {
+  const pc = estado.tela === 'pc', aberto = estado.quadro === 2;
+  document.body.dataset.tela = estado.tela;
+  $$('[data-quadro]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.quadro === estado.quadro));
+  $$('.grupo [data-tela]').forEach(b => b.setAttribute('aria-pressed', b.dataset.tela === estado.tela));
+  $('#quadros').innerHTML = ['A', 'B'].map(d => `<section class="direcao ${pc ? 'pc' : 'cel'}" data-d="${d}"><h2>${NOMES[d]}</h2><p>${NOTAS[d][estado.tela][estado.quadro - 1]} <span data-area></span></p><div class="moldura"><div class="tela"></div></div></section>`).join('');
+  $$('.direcao').forEach(sec => ligar(sec, sec.dataset.d, pc, aberto));
+  escalar();
+  avisar(DICA);
+  if (focoEm) $(`[data-d="${focoEm}"] ${aberto ? '.busca' : '[data-abrir], .busca'}`)?.focus({ preventScroll: true });
+}
+
+function ligar(sec, d, pc, aberto) {
+  const arvore = d === 'B', tela = $('.tela', sec);
+  const abas = arvore && !pc ? ['Temas', 'Legenda', 'Análise'] : ['Legenda', 'Análise'];
+  const q = { texto: '', eixo: 'todos', tema: arvore && estado.tema || (aberto && pc ? 'algodao' : null), abertos: new Set(aberto ? [temas.find(t => t.id === estado.tema)?.family || 'materiais'] : []), abas, aba: abas[0] };
+  tela.innerHTML = (arvore ? montarB : montarA)(q, pc, aberto);
+  const lista = () => {
+    const el = $('.lista', tela); if (!el) return;
+    const y = el.scrollTop, t = temas.find(x => x.id === q.tema);
+    el.innerHTML = !arvore && !pc && t ? `<button class="linha" data-voltar><span>← Todos os temas</span></button>${ficha(t)}` : listaHtml(q, arvore);
+    el.scrollTop = !arvore && !pc && t ? 0 : y;
+    const p = $('.previa', tela); if (p) p.innerHTML = t ? ficha(t) : '<p>Passe por um tema para ver a prévia.</p>';
+  };
+  const ler2 = () => {
+    const temaAba = q.aba === 'Temas', bloco = $('[data-temas]', tela), l = $('[data-leitura]', tela);
+    if (bloco) bloco.style.display = temaAba ? 'contents' : 'none';
+    if (l) l.style.flex = temaAba ? 'none' : '1';
+    if (l) l.innerHTML = temaAba ? '' : `<div class="leitura" style="border:0">${vazioLeitura(q.aba)}</div>`;
+    $$('[data-aba]', tela).forEach(b => b.setAttribute('aria-pressed', b.dataset.aba === q.aba));
+  };
+  const refocar = s => $(s, tela)?.focus({ preventScroll: true });
+  const aplicar = (t, i) => avisar(`Direção ${d}: “${t.label}, ${t.stages[i].label}” iria para o mapa. A vista com tema é o próximo quadro a desenhar.`);
+  const previa = e => { // só a direção A no computador tem prévia ao passar ou focar
+    const b = e.target.closest('[data-tema]'); if (arvore || !pc || !b || q.tema === b.dataset.tema) return;
+    q.tema = b.dataset.tema; $$('[data-tema]', tela).forEach(x => x.setAttribute('aria-pressed', x === b));
+    $('.previa', tela).innerHTML = ficha(temas.find(x => x.id === q.tema));
+  };
+  tela.addEventListener('mouseover', previa); tela.addEventListener('focusin', previa);
+  tela.addEventListener('input', e => { if (e.target.matches('.busca')) { q.texto = e.target.value; if (!arvore && !pc) q.tema = null; lista(); } });
+  tela.addEventListener('keydown', e => { if (e.key === 'Escape' && aberto && (!arvore || !pc)) { estado.quadro = 1; desenhar(d); } });
+  tela.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return; const k = b.dataset;
+    if ('abrir' in k) { estado.quadro = 2; return desenhar(d); }
+    if ('fechar' in k) { estado.quadro = 1; return desenhar(d); }
+    if (k.eixo) { q.eixo = k.eixo; $$('[data-eixo]', tela).forEach(x => x.setAttribute('aria-pressed', x === b)); return lista(); }
+    if ('limpar' in k) { q.texto = ''; q.eixo = 'todos'; $('.busca', tela).value = ''; $$('[data-eixo]', tela).forEach(x => x.setAttribute('aria-pressed', x.dataset.eixo === 'todos')); lista(); return refocar('.busca'); }
+    if (k.ramo) { q.abertos.has(k.ramo) ? q.abertos.delete(k.ramo) : q.abertos.add(k.ramo); lista(); return refocar(`[data-ramo="${k.ramo}"]`); }
+    if ('voltar' in k) { const id = q.tema; q.tema = null; lista(); return refocar(`[data-tema="${id}"]`); }
+    if (k.aba) { q.aba = k.aba; return ler2(); }
+    if (k.ver) return aplicar(temas.find(t => t.id === k.ver), +k.i);
+    if ('contexto' in k) return avisar(`Direção ${d}: abriria a ficha do tema, sem mudar o mapa.`);
+    if (k.tema) {
+      const t = temas.find(x => x.id === k.tema);
+      if (t.stages.length === 1) { if (!arvore && pc) { q.tema = t.id; } avisar(''); return aplicar(t, 0); } // DDR-019: opção única entra direto
+      if (arvore && !pc && !aberto) { estado.quadro = 2; estado.tema = t.id; desenhar(); return document.querySelector(`[data-d="B"] [data-tema="${t.id}"]`)?.focus({ preventScroll: true }); } // a gaveta sobe
+      q.tema = arvore && q.tema === t.id ? null : t.id; lista();
+      return refocar(!arvore && !pc ? '[data-voltar]' : `[data-tema="${t.id}"]`);
+    }
+    avisar('Este botão ainda não tem quadro nesta rodada.');
+  });
+  if (arvore) estado.tema = null;
+  lista(); ler2();
+}
+
+function escalar() {
+  $$('.direcao').forEach(sec => {
+    const [w, h] = sec.classList.contains('pc') ? [1440, 810] : [390, 844];
+    const m = $('.moldura', sec), e = Math.min(1, m.clientWidth / w);
+    $('.tela', sec).style.transform = `scale(${e})`; m.style.height = `${h * e}px`;
+    const s = $('.mapa svg', sec).getBoundingClientRect(), f = Math.min(s.width / 1000, s.height / 520) / e;
+    $('[data-area]', sec).textContent = `Desenho do mapa: ${Math.round(1000 * f)}\u00a0×\u00a0${Math.round(520 * f)}\u00a0px.`;
+  });
+}
+addEventListener('resize', escalar);
+$('.prancha-topo').addEventListener('click', e => {
+  const k = e.target.closest('button')?.dataset; if (!k || !mapa) return;
+  if (k.quadro) estado.quadro = +k.quadro; if (k.tela) estado.tela = k.tela; desenhar();
+});
+try {
+  ({ temas, mapa } = await carregar());
+} catch (e) {
+  $('#quadros').innerHTML = '<p>Não foi possível ler o mapa e os temas. Abra esta página por um servidor local, como explica o README desta pasta.</p>';
+}
+if (mapa) desenhar();
+</script>
+</body>
+</html>

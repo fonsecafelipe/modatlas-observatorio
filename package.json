@@ -1,0 +1,22 @@
+{
+  "name": "modatlas",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build:portable": "node scripts/build-portable.mjs",
+    "build:demo-portable": "node scripts/build.mjs --portable",
+    "build": "node scripts/build.mjs",
+    "build:web": "node scripts/build-web.mjs",
+    "test": "node --test",
+    "validate": "node --test tests/demo.test.mjs",
+    "serve": "npm run build && node scripts/serve.mjs",
+    "serve:web": "npm run build:web && node scripts/serve.mjs --web",
+    "validate:packages": "node scripts/validate-packages.mjs",
+    "packages": "node scripts/packages.mjs",
+    "edition": "node scripts/edition.mjs",
+    "ci:local": "node scripts/ci-local.mjs",
+    "maintenance:check": "node scripts/check-maintenance.mjs"
+  }
+}

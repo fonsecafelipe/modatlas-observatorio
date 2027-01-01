@@ -1,0 +1,70 @@
+{
+  "selections": [
+    {
+      "id": "geracao",
+      "label": "Geração de eletricidade",
+      "as": "layer",
+      "series_id": "eletricidade-geracao",
+      "source_id": "ember-yearly-electricity",
+      "edition_id": "ed-2026-12-01",
+      "dimensions": {},
+      "period": {
+        "mode": "common",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "layer": {
+        "resource_id": "eletricidade",
+        "stage_id": "geracao",
+        "stage_type": "energy_context"
+      }
+    },
+    {
+      "id": "intensidade-carbono",
+      "label": "Intensidade de carbono da eletricidade",
+      "as": "layer",
+      "series_id": "eletricidade-intensidade-carbono",
+      "source_id": "ember-yearly-electricity",
+      "edition_id": "ed-2026-12-01",
+      "dimensions": {},
+      "period": {
+        "mode": "common",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "layer": {
+        "resource_id": "eletricidade",
+        "stage_id": "intensidade-carbono",
+        "stage_type": "energy_context"
+      }
+    },
+    {
+      "id": "renovaveis",
+      "label": "Participação renovável na geração",
+      "as": "layer",
+      "series_id": "eletricidade-renovaveis",
+      "source_id": "ember-yearly-electricity",
+      "edition_id": "ed-2026-12-01",
+      "dimensions": {},
+      "period": {
+        "mode": "common",
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "layer": {
+        "resource_id": "eletricidade",
+        "stage_id": "renovaveis",
+        "stage_type": "energy_context"
+      }
+    }
+  ],
+  "publishers": [],
+  "credits": [
+    {
+      "source_id": "ember-yearly-electricity",
+      "edition_id": "ed-2026-12-01",
+      "component": "values",
+      "text": "Ember, Yearly Electricity Data (https://ember-energy.org/data/yearly-electricity-data/), edição de 01/12/2026, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Recorte de 2025 e associação à geometria pelo ModAtlas. Na participação renovável, Etiópia e Islândia, publicadas pouco acima de 100%, aparecem como 100% no mapa, e a tabela mantém o valor original."
+    }
+  ]
+}

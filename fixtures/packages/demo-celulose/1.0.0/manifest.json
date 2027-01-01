@@ -1,0 +1,65 @@
+{
+  "contract_version": "0.1.0",
+  "package_id": "demo-celulose",
+  "version": "1.0.0",
+  "history": {
+    "debut_reason": "Primeira edição fictícia"
+  },
+  "state": "synthetic",
+  "maintainers": {
+    "primary": "curadoria",
+    "backup": "apoio"
+  },
+  "cadence": "annual",
+  "first_review": "2027-01-15",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 90,
+      "records": null,
+      "sha256": "9325506f0b7938cd575c73c777ca23d414382e20ce74feaf1f9570886fb2bf54"
+    },
+    {
+      "path": "README.md",
+      "bytes": 566,
+      "records": null,
+      "sha256": "8071a52930385d92d467447e7aad5278118b877a5d45c5611c108966a8923d45"
+    },
+    {
+      "path": "entities.json",
+      "bytes": 337,
+      "records": 3,
+      "sha256": "77b0b50b2245390d7cc8a09eb0b67a5541791dd1ab84160b4039d9d4d6b2f85a"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 524,
+      "records": 2,
+      "sha256": "879b771ae8c346f6b49516f7870c5779db50c2911f8f7d6cd551d4630f5e187c"
+    },
+    {
+      "path": "methods.json",
+      "bytes": 238,
+      "records": 1,
+      "sha256": "aee05839d648eb09dd875cdf005a8ebdb06914e7f93cefeabf6fcea71a4a149c"
+    },
+    {
+      "path": "observations.json",
+      "bytes": 2494,
+      "records": 4,
+      "sha256": "eee5a1fc69c52ab27cf09230296d03b13add1bfc632774bb721f374b0172b7ec"
+    },
+    {
+      "path": "series.json",
+      "bytes": 725,
+      "records": 1,
+      "sha256": "fd25978b2fed9ff9fe04f0067114899a9348f3cf63977a292fa6fc1a9540ab08"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 849,
+      "records": 2,
+      "sha256": "4680e27fb772ea94bb9521a4d3b86e7d3c23e478e3d62f8650f3fc5431f5df03"
+    }
+  ]
+}

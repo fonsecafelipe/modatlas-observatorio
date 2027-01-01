@@ -1,0 +1,56 @@
+[
+  {
+    "source_id": "mapa-base",
+    "edition_id": "ed-atual",
+    "edition_identified": true,
+    "notes": "Natural Earth Admin 0 – Countries 5.1.2, escala 1:50 milhões, 242 unidades territoriais. Em 23/12/2026 o responsável aprovou a escala e a estratégia de vista mundial simplificada (src/map.svg) e ampliação integral (src/map-detail.json). Revisão do responsável registrada em 23/12/2026, não independente. Direitos na decisão 40. Ver LICENSING.md."
+  },
+  {
+    "source_id": "icones-recursos",
+    "edition_id": "ed-atual",
+    "edition_identified": true,
+    "notes": "Objeto Git 6574f542ba47b19ec43d0e52dd0026c4a29f9f74 de src/resource-icons.svg. Feito com IA, sob orientação do responsável, confirmado em 22/12/2026. Uma mudança no arquivo exige nova conferência. Ver LICENSING.md."
+  },
+  {
+    "source_id": "modatlas",
+    "edition_id": "ed-atual",
+    "edition_identified": true,
+    "notes": "Textos da página, código e estilos do próprio repositório. A autorização de cada edição fixa a versão pelos resumos assets_sha256 e html_sha256. Uma mudança em qualquer desses arquivos exige nova autorização. Revisão do responsável em 23/12/2026, não independente, com os textos então aprovados em EDU-01-REVISAO.md. A identificação não libera o componente. Ver LICENSING.md."
+  },
+  {
+    "source_id": "fonte-wdxl-lubrifont",
+    "edition_id": "ed-atual",
+    "edition_identified": true,
+    "notes": "WDXL Lubrifont SC de google/fonts, pasta ofl/wdxllubrifontsc, commit ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9. O SHA-256 da original e o de cada recorte estão em src/fonts/fonts.json. A identificação não libera o componente."
+  },
+  {
+    "source_id": "fonte-saira",
+    "edition_id": "ed-atual",
+    "edition_identified": true,
+    "notes": "Saira de google/fonts, pasta ofl/saira, commit ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9. O SHA-256 da original e o de cada recorte estão em src/fonts/fonts.json. A identificação não libera o componente."
+  },
+  {
+    "source_id": "fonte-saira-condensed",
+    "edition_id": "ed-atual",
+    "edition_identified": true,
+    "notes": "Saira Condensed de google/fonts, pasta ofl/sairacondensed, commit ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9. O SHA-256 da original e o de cada recorte estão em src/fonts/fonts.json. A identificação não libera o componente."
+  },
+  {
+    "source_id": "fonte-saira-extra-condensed",
+    "edition_id": "ed-atual",
+    "edition_identified": true,
+    "notes": "Saira Extra Condensed de google/fonts, pasta ofl/sairaextracondensed, commit ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9. O SHA-256 da original e o de cada recorte estão em src/fonts/fonts.json. A identificação não libera o componente."
+  },
+  {
+    "source_id": "fonte-ubuntu-mono",
+    "edition_id": "ed-atual",
+    "edition_identified": true,
+    "notes": "Ubuntu Mono de google/fonts, pasta ufl/ubuntumono, commit ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9. O SHA-256 da original e o de cada recorte estão em src/fonts/fonts.json. A identificação não libera o componente."
+  },
+  {
+    "source_id": "unicode-cldr",
+    "edition_id": "ed-48",
+    "edition_identified": true,
+    "notes": "Unicode CLDR 48, nomes de territórios em português (pt), etiqueta release-48, commit acd6d88ae493633240e19a87a721076a8a75c310. 55 dos 242 nomes de fixtures/countries.json, incluídos em 23/12/2026 (ad912b0). A identificação não libera o componente. Ver THIRD-PARTY-NOTICES.md."
+  }
+]

@@ -1,0 +1,19 @@
+# Dados não liberados e ativos restaurados localmente nunca são versionados. Dados abertos ficam em packages/.
+/data/
+/local/
+/private/
+.packages-staging-*/
+/archive/
+/dist/
+/index.html
+/src/assets/
+/docs/history/
+/mocks/
+*.bundle
+*.zip
+*.xlsx
+*.csv
+*.env
+.env*
+node_modules/
+__pycache__/

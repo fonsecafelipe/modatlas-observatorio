@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Felipe Fonseca -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ModAtlas / Atlas vivo</title>
+<link rel="stylesheet" href="../ux-01/wireframe.css">
+<link rel="stylesheet" href="../ux-01/vistas.css">
+<link rel="stylesheet" href="../direcao-visual-exploracoes/exploracoes.css">
+<link rel="stylesheet" href="../direcao-b-refinamentos/refinamentos.css"><link rel="stylesheet" href="autoral.css">
+</head>
+<body data-tela="pc" data-proposta="arquivo" data-refino="institucional" data-autoral="atlas-vivo">
+<header class="prancha-topo">
+  <h1>ModAtlas / Atlas vivo</h1>
+  <i data-controles></i>
+  <label class="grupo"><span>Mapa</span><select id="paleta"><option value="original">Padrão</option><option value="cinza">Sem cor</option></select></label>
+  <label class="grupo movimento"><input id="reduzir" type="checkbox"> Reduzir movimento</label>
+  <p id="aviso" role="status"></p>
+</header>
+<main id="quadros"></main>
+<script type="module" src="autoral.mjs"></script>
+</body>
+</html>

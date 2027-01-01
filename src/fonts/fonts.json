@@ -1,0 +1,94 @@
+{
+ "repository": "https://github.com/google/fonts",
+ "commit": "ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9",
+ "fonts": [
+  {
+   "file": "logo.woff2",
+   "family": "ModAtlas Logo",
+   "weight": "400",
+   "source": "ofl/wdxllubrifontsc/WDXLLubrifontSC-Regular.ttf",
+   "rights_source": "fonte-wdxl-lubrifont",
+   "sha256": "2abce8ee7b55c01532c74bcb87169a94c472bd0223d8d1686586fe0a572d73f2",
+   "source_sha256": "0134ed261d56aab8fa1860df677858c5d0d3ca899b2aa5430581c458a752e914",
+   "characters": "AMadlost",
+   "not_in_source": ""
+  },
+  {
+   "file": "title-600.woff2",
+   "family": "ModAtlas Titulo",
+   "weight": "500 600",
+   "source": "ofl/sairacondensed/SairaCondensed-SemiBold.ttf",
+   "rights_source": "fonte-saira-condensed",
+   "sha256": "bfcf8a1f4f04217a66bfb7996f1d4b18e72c48e4d5277a56785110beccfabdaa",
+   "source_sha256": "30f8ed4d078211003a9715c80c51ce031bab5c9a17e8771182e4c4599205634b",
+   "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ª°³·ºÀÁÂÃÇÉÊÍÓÔÕ×ÚÜàáâãçéêíóôõúü–—‘’“”…←→−",
+   "not_in_source": " ₂⋯"
+  },
+  {
+   "file": "title-700.woff2",
+   "family": "ModAtlas Titulo",
+   "weight": "700 800",
+   "source": "ofl/sairacondensed/SairaCondensed-Bold.ttf",
+   "rights_source": "fonte-saira-condensed",
+   "sha256": "0b962204d141925247b3b6752a2ec64064cc5fa427e9127833712022fc108b6c",
+   "source_sha256": "560297e4bccfb8c6e643095e716b5ea2ea9d7289801ddd79ab901698ffb0dee6",
+   "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ª°³·ºÀÁÂÃÇÉÊÍÓÔÕ×ÚÜàáâãçéêíóôõúü–—‘’“”…←→−",
+   "not_in_source": " ₂⋯"
+  },
+  {
+   "file": "text.woff2",
+   "family": "ModAtlas Texto",
+   "weight": "400 700",
+   "source": "ofl/saira/Saira[wdth,wght].ttf",
+   "rights_source": "fonte-saira",
+   "sha256": "2bd737431eb6084a896820045e8d1f36892cb586c93d1570a36b586b19cb4a18",
+   "source_sha256": "9d050fc5a01c85f74c4257c207d50b55d1e40c37308c642f974a2c5003231dde",
+   "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ª°³·ºÀÁÂÃÇÉÊÍÓÔÕ×ÚÜàáâãçéêíóôõúü–—‘’“”…₂←→−",
+   "not_in_source": " ⋯"
+  },
+  {
+   "file": "label-500.woff2",
+   "family": "ModAtlas Rotulo",
+   "weight": "400 500",
+   "source": "ofl/sairaextracondensed/SairaExtraCondensed-Medium.ttf",
+   "rights_source": "fonte-saira-extra-condensed",
+   "sha256": "e4fea765a511e934dcea802f3c7cd9d57301794ffdd706ea4553b254f29a75da",
+   "source_sha256": "3573d63198c6b346e8b281a998c3626aae1258e0224d8f46029db924bb7beeba",
+   "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ª°³·ºÀÁÂÃÇÉÊÍÓÔÕ×ÚÜàáâãçéêíóôõúü–—‘’“”…←→−",
+   "not_in_source": " ₂⋯"
+  },
+  {
+   "file": "label-600.woff2",
+   "family": "ModAtlas Rotulo",
+   "weight": "600 700",
+   "source": "ofl/sairaextracondensed/SairaExtraCondensed-SemiBold.ttf",
+   "rights_source": "fonte-saira-extra-condensed",
+   "sha256": "4641cfe3629074ba43cf0186b39c73d69c76ca421355755813581e392eb6ea89",
+   "source_sha256": "a0e5bcf41ea6ec93a55de288f4f0db8c01a4c1f126020cd57db147ea6cd3baee",
+   "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ª°³·ºÀÁÂÃÇÉÊÍÓÔÕ×ÚÜàáâãçéêíóôõúü–—‘’“”…←→−",
+   "not_in_source": " ₂⋯"
+  },
+  {
+   "file": "mono-400.woff2",
+   "family": "Ubuntu Mono derivative ModAtlas",
+   "weight": "400 500",
+   "source": "ufl/ubuntumono/UbuntuMono-Regular.ttf",
+   "rights_source": "fonte-ubuntu-mono",
+   "sha256": "fe1b19860ca46558d5c2d43f4cc195370c7767c8da8efd872b38b3242268bf71",
+   "source_sha256": "b35dd9d2131d5d83a9b87fe9ad22c6288fa3d17688d43302c14da29812417d63",
+   "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ª°³·ºÀÁÂÃÇÉÊÍÓÔÕ×ÚÜàáâãçéêíóôõúü–—‘’“”…₂−",
+   "not_in_source": " ←→⋯"
+  },
+  {
+   "file": "mono-700.woff2",
+   "family": "Ubuntu Mono derivative ModAtlas",
+   "weight": "600 800",
+   "source": "ufl/ubuntumono/UbuntuMono-Bold.ttf",
+   "rights_source": "fonte-ubuntu-mono",
+   "sha256": "3625b1493e929e322153a940dd3ea9819ac2afd25f4352606518cf2fbcf85c08",
+   "source_sha256": "11f15c3a6bbd998a8695fdefb3475931c3789aa035d7546f2efe78e83b352f6b",
+   "characters": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ª°³·ºÀÁÂÃÇÉÊÍÓÔÕ×ÚÜàáâãçéêíóôõúü–—‘’“”…₂−",
+   "not_in_source": " ←→⋯"
+  }
+ ]
+}

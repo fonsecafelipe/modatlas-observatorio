@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ModAtlas 0.1.0 · evidence",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "evidence_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "source_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "edition_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "theme_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "series_id": {
+        "oneOf": [
+          {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "decision": {
+        "enum": [
+          "context_only",
+          "blocked_for_map",
+          "incompatible",
+          "supports_value"
+        ]
+      },
+      "reason": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "required": [
+      "evidence_id",
+      "source_id",
+      "edition_id",
+      "theme_id",
+      "series_id",
+      "decision",
+      "reason"
+    ]
+  },
+  "minItems": 1,
+  "uniqueItems": true
+}

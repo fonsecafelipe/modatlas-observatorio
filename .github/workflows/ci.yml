@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Felipe Fonseca
+# SPDX-License-Identifier: AGPL-3.0-only
+name: ModAtlas CI
+
+# O merge na main não repete os testes, e um PR em rascunho só é testado quando fica pronto para revisão.
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review]
+  workflow_dispatch:
+
+# Um commit novo cancela a execução do anterior no mesmo PR.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate-build:
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: Validate synthetic demo
+        run: npm run validate
+      - name: Validate data packages
+        env:
+          PACKAGES_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: npm run validate:packages
+      - name: Validate packages with base rules when available
+        if: github.event_name != 'workflow_dispatch'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if git cat-file -e "$BASE_SHA:src/package-validation.mjs" 2>/dev/null; then
+            trusted=$(mktemp -d)
+            trap 'rm -rf "$trusted"' EXIT
+            extra=""
+            for file in src/scientific-packages.mjs src/slice.mjs src/units.mjs; do
+              if git cat-file -e "$BASE_SHA:$file" 2>/dev/null; then extra="$extra $file"; fi
+            done
+            git archive "$BASE_SHA" $extra src/package-validation.mjs src/package-identity.mjs src/package-release.mjs src/package-immutability.mjs scripts/check-package-schemas.ps1 schemas/packages fixtures/resource-schema.json | tar -x -C "$trusted"
+            TRUSTED_DIR="$trusted" node --input-type=module -e '
+              import {pathToFileURL} from "node:url";
+              const {validatePackages}=await import(pathToFileURL(process.env.TRUSTED_DIR+"/src/package-validation.mjs"));
+              const {checkImmutability}=await import(pathToFileURL(process.env.TRUSTED_DIR+"/src/package-immutability.mjs"));
+              const r=validatePackages(process.cwd()+"/fixtures/packages");
+              r.errors.push(...checkImmutability(process.cwd(),process.env.BASE_SHA));
+              const {existsSync,readFileSync}=await import("node:fs");
+              const gate=process.env.TRUSTED_DIR+"/src/scientific-packages.mjs";
+              if(existsSync(gate)){
+                const {checkScientificPackages,checkNoncommercialPackages}=await import(pathToFileURL(gate));
+                const licensing=n=>JSON.parse(readFileSync("docs/licensing/"+n+".json","utf8"));
+                const inventory={rights:licensing("component-rights"),editions:licensing("source-editions")};
+                const open=checkScientificPackages(process.cwd()+"/packages",inventory);
+                r.errors.push(...open.errors);
+                const restricted=process.cwd()+"/packages-nao-comercial";
+                if(existsSync(restricted)&&!open.errors.length) r.errors.push(...(checkNoncommercialPackages?checkNoncommercialPackages(restricted,{...inventory,original:process.cwd()+"/packages"}).errors:[{file:"packages-nao-comercial",rule:"BASE"}]));
+              }
+              for(const e of r.errors) console.error(e.rule,JSON.stringify(e.file),e.row??"");
+              if(r.errors.length) process.exitCode=1;
+            '
+          fi
+      - name: Run regression tests
+        run: npm test
+      - name: Build local demonstration
+        run: npm run build
+      - name: Build web pilot
+        run: npm run build:web
+      - name: Verify build exists and tracked files are unchanged
+        run: |
+          test -s dist/index.html
+          test -s dist/web/index.html
+          test -s dist/web/data/releases.json
+          git diff --exit-code

@@ -1,0 +1,297 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ModAtlas 0.3.0 · selection",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "selections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "label": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "as": {
+            "enum": [
+              "layer",
+              "table",
+              "detail",
+              "context",
+              "sites"
+            ]
+          },
+          "series_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "edition_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "dimensions": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]*$"
+            },
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "period": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "mode": {
+                    "const": "common"
+                  },
+                  "start": {
+                    "type": "string",
+                    "format": "date",
+                    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+                  },
+                  "end": {
+                    "type": "string",
+                    "format": "date",
+                    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+                  }
+                },
+                "required": [
+                  "mode",
+                  "start",
+                  "end"
+                ]
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "mode": {
+                    "const": "latest"
+                  }
+                },
+                "required": [
+                  "mode"
+                ]
+              }
+            ]
+          },
+          "layer": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "resource_id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]*$"
+              },
+              "stage_id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]*$"
+              },
+              "stage_type": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]*$"
+              }
+            },
+            "required": [
+              "resource_id",
+              "stage_id",
+              "stage_type"
+            ]
+          },
+          "measure_type": {
+            "enum": [
+              "reported_site_production",
+              "nominal_site_capacity"
+            ]
+          },
+          "coordinate_source": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]*$"
+              },
+              "edition_id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]*$"
+              }
+            },
+            "required": [
+              "source_id",
+              "edition_id"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "as",
+          "series_id",
+          "source_id",
+          "edition_id",
+          "dimensions",
+          "period"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "as": {
+                  "const": "layer"
+                }
+              },
+              "required": [
+                "as"
+              ]
+            },
+            "then": {
+              "required": [
+                "layer"
+              ]
+            },
+            "else": {
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "layer"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "as": {
+                  "const": "sites"
+                }
+              },
+              "required": [
+                "as"
+              ]
+            },
+            "then": {
+              "required": [
+                "measure_type"
+              ]
+            },
+            "else": {
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "measure_type"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "coordinate_source"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "publishers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "publisher_type": {
+            "enum": [
+              "state",
+              "sector_association",
+              "intergovernmental",
+              "nonprofit",
+              "company",
+              "research",
+              "media",
+              "community"
+            ]
+          },
+          "publisher_territory": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[A-Z]{3}$"
+          }
+        },
+        "required": [
+          "source_id",
+          "publisher_type",
+          "publisher_territory"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "credits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "edition_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "component": {
+            "enum": [
+              "values",
+              "coordinates"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "source_id",
+          "edition_id",
+          "component",
+          "text"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "selections",
+    "publishers",
+    "credits"
+  ]
+}

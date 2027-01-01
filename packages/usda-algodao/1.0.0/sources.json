@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "usda-fas-cotton-wmt",
+    "edition_id": "ed-2026-12",
+    "product_id": "usda-fas-cotton-wmt",
+    "publisher": "USDA Foreign Agricultural Service",
+    "role": "canonical",
+    "url": "https://fas-prod.azureedge.us/sites/default/files/2026-12/cotton.pdf",
+    "accessed_at": "2026-12-30",
+    "locator": "Cotton: World Markets and Trade, dezembro de 2026, Tabelas 06A (pp. 24 a 27), 02 (p. 10) e 01 (p. 9)",
+    "coverage": "Produção agrícola: 64 países. Consumo industrial: 10 países",
+    "rights": [
+      {
+        "component": "values",
+        "rights_id": "usda-fas-cotton-wmt--ed-2026-12--values"
+      }
+    ]
+  }
+]

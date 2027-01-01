@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ModAtlas 0.2.0 · methods",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "method_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "version": {
+        "type": "string",
+        "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+      },
+      "operation": {
+        "enum": [
+          "multiply",
+          "divide",
+          "ratio"
+        ]
+      },
+      "factor": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "input_unit": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "output_unit": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "precision": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "tolerance": {
+        "type": "number",
+        "minimum": 0
+      },
+      "missing": {
+        "const": "propagate_null"
+      }
+    },
+    "required": [
+      "method_id",
+      "version",
+      "operation",
+      "factor",
+      "input_unit",
+      "output_unit",
+      "precision",
+      "tolerance",
+      "missing"
+    ]
+  },
+  "minItems": 1,
+  "uniqueItems": true
+}

@@ -1,0 +1,94 @@
+[
+  {
+    "series_id": "algodao-producao",
+    "theme_id": "algodao",
+    "indicator_id": "cotton_lint_production",
+    "definition_version": "1.0.0",
+    "product": "Algodão em pluma",
+    "process": "produção agrícola",
+    "unit": "mil t",
+    "basis": "Fibra já separada da semente, em mil toneladas",
+    "universe": "Países com produção positiva publicada na Tabela 06A",
+    "frequency": "annual",
+    "calendar": "crop",
+    "dimensions": [],
+    "operations": [
+      {
+        "operation": "table",
+        "allowed": true,
+        "reason": "Valores publicados pela fonte"
+      },
+      {
+        "operation": "map",
+        "allowed": true,
+        "reason": "Um valor por território na mesma safra"
+      },
+      {
+        "operation": "rank",
+        "allowed": true,
+        "reason": "Mesma definição e safra para os territórios"
+      },
+      {
+        "operation": "sum",
+        "allowed": true,
+        "reason": "Quantidades na mesma unidade"
+      },
+      {
+        "operation": "share",
+        "allowed": true,
+        "reason": "O total mundial é o publicado pela fonte"
+      },
+      {
+        "operation": "compare",
+        "allowed": false,
+        "reason": "Produção e consumo medem etapas diferentes e não se subtraem"
+      }
+    ]
+  },
+  {
+    "series_id": "algodao-mill-use",
+    "theme_id": "algodao",
+    "indicator_id": "cotton_domestic_use",
+    "definition_version": "1.0.0",
+    "product": "Algodão em pluma",
+    "process": "consumo industrial",
+    "unit": "mil t",
+    "basis": "Pluma processada pela indústria, sobretudo na fiação, e também em outros usos, como não tecidos",
+    "universe": "Países que a Tabela 02 publica em separado. A fonte reúne os demais em um agregado, que não está no mapa",
+    "frequency": "annual",
+    "calendar": "crop",
+    "dimensions": [],
+    "operations": [
+      {
+        "operation": "table",
+        "allowed": true,
+        "reason": "Valores publicados pela fonte"
+      },
+      {
+        "operation": "map",
+        "allowed": true,
+        "reason": "Um valor por território na mesma safra"
+      },
+      {
+        "operation": "rank",
+        "allowed": true,
+        "reason": "Mesma definição e safra para os territórios"
+      },
+      {
+        "operation": "sum",
+        "allowed": true,
+        "reason": "Quantidades na mesma unidade"
+      },
+      {
+        "operation": "share",
+        "allowed": true,
+        "reason": "O total mundial é o publicado pela fonte"
+      },
+      {
+        "operation": "compare",
+        "allowed": false,
+        "reason": "Produção e consumo medem etapas diferentes e não se subtraem"
+      }
+    ]
+  }
+]

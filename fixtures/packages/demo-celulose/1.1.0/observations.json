@@ -1,0 +1,143 @@
+[
+  {
+    "series_id": "demo-polpa",
+    "source_id": "alfa",
+    "edition_id": "ed-a",
+    "entity": {
+      "kind": "territory",
+      "id": "XAA"
+    },
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "dimensions": {
+      "grade": "demo",
+      "form": "fibra"
+    },
+    "original_value": 1250,
+    "original_unit": "kg",
+    "status": "reported",
+    "flag": "E",
+    "reason": null,
+    "origin": "estimated_by_source",
+    "revision_state": "unspecified",
+    "transformation": {
+      "method_id": "demo-conversao",
+      "version": "1.0.0",
+      "value": 1.25
+    },
+    "correction": null,
+    "evidence_id": null
+  },
+  {
+    "series_id": "demo-polpa",
+    "source_id": "beta",
+    "edition_id": "ed-a",
+    "entity": {
+      "kind": "territory",
+      "id": "XAA"
+    },
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "dimensions": {
+      "grade": "demo",
+      "form": "fibra"
+    },
+    "original_value": 1300,
+    "original_unit": "kg",
+    "status": "reported",
+    "flag": "E",
+    "reason": null,
+    "origin": "estimated_by_source",
+    "revision_state": "unspecified",
+    "transformation": {
+      "method_id": "demo-conversao",
+      "version": "1.0.0",
+      "value": 1.3
+    },
+    "correction": null,
+    "evidence_id": null
+  },
+  {
+    "series_id": "demo-polpa",
+    "source_id": "alfa",
+    "edition_id": "ed-a",
+    "entity": {
+      "kind": "territory",
+      "id": "XAB"
+    },
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "dimensions": {
+      "grade": "demo",
+      "form": "fibra"
+    },
+    "original_value": 0,
+    "original_unit": "kg",
+    "status": "reported_zero",
+    "flag": null,
+    "reason": null,
+    "origin": "reported",
+    "revision_state": "unspecified",
+    "transformation": {
+      "method_id": "demo-conversao",
+      "version": "1.0.0",
+      "value": 0
+    },
+    "correction": null,
+    "evidence_id": "demo-zero"
+  },
+  {
+    "series_id": "demo-polpa",
+    "source_id": "alfa",
+    "edition_id": "ed-a",
+    "entity": {
+      "kind": "territory",
+      "id": "XAC"
+    },
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "dimensions": {
+      "grade": "demo",
+      "form": "fibra"
+    },
+    "original_value": null,
+    "original_unit": "kg",
+    "status": "not_available",
+    "flag": null,
+    "reason": "Sem informação na fonte fictícia",
+    "origin": "unknown_origin",
+    "revision_state": "unspecified",
+    "transformation": null,
+    "correction": null,
+    "evidence_id": null
+  },
+  {
+    "series_id": "demo-polpa",
+    "source_id": "alfa",
+    "edition_id": "ed-a",
+    "entity": {
+      "kind": "territory",
+      "id": "XAA"
+    },
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "dimensions": {
+      "grade": "demo",
+      "form": "fibra"
+    },
+    "original_value": 1550,
+    "original_unit": "kg",
+    "status": "reported",
+    "flag": "E",
+    "reason": null,
+    "origin": "estimated_by_source",
+    "revision_state": "unspecified",
+    "transformation": {
+      "method_id": "demo-conversao",
+      "version": "1.0.0",
+      "value": 1.55
+    },
+    "correction": null,
+    "evidence_id": null
+  }
+]

@@ -1,0 +1,123 @@
+/* SPDX-FileCopyrightText: 2026 Felipe Fonseca */
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Propostas B e C sobre os quadros da UX-01. As cores do mapa vêm de cores.mjs; aqui ficam interface, letras e movimento. */
+#aviso{display:none}
+body[data-proposta] .grupo button[data-momento]{border-style:dashed}
+
+/* linhas do segundo tema: centradas no ladrilho, com contorno que as separa de qualquer tom */
+.p-linha{stroke-width:1.15}.p-halo{stroke-width:2.7}
+[id$=l1] path{transform:translateX(5.5px)}[id$=l2] path{transform:translateX(3.25px)}[id$=l3] path{transform:translateX(1.8px)}
+[id$=l3] .p-halo{stroke-width:2.1}[id$=l3] .p-linha{stroke-width:1.05}
+[id$=z2] .p-anel{stroke-width:1.2}
+.mapa path.linhas[data-iso]{stroke:var(--linha);stroke-width:1.1;paint-order:normal}
+
+.tela{font-family:Inter,system-ui,sans-serif}
+.tela button,.tela select,.tela input{transition:background-color 140ms ease-out,border-color 140ms ease-out,transform 140ms ease-out}
+.tela button:not(:disabled):active{transform:scale(.97)}
+.ic{width:1.25em;height:1.25em;flex:none;vertical-align:-.25em}
+.cartao h3{justify-content:flex-start;align-items:center}.cartao h3 small{margin-left:auto}
+.linha .ic{margin-right:9px;color:var(--g2)}
+.linha>span{display:flex;align-items:center}
+.lista>h3{display:flex;align-items:center;gap:7px}
+.util .ic{vertical-align:-.3em}
+
+/* ===== B · Tintas têxteis: garança no mapa, anil na ação ===== */
+body[data-proposta=B] .tela{--g1:#1e1b29;--g2:#5b5666;--g3:#a8a2ad;--g4:#dedad6;--g5:#edeaf0;--g6:#f6f4f1;--fundo:#fff;--tx2:#3d3947;--inverso:#fff;--foco:#1f3180;--apagado:#726d7b;--acao:#1f3180;--acao2:#e6e9f6;--titulo:Alegreya,Georgia,serif;border-color:#cfcac6}
+body[data-proposta=B] .palco,body[data-proposta=B] .etapa{background:var(--mar)}
+body[data-proposta=B] .demo{background:#f7e3b4;color:#3b2a06}
+/* ourela: a borda do tecido, com os fios das duas tintas */
+body[data-proposta=B] .cab{position:relative}
+body[data-proposta=B] .cab::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:repeating-linear-gradient(90deg,#b43a48 0 14px,transparent 14px 18px,#1f3180 18px 32px,transparent 32px 36px)}
+body[data-proposta=B] :is(.marca,.miolo h2,.pergunta h3,.cartao h3,.fichario h3,.ficha h3,.analise h3,.acoes strong,.tira p,.etapa header>b){font-family:var(--titulo);letter-spacing:-.005em}
+body[data-proposta=B] .marca{font-size:27px;font-weight:800}
+body[data-proposta=B] .miolo h2{font-size:42px;line-height:1.05}
+body[data-proposta=B] .pergunta h3{font-size:29px;line-height:1.12;font-weight:700}
+body[data-proposta=B] .cartao h3{font-size:20px;line-height:1.2}
+body[data-proposta=B] .cartao h3 small{font-family:Inter,sans-serif}
+body[data-proposta=B] .fichario h3{font-size:26px!important;line-height:1.1}
+body[data-proposta=B] .analise h3{font-size:20px}
+body[data-proposta=B] .tira p{font-size:20px}
+body[data-proposta=B] .cartao{border-color:var(--g4);border-radius:5px;box-shadow:0 6px 22px #2b20301a}
+body[data-proposta=B] .cartao h3 .ic{color:var(--t3)}
+body[data-proposta=B] .cartao+.cartao h3 .ic{color:var(--linha)}
+body[data-proposta=B] :is(.ver:not(.leve),.acoes button:first-child,.abrir){background:var(--acao);border-color:var(--acao);color:#fff}
+body[data-proposta=B] :is(.ver:not(.leve),.acoes button:first-child,.abrir):hover{background:#17256a}
+body[data-proposta=B] .inicio p{border:1px solid var(--g4);border-top:0}
+body[data-proposta=B] .mapa svg{--terra:#d5dadb}
+body[data-proposta=B] .cel .pergunta h3{font-size:25px}
+body[data-proposta=B] .cel .miolo h2{font-size:34px}
+
+/* ===== C · Digital: fundo escuro, valor alto brilha ===== */
+body[data-proposta=C] .tela{color-scheme:dark;color:var(--g1);--g1:#eaf1f7;--g2:#a5b3c2;--g3:#5f6e80;--g4:#2c3848;--g5:#1f2a39;--g6:#18222f;--fundo:#131b26;--tx2:#c9d4df;--inverso:#0d131c;--foco:#c6f24f;--apagado:#8492a2;--acao:#c6f24f;--acao2:#2a3a1c;--titulo:Archivo,system-ui,sans-serif;border-color:#2c3848}
+body[data-proposta=C] .palco,body[data-proposta=C] .etapa{background:linear-gradient(#ffffff08 1px,transparent 1px) 0 -1px/100% 56px,linear-gradient(90deg,#ffffff08 1px,transparent 1px) -1px 0/56px 100%,var(--mar)}
+body[data-proposta=C] .demo{background:#263207;color:#dff59b}
+body[data-proposta=C] :is(.marca,.miolo h2,.pergunta h3,.cartao h3,.fichario h3,.ficha h3,.analise h3,.acoes strong,.tira p,.etapa header>b){font-family:var(--titulo);font-stretch:118%;font-weight:650;letter-spacing:-.01em}
+body[data-proposta=C] .marca{font-size:20px;font-weight:750}
+body[data-proposta=C] .miolo h2{font-size:36px}
+body[data-proposta=C] .pergunta h3{font-size:23px;line-height:1.22}
+body[data-proposta=C] .cartao{border-color:var(--g4);border-radius:12px;box-shadow:0 10px 30px #0007}
+body[data-proposta=C] .cartao h3 .ic{color:var(--t3)}
+body[data-proposta=C] .cartao+.cartao h3 .ic{color:var(--linha)}
+body[data-proposta=C] :is(.ver,.vista button,.acoes button,.cartao button,.fechar,.faixa button,.tira button,.fichario button,.gav-acoes button,.util,.abrir,.busca,.eixos button,.etapa select){border-radius:9px}
+body[data-proposta=C] .par button:first-child{border-radius:9px 0 0 9px}body[data-proposta=C] .par button:last-child{border-radius:0 9px 9px 0}
+body[data-proposta=C] :is(.ver:not(.leve),.acoes button:first-child,.abrir){background:var(--acao);border-color:var(--acao);color:#131b08}
+body[data-proposta=C] :is(.painel,.faixa){border-radius:14px;overflow:hidden}
+body[data-proposta=C] .mapa svg{--terra:#2b3747;--borda:#4b5a6c;--borda2:#0d131c}
+body[data-proposta=C] .mapa svg{stroke:#0d131c}
+body[data-proposta=C] .cel .pergunta h3{font-size:20px}
+
+/* seleção: sempre a cor de ação, nunca a cor dos dados */
+body[data-proposta] :is(.vista,.abas,.eixos,.lista) button[aria-pressed=true]{background:var(--acao2);color:var(--g1);border-color:var(--acao)}
+body[data-proposta] .tela [aria-current=page]{box-shadow:inset 0 -3px var(--acao)}
+body[data-proposta] .tela .base [aria-current=page]{box-shadow:inset 0 3px var(--acao)}
+body[data-proposta] .tela .abas button[aria-pressed=true]{background:none;box-shadow:inset 0 -3px var(--acao)}
+body[data-proposta] .indice [aria-current]{box-shadow:inset 3px 0 var(--acao)}
+body[data-proposta] .painel,body[data-proposta] .faixa{border:1px solid var(--g3);box-shadow:0 18px 50px #1c14283d}
+body[data-proposta] .busca{border-color:var(--acao)}
+body[data-proposta] .gaveta{border-top:1px solid var(--g3);box-shadow:0 -8px 30px #1c142826}
+body[data-proposta] .barra i{background:var(--t3)}
+body[data-proposta] .puxar{touch-action:none;cursor:grab;position:relative;padding-top:12px}
+body[data-proposta] .puxar::before{content:"";position:absolute;top:6px;left:50%;width:38px;height:4px;margin-left:-19px;border-radius:2px;background:var(--g3)}
+
+/* leitura que acompanha o ponteiro */
+.dica{position:absolute;left:0;top:0;z-index:6;max-width:270px;pointer-events:none;background:var(--g1);color:var(--fundo);border-radius:7px;padding:8px 11px;font-size:13px;line-height:1.35;opacity:0;transition:opacity 120ms ease-out}
+.dica.on{opacity:1}.dica b{display:block;font:700 16px/1.2 var(--titulo)}
+
+/* painel de acessibilidade */
+.acess{position:absolute;z-index:8;right:24px;top:92px;width:380px;max-height:calc(100% - 108px);overflow-y:auto;background:var(--fundo);color:var(--g1);border:1px solid var(--g3);border-radius:10px;box-shadow:0 18px 50px #1c14283d;padding:18px}
+.acess header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.acess h2{font:700 23px/1.1 var(--titulo)}
+.acess h3{font-size:14px;margin:14px 0 6px;color:var(--g2)}
+.acess button{border:1px solid var(--g3);background:var(--fundo);border-radius:7px;padding:9px 12px;min-height:44px}
+.acess .cor{display:grid;grid-template-columns:1fr 92px;gap:2px 12px;align-items:center;width:100%;text-align:left;margin-bottom:6px}
+.acess .cor small{grid-column:1;color:var(--g2);font-size:13px}
+.acess .cor svg{grid-column:2;grid-row:1/3;border-radius:3px}
+.acess .cor[aria-checked=true]{border-color:var(--acao);box-shadow:inset 0 0 0 2px var(--acao);font-weight:700}
+.acess .cor[aria-checked=true] small{font-weight:400}
+.acess .liga{display:flex;justify-content:space-between;align-items:center;gap:14px;width:100%;text-align:left;border:0;border-radius:0;border-bottom:1px solid var(--g5);padding:9px 0}
+.acess .liga i{flex:none;width:44px;height:25px;border-radius:13px;background:var(--g3);position:relative;transition:background-color 160ms ease-out}
+.acess .liga i::after{content:"";position:absolute;left:3px;top:3px;width:19px;height:19px;border-radius:50%;background:#fff;transition:transform 200ms cubic-bezier(.23,1,.32,1)}
+.acess .liga[aria-checked=true] i{background:var(--acao)}
+.acess .liga[aria-checked=true] i::after{transform:translateX(19px);background:var(--inverso)}
+.acess footer{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.cel .acess{left:0;right:0;top:auto;bottom:0;width:auto;max-height:82%;border-radius:14px 14px 0 0}
+.cel .util .rot{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* preferências */
+body[data-contraste] .tela{--g2:var(--g1);--g3:var(--g1);--g4:var(--g2);--tx2:var(--g1);--apagado:var(--g2)}
+body[data-contraste] .mapa path{stroke-width:.9}
+body[data-contraste][data-proposta=B] .mapa svg{--borda:#4a4654;--borda2:#1e1b29}
+body[data-contraste][data-proposta=C] .mapa svg{--borda:#9fb0c2}
+body[data-contraste] .tela .cartao{border-width:2px}
+body[data-texto] :is(.cartao,.fonte,.fichario,.analise section,.miolo,.lista,.previa,table){zoom:1.14}
+body[data-foco] :is(.cab,.tira,.acoes,.vista,.base,.controles){display:none!important}
+.sai-foco{position:absolute;z-index:7;right:20px;top:44px;border:1px solid var(--g3);background:var(--fundo);color:var(--g1);border-radius:7px;padding:10px 14px;min-height:44px}
+
+/* 320 px: cabe o botão a mais no cabeçalho */
+body[data-formato=celular-compacto] .cel .cab .marca{font-size:20px}
+
+@media (prefers-reduced-motion:reduce){.tela *,.tela *::after{transition:none!important}}
+body[data-calmo] .tela *,body[data-calmo] .tela *::after{transition:none!important}
+/* a Inter é mais larga que a fonte do wireframe */
+body[data-formato=pc] .pilha{width:332px}
+.cel .cartao .bt button{font-size:14px;padding:5px 6px}

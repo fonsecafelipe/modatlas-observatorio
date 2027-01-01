@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ModAtlas 0.1.0 · rights",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+      },
+      "source_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "edition_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "component": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "estado": {
+        "enum": [
+          "verified_open",
+          "verified_conditional",
+          "reference_only",
+          "pending_review",
+          "restricted",
+          "incompatible"
+        ]
+      },
+      "license_id": {
+        "oneOf": [
+          {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "license_url": {
+        "oneOf": [
+          {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "verified_at": {
+        "oneOf": [
+          {
+            "type": "string",
+            "format": "date",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "redistribution_allowed": {
+        "oneOf": [
+          {
+            "enum": [
+              true,
+              false,
+              "conditional"
+            ]
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "commercial_use_allowed": {
+        "oneOf": [
+          {
+            "enum": [
+              true,
+              false,
+              "conditional"
+            ]
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "derivatives_allowed": {
+        "oneOf": [
+          {
+            "enum": [
+              true,
+              false,
+              "conditional"
+            ]
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "attribution_required": {
+        "oneOf": [
+          {
+            "enum": [
+              true,
+              false,
+              "conditional"
+            ]
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "evidence_url": {
+        "oneOf": [
+          {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "notes": {
+        "oneOf": [
+          {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "source_id",
+      "edition_id",
+      "component",
+      "estado",
+      "license_id",
+      "license_url",
+      "verified_at",
+      "redistribution_allowed",
+      "commercial_use_allowed",
+      "derivatives_allowed",
+      "attribution_required",
+      "evidence_url",
+      "notes"
+    ]
+  },
+  "minItems": 1,
+  "uniqueItems": true
+}

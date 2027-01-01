@@ -1,0 +1,20 @@
+[
+  {
+    "evidence_id": "demo-limite",
+    "source_id": "beta",
+    "edition_id": "ed-a",
+    "theme_id": "celulose-dissolvente",
+    "series_id": "demo-polpa",
+    "decision": "blocked_for_map",
+    "reason": "Série de verificação. Não agregar as duas fontes."
+  },
+  {
+    "evidence_id": "demo-zero",
+    "source_id": "alfa",
+    "edition_id": "ed-a",
+    "theme_id": "celulose-dissolvente",
+    "series_id": "demo-polpa",
+    "decision": "supports_value",
+    "reason": "Zero explícito na tabela inventada A"
+  }
+]

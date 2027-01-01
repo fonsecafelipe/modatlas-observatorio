@@ -1,0 +1,65 @@
+{
+  "contract_version": "0.2.0",
+  "package_id": "ember-eletricidade",
+  "version": "1.0.0",
+  "history": {
+    "debut_reason": "Primeira edição científica do ModAtlas (#74)"
+  },
+  "state": "scientific",
+  "maintainers": {
+    "primary": "curadoria",
+    "backup": "apoio"
+  },
+  "cadence": "annual",
+  "first_review": "2027-06-30",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 68,
+      "records": null,
+      "sha256": "d5494c4a016adca038de9659f46be15bb2c36139e0bcfdf72bd6b4a46858b1a8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1349,
+      "records": null,
+      "sha256": "bdd298cc4f5d067957a4b92a9bea40a73d4ac19064738c96286c20e82af82a72"
+    },
+    {
+      "path": "entities.json",
+      "bytes": 8929,
+      "records": 92,
+      "sha256": "b5d4fb31ae88f528cd6ead63c0e1b40aed33601c57362479db13532bb11ee56f"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 674,
+      "records": 2,
+      "sha256": "a2a363ef2961a7e13f2364a6ebd2a98e9539a8b6c317b068ef3429be24e19d84"
+    },
+    {
+      "path": "methods.json",
+      "bytes": 238,
+      "records": 1,
+      "sha256": "4dbbf51013d25468f07ff52f2d7b669ac0cc1fdbb1414227e99e9e9612969af3"
+    },
+    {
+      "path": "observations.json",
+      "bytes": 152196,
+      "records": 276,
+      "sha256": "ad5220445ed88d7ee8d1b72643e5ffe2d87cc4973a60cf744c0856be1e1a2f61"
+    },
+    {
+      "path": "series.json",
+      "bytes": 4320,
+      "records": 3,
+      "sha256": "b4fcd635936e10e57e030fa1b9784febf4514afd4da9b669464eee1b2cf54c93"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 594,
+      "records": 1,
+      "sha256": "4506a58ffbeca40ed1cb37943d1b2df3809529ed8620f080109eaf8f612d40e4"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "cases": [
+    {
+      "name": "Poliéster · mesmo exercício, universos diferentes",
+      "differs": [
+        "universe"
+      ],
+      "series": [
+        {
+          "series_id": "demo-poliester-registradas",
+          "theme_id": "poliester",
+          "indicator_id": "demo_polyester_production",
+          "definition_version": "1.0.0",
+          "product": "Fibra de poliéster fictícia",
+          "process": "Produção",
+          "unit": "kt",
+          "basis": "Massa de produto fictícia",
+          "universe": "Entidades registradas fictícias",
+          "frequency": "annual",
+          "calendar": "fiscal",
+          "dimensions": [],
+          "operations": [
+            {
+              "operation": "table",
+              "allowed": true,
+              "reason": "Exibir cada série em separado"
+            }
+          ]
+        },
+        {
+          "series_id": "demo-poliester-setor",
+          "theme_id": "poliester",
+          "indicator_id": "demo_polyester_production",
+          "definition_version": "1.0.0",
+          "product": "Fibra de poliéster fictícia",
+          "process": "Produção",
+          "unit": "kt",
+          "basis": "Massa de produto fictícia",
+          "universe": "Setor composto fictício",
+          "frequency": "annual",
+          "calendar": "fiscal",
+          "dimensions": [],
+          "operations": [
+            {
+              "operation": "table",
+              "allowed": true,
+              "reason": "Exibir cada série em separado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Silício · grau metalúrgico e grau eletrônico",
+      "differs": [
+        "indicator_id",
+        "product",
+        "process"
+      ],
+      "series": [
+        {
+          "series_id": "demo-silicio-metalico",
+          "theme_id": "silicio",
+          "indicator_id": "demo_silicon_metal_production",
+          "definition_version": "1.0.0",
+          "product": "Silício metálico fictício",
+          "process": "Produção metalúrgica",
+          "unit": "t",
+          "basis": "Massa de produto fictícia",
+          "universe": "Plantas fictícias",
+          "frequency": "annual",
+          "calendar": "civil",
+          "dimensions": [],
+          "operations": [
+            {
+              "operation": "table",
+              "allowed": true,
+              "reason": "Exibir cada série em separado"
+            }
+          ]
+        },
+        {
+          "series_id": "demo-silicio-eletronico",
+          "theme_id": "silicio",
+          "indicator_id": "demo_electronic_polysilicon_production",
+          "definition_version": "1.0.0",
+          "product": "Polissilício eletrônico fictício",
+          "process": "Purificação",
+          "unit": "t",
+          "basis": "Massa de produto fictícia",
+          "universe": "Plantas fictícias",
+          "frequency": "annual",
+          "calendar": "civil",
+          "dimensions": [],
+          "operations": [
+            {
+              "operation": "table",
+              "allowed": true,
+              "reason": "Exibir cada série em separado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Silício · capacidade e produção",
+      "differs": [
+        "indicator_id",
+        "process",
+        "unit",
+        "basis"
+      ],
+      "series": [
+        {
+          "series_id": "demo-silicio-capacidade",
+          "theme_id": "silicio",
+          "indicator_id": "demo_wafer_capacity",
+          "definition_version": "1.0.0",
+          "product": "Lâmina fictícia",
+          "process": "Capacidade nominal",
+          "unit": "lâminas/mês",
+          "basis": "Capacidade instalada fictícia",
+          "universe": "Plantas fictícias",
+          "frequency": "annual",
+          "calendar": "civil",
+          "dimensions": [],
+          "operations": [
+            {
+              "operation": "table",
+              "allowed": true,
+              "reason": "Exibir cada série em separado"
+            }
+          ]
+        },
+        {
+          "series_id": "demo-silicio-producao",
+          "theme_id": "silicio",
+          "indicator_id": "demo_wafer_production",
+          "definition_version": "1.0.0",
+          "product": "Lâmina fictícia",
+          "process": "Produção efetiva",
+          "unit": "lâminas/ano",
+          "basis": "Unidades produzidas fictícias",
+          "universe": "Plantas fictícias",
+          "frequency": "annual",
+          "calendar": "civil",
+          "dimensions": [],
+          "operations": [
+            {
+              "operation": "table",
+              "allowed": true,
+              "reason": "Exibir cada série em separado"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "kind": "site",
+      "id": "demo-planta",
+      "name": "Instalação fictícia",
+      "history": [
+        {
+          "from": "2020-01-01",
+          "to": "2022-12-31",
+          "operator": "Operadora fictícia um",
+          "territory": "XAA",
+          "latitude": null,
+          "longitude": null,
+          "precision": null
+        },
+        {
+          "from": "2023-01-01",
+          "to": null,
+          "operator": "Operadora fictícia dois",
+          "territory": "XAA",
+          "latitude": -10.0,
+          "longitude": -40.0,
+          "precision": "locality"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1604 @@
+[
+  {
+    "source_id": "icac-world-cotton-statistics",
+    "inventory_id": "icac-world-cotton-statistics",
+    "product_id": "icac-world-cotton-statistics",
+    "publisher": "International Cotton Advisory Committee",
+    "title": "World Cotton Statistics",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://icac.org/publications/statistics",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "fao-forestry-production-trade",
+    "inventory_id": "fao-forestry-production-trade",
+    "product_id": "fao-forestry-production-trade",
+    "publisher": "FAO / FAOSTAT",
+    "title": "Forestry production and trade",
+    "edition_id": "ed-2026-01-09",
+    "edition_identified": true,
+    "url": "https://data.fao.org/catalog/iso/0f95f45b-029f-46dc-b3cd-49bed7690ca9",
+    "accessed_at": "2026-09-01",
+    "uses": [
+      {
+        "component": "values",
+        "where": "celulose-dissolvente/producao",
+        "records": 21
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-22",
+      "note": "O catálogo da FAO registra a revisão de 09/01/2026, anterior à coleta de 01/09/2026. A base de downloads indica nova versão em 21/12/2026, posterior ao acervo.",
+      "evidence_urls": [
+        "https://data.fao.org/catalog/iso/0f95f45b-029f-46dc-b3cd-49bed7690ca9",
+        "https://bulks-faostat.fao.org/production/datasets_E.json"
+      ]
+    }
+  },
+  {
+    "source_id": "fao-pulp-paper-capacities",
+    "inventory_id": "fao-pulp-paper-capacities",
+    "product_id": "fao-pulp-paper-capacities",
+    "publisher": "FAO",
+    "title": "Pulp and Paper Production Capacities",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.fao.org/statistics/data-collection/forestry/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "eurostat-agricultural-production",
+    "inventory_id": "eurostat-agricultural-production",
+    "product_id": "eurostat-agricultural-production",
+    "publisher": "Eurostat",
+    "title": "Crop production statistics",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://ec.europa.eu/eurostat/cache/metadata/en/apro_cp_esms.htm",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "usda-nass-hemp-2026",
+    "inventory_id": "usda-nass-hemp-2026",
+    "product_id": "usda-nass-hemp-2026",
+    "publisher": "USDA National Agricultural Statistics Service",
+    "title": "National Hemp Report 2026",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/hempan26.pdf",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 3
+      }
+    ]
+  },
+  {
+    "source_id": "alliance-flax-linen-hemp",
+    "inventory_id": "alliance-flax-linen-hemp",
+    "product_id": "alliance-flax-linen-hemp",
+    "publisher": "Alliance for European Flax-Linen & Hemp",
+    "title": "Economic observatory",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://allianceflaxlinenhemp.eu/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "iwto-statistics",
+    "inventory_id": "iwto-statistics",
+    "product_id": "iwto-statistics",
+    "publisher": "International Wool Textile Organisation",
+    "title": "Wool market statistics",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://iwto.org/resources/statistics/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "rubber-board-india",
+    "inventory_id": "rubber-board-india",
+    "product_id": "rubber-board-india",
+    "publisher": "Rubber Board India",
+    "title": "Natural rubber statistics",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://rubberboard.gov.in/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "thai-oae-rubber",
+    "inventory_id": "thai-oae-rubber",
+    "product_id": "thai-oae-rubber",
+    "publisher": "Office of Agricultural Economics, Thailand",
+    "title": "Natural rubber statistics",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.oae.go.th/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "irsg-statistics",
+    "inventory_id": "irsg-statistics",
+    "product_id": "irsg-statistics",
+    "publisher": "International Rubber Study Group",
+    "title": "Natural rubber statistics",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.rubberstudy.org/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "china-nbs-2025",
+    "inventory_id": "china-nbs-2025",
+    "product_id": "china-nbs-2025",
+    "publisher": "National Bureau of Statistics of China",
+    "title": "Statistical Communiqué on the 2025 National Economic and Social Development",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 2
+      }
+    ]
+  },
+  {
+    "source_id": "eurostat-prodcom",
+    "inventory_id": "eurostat-prodcOM",
+    "product_id": "eurostat-prodcom",
+    "publisher": "Eurostat",
+    "title": "PRODCOM DS-059368 — Annual total production (CPA 2.2)",
+    "edition_id": "ed-2026-12-15",
+    "edition_identified": true,
+    "url": "https://ec.europa.eu/eurostat/web/prodcom",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 2
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-22",
+      "note": "A API do Eurostat informa atualização em 15/12/2026, anterior à coleta de 22/12/2026. Ano de referência 2025.",
+      "evidence_urls": [
+        "https://ec.europa.eu/eurostat/databrowser/view/DS-059368/default/table"
+      ]
+    }
+  },
+  {
+    "source_id": "unido-indstat4",
+    "inventory_id": "unido-indstat4",
+    "product_id": "unido-indstat4",
+    "publisher": "UNIDO",
+    "title": "INDSTAT Revision 4",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://stat.unido.org/portal/dataset/getDataset/INDSTAT/4",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "bgs-world-mineral-statistics",
+    "inventory_id": "bgs-world-mineral-statistics",
+    "product_id": "bgs-world-mineral-statistics",
+    "publisher": "British Geological Survey",
+    "title": "World Mineral Statistics — Data download and API",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/world-mineral-statistics-data-download/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "world-mining-data-2026",
+    "inventory_id": "world-mining-data-2026",
+    "product_id": "world-mining-data-2026",
+    "publisher": "Federal Ministry of Finance, Austria",
+    "title": "World Mining Data 2026",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://www.bmf.gv.at/en/topics/mining/mineral-resources-policy/wmd.html",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "anm-ral",
+    "inventory_id": "anm-ral",
+    "product_id": "anuario-mineral-brasileiro-metalicas",
+    "publisher": "Agência Nacional de Mineração",
+    "title": "Anuário Mineral Brasileiro — Principais Substâncias Metálicas 2025, ano-base 2024, versão 2 (maio de 2026)",
+    "edition_id": "ed-2025-v2",
+    "edition_identified": true,
+    "url": "https://www.gov.br/anm/pt-br/assuntos/economia-mineral/publicacoes/anuario-mineral/anuario-mineral-brasileiro/amb_metalicos__rev_2.pdf",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 1
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-22",
+      "note": "O registro usa o Anuário Mineral Brasileiro 2025, e não a base do RAL. A versão 2 é de maio de 2026, anterior à entrada do registro no acervo em 01/09/2026. O acervo não informa qual das duas versões foi lida.",
+      "evidence_urls": [
+        "https://www.gov.br/anm/pt-br/assuntos/economia-mineral/publicacoes/anuario-mineral/anuario-mineral-brasileiro"
+      ]
+    }
+  },
+  {
+    "source_id": "iea-critical-minerals-2026",
+    "inventory_id": "iea-critical-minerals-2026",
+    "product_id": "iea-critical-minerals-2026",
+    "publisher": "International Energy Agency",
+    "title": "Critical Minerals Dataset, July 2026",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://www.iea.org/data-and-statistics/data-product/critical-minerals-dataset",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "cochilco-lithium",
+    "inventory_id": "cochilco-lithium",
+    "product_id": "cochilco-lithium",
+    "publisher": "Comisión Chilena del Cobre",
+    "title": "Estadísticas de productos de litio",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.cochilco.cl/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "china-miit-rare-earths",
+    "inventory_id": "china-miit-rare-earths",
+    "product_id": "china-miit-rare-earths",
+    "publisher": "Ministry of Industry and Information Technology of China",
+    "title": "Rare-earth smelting/separation quota or output publication",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.miit.gov.cn/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "jodi-oil",
+    "inventory_id": "jodi-oil",
+    "product_id": "jodi-oil",
+    "publisher": "Joint Organisations Data Initiative",
+    "title": "JODI-Oil World Database",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.jodidata.org/oil/database/data-downloads.aspx",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "jodi-gas",
+    "inventory_id": "jodi-gas",
+    "product_id": "jodi-gas",
+    "publisher": "Joint Organisations Data Initiative",
+    "title": "JODI-Gas World Database",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.jodidata.org/gas/database/data-downloads.aspx",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "anp-anuario-2026",
+    "inventory_id": "anp-anuario-2026",
+    "product_id": "anp-anuario-2026",
+    "publisher": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+    "title": "Anuário Estatístico 2026 — Dados Abertos",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/anuario/anuario-estatistico-2026-dados-abertos",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 2
+      }
+    ]
+  },
+  {
+    "source_id": "epe-ben-2026",
+    "inventory_id": "epe-ben-2026",
+    "product_id": "epe-ben-2026",
+    "publisher": "Empresa de Pesquisa Energética",
+    "title": "Balanço Energético Nacional 2026 — ano-base 2025",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/Balanco-Energetico-Nacional-2026",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 7
+      }
+    ]
+  },
+  {
+    "source_id": "destatis-electricity-2025",
+    "inventory_id": "destatis-electricity-2025",
+    "product_id": "destatis-electricity-2025",
+    "publisher": "German Federal Statistical Office / AGEB",
+    "title": "Gross electricity production in Germany",
+    "edition_id": "ed-2026-09",
+    "edition_identified": true,
+    "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Energy/Production/Tables/gross-electricity-production.html",
+    "accessed_at": "2026-12-24",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 2
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-24",
+      "note": "A nota da tabela informa dados de setembro de 2026. O acervo guarda a linha de 2025, porque a página não mantém versões anteriores.",
+      "evidence_urls": [
+        "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Energy/Production/Tables/gross-electricity-production.html"
+      ]
+    }
+  },
+  {
+    "source_id": "uba-electricity-carbon-2025",
+    "inventory_id": "uba-electricity-carbon-2025",
+    "product_id": "uba-electricity-carbon-2025",
+    "publisher": "Umweltbundesamt",
+    "title": "CO₂ emissions per kilowatt-hour of electricity in 2025",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.umweltbundesamt.de/themen/co2-emissionen-pro-kilowattstunde-strom-2025-nur",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "sfoe-electricity-2025",
+    "inventory_id": "sfoe-electricity-2025",
+    "product_id": "sfoe-electricity-2025",
+    "publisher": "Swiss Federal Office of Energy",
+    "title": "Swiss electricity balance 2025",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.seco.admin.ch/en/newnsb/YQtEZcK-D9fQ",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "sfoe-enstat-electricity-balance",
+    "inventory_id": "sfoe-enstat-electricity-balance",
+    "product_id": "sfoe-enstat-electricity-balance",
+    "publisher": "Swiss Federal Office of Energy",
+    "title": "ENSTAT: Elektrizitätsbilanz der Schweiz, Jahreswerte",
+    "edition_id": "ed-2026-11-20",
+    "edition_identified": true,
+    "url": "https://opendata.swiss/en/dataset/enstat-elektrizitatsbilanz-der-schweiz-jahreswerte",
+    "accessed_at": "2026-12-24",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 4
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-24",
+      "note": "Data do arquivo no servidor na coleta. O acervo guarda a linha de 2025 e o SHA-256. O total e as três participações coincidem com os do comunicado anterior.",
+      "evidence_urls": [
+        "https://opendata.swiss/en/dataset/enstat-elektrizitatsbilanz-der-schweiz-jahreswerte",
+        "https://www.bfe-ogd.ch/ogd32/ogd32_elektrizitaetbilanz_jahreswerte.csv"
+      ]
+    }
+  },
+  {
+    "source_id": "bgr-energy-data",
+    "inventory_id": "bgr-energy-data",
+    "product_id": "bgr-energy-data",
+    "publisher": "Bundesanstalt für Geowissenschaften und Rohstoffe",
+    "title": "Energy data",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.bgr.bund.de/DE/Themen/Energie/Produkte/Energiedaten/energiedaten_inhalt.html",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "comex-stat",
+    "inventory_id": "comex-stat",
+    "product_id": "comex-stat",
+    "publisher": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços",
+    "title": "Comex Stat — base de dados bruta",
+    "edition_id": "ed-2026-12-04",
+    "edition_identified": true,
+    "url": "https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/estatisticas/base-de-dados-bruta",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 3
+      },
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 1
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-22",
+      "note": "A API informa atualização em 04/12/2026, com dados até novembro de 2026. O acervo usa o ano de 2025 completo.",
+      "evidence_urls": [
+        "https://api-comexstat.mdic.gov.br/general/dates/updated"
+      ]
+    }
+  },
+  {
+    "source_id": "swissimpex",
+    "inventory_id": "swissimpex",
+    "product_id": "swissimpex",
+    "publisher": "Federal Office for Customs and Border Security",
+    "title": "SwissImpex foreign trade statistics",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://www.bazg.admin.ch/en/swiss-foreign-trade-statistics-database-opendata",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "cobalt-institute-market-report",
+    "inventory_id": "cobalt-institute-market-report",
+    "product_id": "cobalt-institute-market-report",
+    "publisher": "Cobalt Institute / Benchmark Mineral Intelligence",
+    "title": "Cobalt Market Report 2024",
+    "edition_id": "ed-2024",
+    "edition_identified": true,
+    "url": "https://www.cobaltinstitute.org/wp-content/uploads/2025/05/Cobalt-Market-Report-2024.pdf",
+    "accessed_at": "2026-09-14",
+    "uses": []
+  },
+  {
+    "source_id": "irenastat-power-capacity",
+    "inventory_id": "irenastat-power-capacity",
+    "product_id": "irenastat-power-capacity",
+    "publisher": "IRENA (International Renewable Energy Agency)",
+    "title": "Renewable Capacity Statistics 2026 (IRENASTAT)",
+    "edition_id": "ed-2026-h1",
+    "edition_identified": true,
+    "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+    "accessed_at": "2026-09-14",
+    "uses": [
+      {
+        "component": "values",
+        "where": "eletricidade/capacidade-solar",
+        "records": 163
+      },
+      {
+        "component": "values",
+        "where": "eletricidade/capacidade-eolica",
+        "records": 108
+      },
+      {
+        "component": "values",
+        "where": "eletricidade/capacidade-hidrica",
+        "records": 146
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-22",
+      "note": "A especificação da coleta registra a tabela Country_ELECCAP_2026_H1, que nomeia a edição. O site da IRENA não foi consultado nesta verificação, porque os termos vedam acesso automatizado.",
+      "evidence_urls": []
+    }
+  },
+  {
+    "source_id": "textile-exchange-mmr-2026",
+    "inventory_id": "textile-exchange-mmr-2026",
+    "product_id": "textile-exchange-mmr-2026",
+    "publisher": "Textile Exchange",
+    "title": "Materials Market Report 2026",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "contexto-global",
+        "records": 10
+      },
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "the-fiber-year-2026",
+    "inventory_id": "the-fiber-year-2026",
+    "product_id": "the-fiber-year-2026",
+    "publisher": "The Fiber Year GmbH",
+    "title": "The Fiber Year 2026",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://thefiberyear.com/wp-content/uploads/2026/05/ToC2026.pdf",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "cntac-ccfa-chemical-fiber-2025",
+    "inventory_id": "cntac-ccfa-chemical-fiber-2025",
+    "product_id": "cntac-ccfa-chemical-fiber-2025",
+    "publisher": "China National Textile and Apparel Council",
+    "title": "2025年中国化纤行业运行分析与2026年展望",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.cntac.org.cn/zixun/shuju/202603/t20260323_4408467.html",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 6
+      },
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 2
+      }
+    ]
+  },
+  {
+    "source_id": "acfif-chemical-fiber-industry",
+    "inventory_id": "acfif-chemical-fiber-industry",
+    "product_id": "acfif-chemical-fiber-industry",
+    "publisher": "Asian Chemical Fiber Industries Federation",
+    "title": "Asian chemical fiber industry statistics and conference materials",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://acfif.com/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "jcfa-chemical-fiber-trends-2025",
+    "inventory_id": "jcfa-chemical-fiber-trends-2025",
+    "product_id": "jcfa-chemical-fiber-trends-2025",
+    "publisher": "Japan Chemical Fibers Association",
+    "title": "内外の化繊工業の動向 — 2025年 年間",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.jcfa.gr.jp/home/wp-content/uploads/2026/05/%E5%8E%9F%E7%A8%BF%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9.pdf",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 12
+      },
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 3
+      }
+    ]
+  },
+  {
+    "source_id": "asfi-mmf-statistics-2025",
+    "inventory_id": "asfi-mmf-statistics-2025",
+    "product_id": "asfi-mmf-statistics-2025",
+    "publisher": "Association of Synthetic Fibre Industry",
+    "title": "Monthly Statistics Bulletin — October 2025",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://asfiindia.com/assets/Monthly%20Statistics%20Bulletin%20October%202025%20Final%2015.11.2025%20%2016.41.pdf",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 3
+      },
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 2
+      }
+    ]
+  },
+  {
+    "source_id": "asfi-mmf-statistics-2025",
+    "inventory_id": "asfi-mmf-statistics-2025",
+    "product_id": "asfi-mmf-statistics-2025",
+    "publisher": "Association of Synthetic Fibre Industry",
+    "title": "Monthly Statistics Bulletin — November 2026",
+    "edition_id": "ed-2026-11",
+    "edition_identified": true,
+    "url": "https://asfiindia.com/assets/Monthly-Statistics-Bulletin-November-2026-2.12.2026.pdf",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 2
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-22",
+      "note": "Boletim de novembro de 2026, usado no exercício 2025-26. O registro de fontes do acervo ainda aponta só para o boletim de outubro de 2025.",
+      "evidence_urls": [
+        "https://asfiindia.com/assets/Monthly-Statistics-Bulletin-November-2026-2.12.2026.pdf"
+      ]
+    }
+  },
+  {
+    "source_id": "matexil-annual-report-2023-24",
+    "inventory_id": "matexil-annual-report-2023-24",
+    "product_id": "matexil-annual-report-2023-24",
+    "publisher": "Manmade and Technical Textiles Export Promotion Council",
+    "title": "Annual Report 2023-24",
+    "edition_id": "ed-2023-24",
+    "edition_identified": true,
+    "url": "https://matexil.org/Files/337486323_325f1b0f51815d0b87a8365c8d4fef.pdf",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "un-comtrade",
+    "inventory_id": "un-comtrade",
+    "product_id": "un-comtrade",
+    "publisher": "United Nations Statistics Division",
+    "title": "UN Comtrade Database",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://comtradeplus.un.org/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "oec-baci",
+    "inventory_id": "oec-baci",
+    "product_id": "oec-baci",
+    "publisher": "Observatory of Economic Complexity / CEPII",
+    "title": "BACI harmonized international trade data",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://oec.world/",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "eurostat-prodcom-sold-2025",
+    "inventory_id": "eurostat-prodcom-sold-2025",
+    "product_id": "eurostat-prodcom-sold-2025",
+    "publisher": "Eurostat",
+    "title": "PRODCOM DS-059367 — Annual sold production (CPA 2.2)",
+    "edition_id": "ed-2026-12-15",
+    "edition_identified": true,
+    "url": "https://ec.europa.eu/eurostat/web/prodcom",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 7
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-22",
+      "note": "A API do Eurostat informa atualização em 15/12/2026, anterior à coleta de 22/12/2026. Ano de referência 2025.",
+      "evidence_urls": [
+        "https://ec.europa.eu/eurostat/databrowser/view/DS-059367/default/table"
+      ]
+    }
+  },
+  {
+    "source_id": "cepii-baci-hs22-202601",
+    "inventory_id": "cepii-baci-hs22-202601",
+    "product_id": "cepii-baci-hs22-202601",
+    "publisher": "CEPII",
+    "title": "BACI International Trade Database — HS 2022, version 202601",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "textile-exchange-mmr-2026-release",
+    "inventory_id": "textile-exchange-mmr-2026-release",
+    "product_id": "textile-exchange-mmr-2026-release",
+    "publisher": "Textile Exchange",
+    "title": "Materials Market Report 2026, public release summary",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://textileexchange.org/news/textile-exchanges-materials-benchmark-shows-promise-of-progress/",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "contexto-global",
+        "records": 2
+      }
+    ]
+  },
+  {
+    "source_id": "ccfa-polyester-filament-2025-public",
+    "inventory_id": "ccfa-polyester-filament-2025-public",
+    "product_id": "ccfa-polyester-filament-2025-public",
+    "publisher": "China Textile News / republicado por Sohu",
+    "title": "关注 | 多家上市公司发布业绩数据，化纤业一季度运行如何？",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.sohu.com/a/1012571543_121117446",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "ccfa-polyester-staple-2025-public",
+    "inventory_id": "ccfa-polyester-staple-2025-public",
+    "product_id": "ccfa-polyester-staple-2025-public",
+    "publisher": "China Textile News / republicado por Sina Finance",
+    "title": "原材料价格大幅波动，涤纶短纤企业如何应对？",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://finance.sina.com.cn/wm/2026-06-05/doc-iniakfhp1593392.shtml",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "textile-commissioner-mmf-2024-25",
+    "inventory_id": "textile-commissioner-mmf-2024-25",
+    "product_id": "textile-commissioner-mmf-2024-25",
+    "publisher": "Office of the Textile Commissioner, Ministry of Textiles, Government of India",
+    "title": "Capacity, Production Etc. of Man Made Fibre / Filament Yarn",
+    "edition_id": "ed-2024-25",
+    "edition_identified": true,
+    "url": "https://www.txcindia.gov.in/html/ecomicsection/Capacity,%20Production%20Etc.%20of%20Fibre%20%20Filament%20Yarn.pdf",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 5
+      },
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "japan-meti-estat-chemical-fibres",
+    "inventory_id": "japan-meti-estat-chemical-fibres",
+    "product_id": "japan-meti-estat-chemical-fibres",
+    "publisher": "Ministry of Economy, Trade and Industry, Japan",
+    "title": "生産動態統計年報 2025 — tabela h2daa, questionário 3010 (fibras químicas)",
+    "edition_id": "ed-anuario-2025",
+    "edition_identified": true,
+    "url": "https://www.meti.go.jp/statistics/tyo/seidou/result/ichiran/08_seidou.html",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 2
+      },
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 2
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-23",
+      "note": "Anuário de 2025, publicado em 30/06/2026, arquivo h2daa2025k.xlsx. As 24 observações mensais de 2025 coincidem com o arquivo. A planilha de 2024 não foi relida. SHA-256 do arquivo de 2025: b07a16cdf7b3b7d738bf4c13a6d235d68651156bc1a278b9360416d820eb8f1f.",
+      "evidence_urls": [
+        "https://www.meti.go.jp/statistics/tyo/seidou/result/ichiran/08_seidou.html"
+      ]
+    }
+  },
+  {
+    "source_id": "taiwan-moea-industrial-production-mmf",
+    "inventory_id": "taiwan-moea-industrial-production-mmf",
+    "product_id": "taiwan-moea-industrial-production-mmf",
+    "publisher": "Ministry of Economic Affairs, Taiwan — Department of Statistics",
+    "title": "Industrial Production, Shipment & Inventory Statistics Survey — Manufacture of Man-made Fibers",
+    "edition_id": "ed-nao-identificada",
+    "edition_identified": false,
+    "url": "https://service.moea.gov.tw/EE520/investigate/InvestigateDA.aspx?lang=E",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 2
+      }
+    ],
+    "identification": {
+      "basis": "unresolved",
+      "checked_at": "2026-12-23",
+      "note": "Consulta interativa contínua do MOEA, sem versão na página. O acervo não guardou data de consulta. Usada para verificar a classificação, sem valores. Decisão do responsável em 23/12/2026: manter sem identificação e bloqueada. A leitura dessa data não recupera a versão usada antes; um uso futuro de valores pede coleta nova, datada e preservada.",
+      "evidence_urls": [
+        "https://service.moea.gov.tw/EE520/investigate/InvestigateDA.aspx?lang=E"
+      ]
+    }
+  },
+  {
+    "source_id": "taiwan-moea-industrial-product-classification-revision-2026",
+    "inventory_id": "taiwan-moea-industrial-product-classification-revision-2026",
+    "product_id": "taiwan-moea-industrial-product-classification-revision-2026",
+    "publisher": "Ministry of Economic Affairs, Taiwan — Department of Statistics",
+    "title": "Draft revision of Industrial Product Classification — Recycled polyester staple",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://www.moea.gov.tw/MNS/populace/news/wHandNews_File.ashx?file_id=125824",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 2
+      }
+    ]
+  },
+  {
+    "source_id": "kcfa-chemical-fiber-handbook-2025",
+    "inventory_id": "kcfa-chemical-fiber-handbook-2025",
+    "product_id": "kcfa-chemical-fiber-handbook-2025",
+    "publisher": "Korea Chemical Fibers Association",
+    "title": "Chemical Fiber Handbook 2025 (화섬편람)",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://k-knowledge.kr/srch/read.jsp?id=273677055",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 2
+      }
+    ]
+  },
+  {
+    "source_id": "statista-kcfa-polyester-filament-historical",
+    "inventory_id": "statista-kcfa-polyester-filament-historical",
+    "product_id": "statista-kcfa-polyester-filament-historical",
+    "publisher": "Statista",
+    "title": "Production volume of polyester filament fibers in South Korea, 2010–2021",
+    "edition_id": "ed-2023-01-19",
+    "edition_identified": true,
+    "url": "https://www.statista.com/statistics/960668/south-korea-polyester-filament-fibers-production-volume/",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 2
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-22",
+      "note": "A página informa última atualização em 19/01/2023 e que a estatística não é mais mantida.",
+      "evidence_urls": [
+        "https://www.statista.com/statistics/960668/south-korea-polyester-filament-fibers-production-volume/"
+      ]
+    }
+  },
+  {
+    "source_id": "statista-kcfa-polyester-staple-historical",
+    "inventory_id": "statista-kcfa-polyester-staple-historical",
+    "product_id": "statista-kcfa-polyester-staple-historical",
+    "publisher": "Statista",
+    "title": "Production volume of polyester staple fibers in South Korea, 2010–2021",
+    "edition_id": "ed-2023-01-19",
+    "edition_identified": true,
+    "url": "https://www.statista.com/statistics/960675/south-korea-polyester-staple-fibers-production-volume/",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 2
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-22",
+      "note": "A página informa última atualização em 19/01/2023 e que a estatística não é mais mantida.",
+      "evidence_urls": [
+        "https://www.statista.com/statistics/960675/south-korea-polyester-staple-fibers-production-volume/"
+      ]
+    }
+  },
+  {
+    "source_id": "apr-sustainability-report-2025",
+    "inventory_id": "apr-sustainability-report-2025",
+    "product_id": "apr-sustainability-report-2025",
+    "publisher": "Asia Pacific Rayon",
+    "title": "Sustainability Report 2025 — Growing Value, Sustaining Progress",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.aprayon.com/en/media-english/articles/apr-releases-2025-sustainability-report-growing-value-sustaining-progress/",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "camada-industrial",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "lenzing-annual-report-2025-capacities",
+    "inventory_id": "lenzing-annual-report-2025-capacities",
+    "product_id": "lenzing-annual-report-2025-capacities",
+    "publisher": "Lenzing Group",
+    "title": "Annual and Sustainability Report 2025 — nominal capacities at 31 December 2025",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://reports.lenzing.com/annual-and-sustainability-report/2025/",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "values",
+        "where": "camada-industrial",
+        "records": 4
+      },
+      {
+        "component": "coordinates",
+        "where": "camada-industrial",
+        "records": 3
+      }
+    ]
+  },
+  {
+    "source_id": "canopy-hot-button-lenzing-2025",
+    "inventory_id": "canopy-hot-button-lenzing-2025",
+    "product_id": "canopy-hot-button-lenzing-2025",
+    "publisher": "Canopy",
+    "title": "Hot Button Report 2025 — Lenzing",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://canopyplanet.org/tools-and-resources/hot-button-report/2025/lenzing",
+    "accessed_at": null,
+    "uses": []
+  },
+  {
+    "source_id": "wikidata-pangkalan-kerinci-coordinate",
+    "inventory_id": "wikidata-pangkalan-kerinci-coordinate",
+    "product_id": "wikidata-pangkalan-kerinci-coordinate",
+    "publisher": "Wikidata",
+    "title": "Pangkalan Kerinci (Q7130963) — coordinate location",
+    "edition_id": "ed-rev-2531405576",
+    "edition_identified": true,
+    "url": "https://www.wikidata.org/w/index.php?title=Q7130963&oldid=2531405576",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "coordinates",
+        "where": "camada-industrial",
+        "records": 1
+      }
+    ],
+    "identification": {
+      "basis": "value_match",
+      "checked_at": "2026-12-22",
+      "note": "A revisão 2531405576, de 14/08/2026, vigorava quando a coordenada entrou no acervo em 01/10/2026 e traz a mesma localização. A revisão seguinte é de 12/12/2026.",
+      "evidence_urls": [
+        "https://www.wikidata.org/w/index.php?title=Q7130963&action=history"
+      ]
+    }
+  },
+  {
+    "source_id": "mapcarta-purwakarta-coordinate",
+    "inventory_id": "mapcarta-purwakarta-coordinate",
+    "product_id": "openstreetmap-node-3307637471",
+    "publisher": "Mapcarta / OpenStreetMap-derived locality reference",
+    "title": "Purwakarta — locality coordinate",
+    "edition_id": "ed-osm-3307637471-v13",
+    "edition_identified": true,
+    "url": "https://www.openstreetmap.org/node/3307637471/history",
+    "accessed_at": null,
+    "uses": [
+      {
+        "component": "coordinates",
+        "where": "camada-industrial",
+        "records": 1
+      }
+    ],
+    "identification": {
+      "basis": "value_match",
+      "checked_at": "2026-12-22",
+      "note": "A coordenada coincide, no arredondamento de quatro casas, com a versão 13 do nó 3307637471 do OpenStreetMap, de 19/08/2026. As versões anteriores e o Wikidata trazem outro ponto. A Mapcarta apenas a republica.",
+      "evidence_urls": [
+        "https://mapcarta.com/Purwakarta",
+        "https://api.openstreetmap.org/api/0.6/node/3307637471/history.json"
+      ]
+    }
+  },
+  {
+    "source_id": "usda-fas-cotton-wmt",
+    "inventory_id": "usda-fas-cotton-wmt",
+    "product_id": "usda-fas-cotton-wmt",
+    "publisher": "USDA Foreign Agricultural Service",
+    "title": "Cotton: World Markets and Trade, August 2026",
+    "edition_id": "ed-2026-08",
+    "edition_identified": true,
+    "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/08/cotton.pdf",
+    "accessed_at": "2026-09-01",
+    "uses": [
+      {
+        "component": "values",
+        "where": "algodao/producao",
+        "records": 64
+      },
+      {
+        "component": "values",
+        "where": "algodao/mill-use",
+        "records": 10
+      },
+      {
+        "component": "values",
+        "where": "algodao/exportacao",
+        "records": 7
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-30",
+      "note": "Circular de agosto de 2026, em PDF de 34 páginas, SHA-256 06b12fe7d958205be3a6bc42f5b0a11ab5186bbf5411ba9b998c8b88f48d50c6, conforme o cotejo no comentário 8232646546 da issue 7 do repositório anterior.",
+      "evidence_urls": [
+        "https://apps.fas.usda.gov/psdonline/circulars/2026/08/cotton.pdf"
+      ],
+      "value_check": {
+        "checked_at": "2026-12-30",
+        "compared": 78,
+        "matched": 78,
+        "note": "Cotejo com o PDF, com assistência do ChatGPT. Os outros três registros, de Angola, Bulgária e Iraque, entraram depois no acervo (32fe338), a partir da mesma Tabela 06A."
+      }
+    }
+  },
+  {
+    "source_id": "usda-fas-cotton-wmt",
+    "inventory_id": "usda-fas-cotton-wmt",
+    "product_id": "usda-fas-cotton-wmt",
+    "publisher": "USDA Foreign Agricultural Service",
+    "title": "Cotton: World Markets and Trade, December 2026",
+    "edition_id": "ed-2026-12",
+    "edition_identified": true,
+    "url": "https://fas-prod.azureedge.us/sites/default/files/2026-12/cotton.pdf",
+    "accessed_at": "2026-12-30",
+    "uses": [],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-30",
+      "note": "Circular de dezembro de 2026, SHA-256 0cf3bfa4a5c6c66a150facc723557bf641d759faefcb8ad74a4160c9f33b7249, informado pela frente D, registrado na decisão do responsável (comentário 8240363420) e recalculado pela frente A em 31/12/2026, sobre o arquivo baixado na conferência. A conferência do ano comercial e da revisão está no comentário 8240302563. Os dois são da issue 7 do repositório anterior.",
+      "evidence_urls": [
+        "https://fas-prod.azureedge.us/sites/default/files/2026-12/cotton.pdf"
+      ]
+    }
+  },
+  {
+    "source_id": "faostat-qcl",
+    "inventory_id": "faostat-qcl",
+    "product_id": "faostat-qcl",
+    "publisher": "FAO / FAOSTAT",
+    "title": "Crops and livestock products (QCL)",
+    "edition_id": "ed-2025-12-31",
+    "edition_identified": true,
+    "url": "https://www.fao.org/faostat/en/#data/QCL",
+    "accessed_at": "2026-09-01",
+    "uses": [
+      {
+        "component": "values",
+        "where": "la/producao",
+        "records": 4
+      },
+      {
+        "component": "values",
+        "where": "linho/producao",
+        "records": 16
+      },
+      {
+        "component": "values",
+        "where": "canhamo/producao",
+        "records": 13
+      },
+      {
+        "component": "values",
+        "where": "borracha-natural/producao",
+        "records": 12
+      }
+    ],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-22",
+      "note": "O catálogo e a base de downloads registram a revisão de 31/12/2025, anterior à coleta de 01/09/2026 e ainda vigente em 22/12/2026.",
+      "evidence_urls": [
+        "https://data.fao.org/catalog/iso/d24a448b-3b62-4c09-8c1d-4a39bb599876",
+        "https://bulks-faostat.fao.org/production/datasets_E.json"
+      ],
+      "value_check": {
+        "checked_at": "2026-12-22",
+        "compared": 45,
+        "matched": 45,
+        "note": "Conferência repetida no corte 0b14a77, incluindo o Brasil na lã (marca A). Os 45 registros coincidem na precisão do acervo. Marcas da FAO na fonte: 25 oficiais (A), 13 estimados (E), 2 imputados (I) e 5 de organização externa (X). Ver método e assinatura do arquivo em CURATION.md."
+      }
+    }
+  },
+  {
+    "source_id": "usgs-mcs-2026",
+    "inventory_id": "usgs-mcs-2026",
+    "product_id": "usgs-mcs-2026",
+    "publisher": "U.S. Geological Survey",
+    "title": "Mineral Commodity Summaries 2026 Data Release",
+    "edition_id": "ed-2026-pdf",
+    "edition_identified": true,
+    "url": "https://doi.org/10.5066/P1WKQ63T",
+    "accessed_at": "2026-12-23",
+    "uses": [
+      {
+        "component": "values",
+        "where": "litio/mineracao",
+        "records": 9
+      },
+      {
+        "component": "values",
+        "where": "cobalto/mineracao",
+        "records": 12
+      },
+      {
+        "component": "values",
+        "where": "grafite/mineracao",
+        "records": 18
+      },
+      {
+        "component": "values",
+        "where": "manganes/mineracao",
+        "records": 8
+      },
+      {
+        "component": "values",
+        "where": "niquel/mineracao",
+        "records": 9
+      },
+      {
+        "component": "values",
+        "where": "terras-raras/mineracao",
+        "records": 12
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-23",
+      "note": "Valores coletados dos PDFs. Coincidem com o conjunto de dados de DOI 10.5066/P1WKQ63T, que o acervo passou a citar em 521726a. A edição registrada é a do conjunto; o identificador ed-2026-pdf foi mantido.",
+      "evidence_urls": [
+        "https://doi.org/10.5066/P1WKQ63T"
+      ],
+      "value_check": {
+        "checked_at": "2026-12-23",
+        "compared": 68,
+        "matched": 68,
+        "note": "Comparação com o arquivo oficial baixado pelo responsável, SHA-256 582a0aa231aea53d8a97dc8d1cd3dfa5f885cf3760353e3d029d7f0ae4fbaaf5."
+      }
+    }
+  },
+  {
+    "source_id": "iea-gcmo-2025",
+    "inventory_id": "iea-gcmo-2025",
+    "product_id": "iea-gcmo-2025",
+    "publisher": "International Energy Agency",
+    "title": "Global Critical Minerals Outlook 2025",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "litio/refino",
+        "records": 6
+      },
+      {
+        "component": "values",
+        "where": "terras-raras/refino",
+        "records": 4
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-23",
+      "note": "PDF revisto em junho de 2025, tabelas do anexo, p. 296 e 304.",
+      "evidence_urls": [
+        "https://www.iea.org/reports/global-critical-minerals-outlook-2025"
+      ],
+      "value_check": {
+        "checked_at": "2026-12-23",
+        "compared": 10,
+        "matched": 10,
+        "note": "Comparação com o arquivo oficial baixado pelo responsável, SHA-256 278acd84c144c64023fbf2bb3c41206cd494081ec97c10ffed456f938f67687c."
+      }
+    }
+  },
+  {
+    "source_id": "energy-institute-statistical-review",
+    "inventory_id": "energy-institute-statistical-review",
+    "product_id": "energy-institute-statistical-review",
+    "publisher": "Energy Institute",
+    "title": "Statistical Review of World Energy 2025 (ano-base 2024)",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.energyinst.org/__data/assets/excel_doc/0008/1656215/EI-Stats-Review-ALL-data.xlsx",
+    "accessed_at": "2026-09-01",
+    "uses": [
+      {
+        "component": "values",
+        "where": "gas-natural/producao",
+        "records": 48
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-23",
+      "note": "A planilha se identifica como a do Statistical Review 2025.",
+      "evidence_urls": [
+        "https://www.energyinst.org/__data/assets/excel_doc/0008/1656215/EI-Stats-Review-ALL-data.xlsx"
+      ],
+      "value_check": {
+        "checked_at": "2026-12-23",
+        "compared": 48,
+        "matched": 48,
+        "note": "Comparação com o arquivo oficial baixado pelo responsável, SHA-256 b50e7cb2964e3a73b0ea63838a99d1775cca18545dd702c26083a4488f205d63. O cotejo cobriu também os 50 valores de petróleo, que saíram do acervo em 30/12/2026."
+      }
+    }
+  },
+  {
+    "source_id": "energy-institute-statistical-review",
+    "inventory_id": "energy-institute-statistical-review",
+    "product_id": "energy-institute-statistical-review",
+    "publisher": "Energy Institute",
+    "title": "Statistical Review of World Energy 2026 (ano-base 2025)",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://www.energyinst.org/statistical-review/resources-and-data-downloads",
+    "accessed_at": "2026-09-01",
+    "uses": [
+      {
+        "component": "values",
+        "where": "carvao/producao",
+        "records": 33
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-23",
+      "note": "A planilha se identifica como a do Statistical Review 2026.",
+      "evidence_urls": [
+        "https://www.energyinst.org/statistical-review/resources-and-data-downloads"
+      ],
+      "value_check": {
+        "checked_at": "2026-12-23",
+        "compared": 33,
+        "matched": 33,
+        "note": "Comparação com o arquivo oficial baixado pelo responsável, SHA-256 ec12a2bb8b56a44080d71d3847b25135fbe1991600c7d1437e12dbdea11b111a."
+      }
+    }
+  },
+  {
+    "source_id": "owid-electricity-mix",
+    "inventory_id": "owid-electricity-mix",
+    "product_id": "owid-electricity-mix",
+    "publisher": "Our World in Data",
+    "title": "Electricity generation (electricity mix)",
+    "edition_id": "ed-2026-06-30",
+    "edition_identified": true,
+    "url": "https://ourworldindata.org/grapher/electricity-mix",
+    "accessed_at": "2026-09-01",
+    "uses": [],
+    "identification": {
+      "basis": "version_in_force",
+      "checked_at": "2026-12-22",
+      "note": "Os metadados do indicador 1295558 registram atualização em 30/06/2026, anterior à coleta de 01/09/2026, e a próxima em 30/06/2027. Alimentou a geração elétrica do acervo até 22/12/2026, com 44 valores conferidos com a fonte. A camada passou para a Ember no commit 220d2f1.",
+      "evidence_urls": [
+        "https://ourworldindata.org/grapher/electricity-mix.metadata.json"
+      ]
+    }
+  },
+  {
+    "source_id": "ember-yearly-electricity",
+    "inventory_id": "ember-yearly-electricity",
+    "product_id": "ember-yearly-electricity",
+    "publisher": "Ember",
+    "title": "Yearly Electricity Data, edição de 1º de dezembro de 2026",
+    "edition_id": "ed-2026-12-01",
+    "edition_identified": true,
+    "url": "https://ember-energy.org/data/yearly-electricity-data/",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "eletricidade/geracao",
+        "records": 92
+      },
+      {
+        "component": "values",
+        "where": "eletricidade/intensidade-carbono",
+        "records": 92
+      },
+      {
+        "component": "values",
+        "where": "eletricidade/renovaveis",
+        "records": 92
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-22",
+      "note": "A página e o servidor indicam 01/12/2026. A base muda duas vezes por mês e não guarda versões anteriores, então o acervo mantém o recorte dos 95 países com valor de 2025 e o SHA-256 do arquivo original.",
+      "evidence_urls": [
+        "https://ember-energy.org/data/yearly-electricity-data/",
+        "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv"
+      ],
+      "value_check": {
+        "checked_at": "2026-12-22",
+        "compared": 276,
+        "matched": 276,
+        "note": "Os 92 valores de geração total (commit 220d2f1) são idênticos aos do CSV. No recorte original, todas as 184 observações de intensidade e participação com geometria coincidem com o CSV. Nessas camadas do acervo, 182 são idênticas e duas têm ajuste. Para Etiópia e Islândia em 2025, a razão entre geração renovável e total em TWh confirma 100% no mapa. Preservar o percentual original na tabela e explicar a razão. Ver D07.md."
+      }
+    }
+  },
+  {
+    "source_id": "abrafas-estatisticas-anuais-2025",
+    "inventory_id": "abrafas-estatisticas-anuais-2025",
+    "product_id": "abrafas-estatisticas-anuais-2025",
+    "publisher": "ABRAFAS",
+    "title": "Estatísticas anuais, planilhas de 2003 a 2025",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://www.abrafas.org.br/estatisticas-anuais",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 8
+      },
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "ibge-pia-produto-2024",
+    "inventory_id": "ibge-pia-produto-2024",
+    "product_id": "ibge-pia-produto-2024",
+    "publisher": "IBGE",
+    "title": "Pesquisa Industrial Anual, Produto 2024 (SIDRA, tabela 10476)",
+    "edition_id": "ed-2024",
+    "edition_identified": true,
+    "url": "https://sidra.ibge.gov.br/tabela/10476",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 5
+      },
+      {
+        "component": "audit",
+        "where": "auditorias-de-comparabilidade",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "abipet-censo-reciclagem-pet-2024",
+    "inventory_id": "abipet-censo-reciclagem-pet-2024",
+    "product_id": "abipet-censo-reciclagem-pet-2024",
+    "publisher": "ABIPET",
+    "title": "13º Censo da Reciclagem de PET no Brasil",
+    "edition_id": "ed-13",
+    "edition_identified": true,
+    "url": "https://abipet.org.br/wp-content/uploads/2025/05/Abipet-Factsheet-13o-Censo-final.pdf",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 2
+      }
+    ]
+  },
+  {
+    "source_id": "conab-safra-graos-2026-27-3",
+    "inventory_id": "conab-safra-graos-2026-27-3",
+    "product_id": "conab-safra-graos-2026-27-3",
+    "publisher": "Conab",
+    "title": "Acompanhamento da safra brasileira de grãos, 3º levantamento 2026/27",
+    "edition_id": "ed-2026-27-lev-3",
+    "edition_identified": true,
+    "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27/e-book_boletim-de-safras-3o-levantamento_2026.pdf",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "ibge-pam-2025",
+    "inventory_id": "ibge-pam-2025",
+    "product_id": "ibge-pam-2025",
+    "publisher": "IBGE",
+    "title": "Produção Agrícola Municipal 2025, SIDRA tabelas 1612 e 1613",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://sidra.ibge.gov.br/pesquisa/pam/tabelas",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 2
+      }
+    ]
+  },
+  {
+    "source_id": "ibge-pevs-2025",
+    "inventory_id": "ibge-pevs-2025",
+    "product_id": "ibge-pevs-2025",
+    "publisher": "IBGE",
+    "title": "Produção da Extração Vegetal e da Silvicultura 2025, SIDRA tabela 289",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://sidra.ibge.gov.br/tabela/289",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "ibge-ppm-2025",
+    "inventory_id": "ibge-ppm-2025",
+    "product_id": "ibge-ppm-2025",
+    "publisher": "IBGE",
+    "title": "Pesquisa da Pecuária Municipal 2025, SIDRA tabela 74",
+    "edition_id": "ed-2025",
+    "edition_identified": true,
+    "url": "https://sidra.ibge.gov.br/tabela/74",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 1
+      }
+    ]
+  },
+  {
+    "source_id": "anm-sumario-mineral-2026",
+    "inventory_id": "anm-sumario-mineral-2026",
+    "product_id": "anm-sumario-mineral-2026",
+    "publisher": "Agência Nacional de Mineração",
+    "title": "Sumário Mineral Brasileiro 2026 — ano-base 2025",
+    "edition_id": "ed-2026",
+    "edition_identified": true,
+    "url": "https://www.gov.br/anm/pt-br/assuntos/economia-mineral/publicacoes/sumario-mineral/sumario-mineral-brasileiro-2026/sumario-mineral-2026-pt-completo-compactado.pdf",
+    "accessed_at": "2026-12-22",
+    "uses": [
+      {
+        "component": "values",
+        "where": "detalhes-nacionais",
+        "records": 6
+      }
+    ]
+  },
+  {
+    "source_id": "usgs-myb-cobalt-2023",
+    "inventory_id": "usgs-myb-cobalt-2023",
+    "product_id": "usgs-myb-cobalt-2023",
+    "publisher": "U.S. Geological Survey",
+    "title": "Minerals Yearbook 2023, Cobalt, tabela 8",
+    "edition_id": "ed-2023",
+    "edition_identified": true,
+    "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-cobalt.pdf",
+    "accessed_at": "2026-12-29",
+    "uses": [
+      {
+        "component": "values",
+        "where": "cobalto/refino",
+        "records": 15
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-24",
+      "note": "Volume anual de 2023, nomeado no título e no endereço. A tabela considera informação até setembro de 2024.",
+      "evidence_urls": [
+        "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-cobalt.pdf"
+      ]
+    }
+  },
+  {
+    "source_id": "eia-international-crude-oil",
+    "inventory_id": "eia-international-crude-oil",
+    "product_id": "eia-international-crude-oil",
+    "publisher": "U.S. Energy Information Administration",
+    "title": "International Energy Statistics, petróleo bruto e condensado",
+    "edition_id": "ed-2026-12-18",
+    "edition_identified": true,
+    "url": "https://www.eia.gov/international/data/",
+    "accessed_at": "2026-12-30",
+    "uses": [
+      {
+        "component": "values",
+        "where": "petroleo/producao",
+        "records": 97
+      }
+    ],
+    "identification": {
+      "basis": "named_edition",
+      "checked_at": "2026-12-24",
+      "note": "Arquivo petroleum_annual.csv da atualização de 18/12/2026, SHA-256 73893d16d3e25eff9e9b42fc7317c35d8428b76c997aff173d651fb60c38bbd5.",
+      "evidence_urls": [
+        "https://www.eia.gov/international/data/"
+      ]
+    }
+  }
+]

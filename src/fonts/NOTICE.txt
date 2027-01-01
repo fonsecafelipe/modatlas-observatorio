@@ -1,0 +1,21 @@
+Fontes tipográficas desta página
+
+Cada arquivo embutido é um recorte, só com os caracteres usados, e por isso recebeu outro nome.
+
+SIL Open Font License 1.1
+
+- ModAtlas Logo, recorte de WDXL Lubrifont SC.
+  Copyright 2025 The WDXL Lubrifont Project Authors (https://github.com/NightFurySL2001/WD-XL-font)
+  Copyright 2018-2020 The ZCOOL QingKe HuangYou Project Authors (https://www.github.com/googlefonts/zcool-qingke-huangyou)
+- ModAtlas Texto, recorte de Saira.
+  Copyright 2020 The Saira Project Authors (https://github.com/Omnibus-Type/Saira)
+- ModAtlas Titulo, recorte de Saira Condensed, e ModAtlas Rotulo, recorte de Saira Extra Condensed.
+  Copyright 2016 The Saira Project Authors (omnibus.type@gmail.com), with reserved font name "Saira".
+
+Ubuntu Font Licence 1.0
+
+- Ubuntu Mono derivative ModAtlas, recorte de Ubuntu Mono.
+  Copyright 2011 Canonical Ltd. Licensed under the Ubuntu Font Licence 1.0.
+  Ubuntu and Canonical are registered trademarks of Canonical Ltd.
+
+Os textos das duas licenças seguem abaixo. Elas valem para as fontes, não para o conteúdo da página.

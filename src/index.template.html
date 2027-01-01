@@ -1,0 +1,410 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Felipe Fonseca -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only AND CC-BY-NC-SA-4.0 -->
+<!-- Vale para este modelo. A página montada reúne partes com outras licenças, descritas em Licenças e privacidade. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!-- politica-de-conteudo -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Observatório para ensino e pesquisa em Moda. Demonstração com dados fictícios.">
+<link rel="icon" href="data:,">
+<title>{{TITLE}}</title>
+<!-- previa-de-link -->
+<style>{{STYLES}}</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- icones-de-recursos -->
+    <symbol id="icon-badge-proxy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.5" stroke-dasharray="2.2 3"/>
+    </symbol>
+    <symbol id="icon-badge-audited" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 19 6v5.5c0 4.6-3 7.7-7 8.5-4-.8-7-3.9-7-8.5V6l7-3Z"/>
+      <path d="M9 12.2 11.2 14.4 15.3 10"/>
+    </symbol>
+    <symbol id="icon-badge-provenance-complete" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 3.5h9l3 3V20a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V4a.5.5 0 0 1 .5-.5Z"/>
+      <path d="M9 12 11 14l4-4.5"/>
+    </symbol>
+    <symbol id="icon-badge-provenance-partial" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 3.5h9l3 3V20a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V4a.5.5 0 0 1 .5-.5Z" stroke-dasharray="2.4 2.6"/>
+      <path d="M12 9v4.5"/><circle cx="12" cy="16.3" r=".2" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-badge-warning" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.5 21 19.5H3L12 3.5Z"/><path d="M12 10v4.2"/><circle cx="12" cy="16.8" r=".2" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-layers-add" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 21 8l-9 5-9-5 9-5Z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/>
+    </symbol>
+    <symbol id="icon-scale-absolute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 19V13M11 19V9M17 19V5"/>
+    </symbol>
+    <symbol id="icon-scale-relative" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.5"/><path d="M12 3.5A8.5 8.5 0 0 1 20.5 12H12V3.5Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-dock-country" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.3" r="2.3"/>
+    </symbol>
+    <symbol id="icon-dock-source" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9.5h8M8 13h8M8 16.5h5"/>
+    </symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.9" r=".6" class="cheio"/></symbol>
+    <symbol id="i-chev-down" viewBox="0 0 24 24"><path d="M6.5 9.5l5.5 5.5 5.5-5.5"/></symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="M9.5 6.5l5.5 5.5-5.5 5.5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M8.5 11V8.5a3.5 3.5 0 0 1 7 0V11"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 4l8.5 4.5L12 13 3.5 8.5z"/><path d="M3.5 12.5L12 17l8.5-4.5"/><path d="M3.5 16.2L12 20.7l8.5-4.5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".6" class="cheio"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 19.5v-6M10 19.5v-11M15 19.5v-8M20 19.5V6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+    <pattern id="pat-dots" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" class="pat-bg"/><circle cx="2" cy="2" r="0.8" class="pat-ink"/></pattern>
+    <pattern id="pat-diagonal" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" class="pat-bg"/><rect width="1.2" height="4" class="pat-ink"/></pattern>
+    <pattern id="pat-cross" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" class="pat-bg"/><rect width="1" height="5" class="pat-ink"/><rect width="5" height="1" class="pat-ink"/></pattern>
+    <pattern id="pat-horizontal" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" class="pat-bg"/><rect width="4" height="1.2" class="pat-ink"/></pattern>
+  </defs>
+</svg>
+
+<p class="load-failure" id="loadFailure" role="status">ModAtlas precisa de JavaScript para abrir o mapa. Ative o JavaScript e recarregue a página.</p>
+<script>
+{
+  const notice = document.getElementById('loadFailure');
+  notice.textContent = 'Carregando o mapa do ModAtlas…';
+  document.addEventListener('DOMContentLoaded', () => {
+    if (!notice.hidden) notice.textContent = 'O mapa não carregou. Recarregue a página ou use um navegador atualizado.';
+  }, { once: true });
+}
+</script>
+<div class="demo-notice" role="status">Demonstração: dados fictícios, não usar em pesquisa</div>
+<header class="atlas-head">
+  <a class="brand" href="#explorar">ModAtlas<small>Observatório para ensino e pesquisa em Moda</small></a>
+  <nav id="spaces" aria-label="Principal">
+    <a href="#explorar"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg>Explorar</a><a href="#aprender"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v15M3 4h5c2 0 4 1 4 3 0-2 2-3 4-3h5v15h-5c-2 0-4 1-4 2 0-1-2-2-4-2H3z"/></svg>Aprender</a><a href="#sobre"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></svg>Sobre</a>
+  </nav>
+  <span class="language" lang="pt-BR">PT</span>
+  <button id="accessButton" aria-haspopup="dialog" aria-controls="accessDialog">Acessibilidade</button>
+  <button id="helpButton" aria-controls="helpDialog">Ajuda</button>
+</header>
+<main id="workspace" tabindex="-1" aria-label="Explorar">
+  <h1 class="visually-hidden">Explorar</h1>
+  <section id="stage" aria-label="Mapa e tabela">
+    <div class="tools">
+      <div class="toolgroup" id="compose">
+        <button id="themes" aria-controls="resourceRail" aria-expanded="false"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>Temas</button>
+        <span id="intro">Escolha um tema para começar.</span>
+        <button id="addLayerButton"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="12" height="12" rx="2"/><rect x="9" y="9" width="12" height="12" rx="2"/></svg>Cruzar com outro tema</button>
+        <button id="compareStagesButton"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16M6 12h3M15 12h3"/></svg>Comparar etapas</button>
+      </div>
+      <div class="toolgroup" id="display">
+        <div class="switch"><button id="showMap"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg>Mapa</button><button id="showTable"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg>Tabela</button></div>
+        <button id="analyze"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M13 16V8M18 16V5"/></svg>Análise</button>
+        <button id="clearView"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg>Limpar</button>
+        <button id="shareButton" aria-haspopup="dialog"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8 11 7.8-4.5M8 13l7.8 4.5"/></svg><span class="share-label">Compartilhar<span class="share-more"> e citar</span></span></button>
+      </div>
+    </div>
+    <div id="resourceHint" role="status" hidden></div>
+    <span id="viewStatus" class="visually-hidden" role="status"></span>
+    <div id="lessonReturn" hidden><button id="backCard">← Voltar ao card</button><button id="resume">Retomar o mapa anterior</button></div>
+    <div id="compareBar" hidden></div>
+    <div class="map-skip"><button id="skipMap" type="button" hidden>Pular o mapa e abrir a tabela</button></div>
+      <div class="map-canvas" id="mapCanvas" data-transition="none">
+        <div class="map-card" id="primaryMapCard">
+          <div class="map-card-head" id="primaryMapCaption" hidden></div>
+          <div class="map-wrap" id="primaryMapWrap">
+            {{MAP}}
+          </div>
+        </div>
+        <div class="map-card comparison-map" id="comparisonMapMount" hidden></div>
+      </div>
+
+    <div class="card2 tooltip" id="tooltip" aria-hidden="true"></div>
+    <section id="tableView" hidden><input type="search" id="countrySearch" aria-label="Buscar país ou instalação" placeholder="Buscar país ou instalação"><span id="tableSearchStatus" class="visually-hidden" role="status" aria-atomic="true"></span><div id="rows"></div></section>
+    <div class="map-credit"><span id="layerAnnouncer" aria-live="polite"></span><span>Base: Natural Earth</span></div>
+  </section>
+  <aside id="reading" aria-label="Temas e leitura">
+    <button id="handle">Abrir</button>
+    <div id="tabs"><button data-tab="topics">Temas</button><button data-tab="legend">Legenda</button><button data-tab="analysis">Análise</button></div>
+    <section id="resourceRail" aria-label="Temas" hidden>
+      <div class="search-head">
+        <strong id="intent"></strong>
+        <div><input id="query" type="search" aria-label="Buscar tema ou indicador" placeholder="Buscar tema ou indicador"><button id="closeTopics">Fechar</button></div>
+        <div id="axes"></div>
+      </div>
+      <div id="resourceGroups"></div><div id="preview"></div>
+    </section>
+    <div id="readBody">
+      <div id="legend"></div>
+      <div id="phoneActions"></div>
+      <section id="analysisPanel" hidden><h2>Análise</h2><div id="analysisGrid"></div></section>
+    </div>
+  </aside>
+</main>
+<!-- Textos de docs/LEARN-CARDS.md, conferidos em tests/learn-cards.test.mjs. -->
+<section class="editorial" id="learn" tabindex="-1" hidden><div id="lessons">
+<header class="lessons-intro"><h1>Aprender</h1><p class="lessons-sub">Cinco perguntas para investigar no mapa</p>
+  <p>Cada card parte de uma pergunta e leva a uma vista já montada no Explorar, que você pode alterar. As sugestões para a aula ficam no próprio card.</p>
+  <p id="lessonsNote">Com dados fictícios, as vistas mostram como o atlas funciona e não respondem às perguntas.</p></header>
+<article><div class="lesson-head"><h2 id="lesson1">Quem planta o algodão e quem o transforma em fio?</h2><p>Compara duas etapas: produção agrícola e consumo industrial</p>
+  <p class="lesson-soon" hidden>Em preparação</p></div>
+  <div class="lesson-body"><div><p>Quando a indústria já estava consolidada, o algodão que abastecia as fábricas de tecido era produzido por pessoas escravizadas. Para os pesquisadores Deivison Faustino e Walter Lippold (2023, p. 133), esse vínculo faz parte de uma história comum entre capitalismo, colonialismo e racismo, na qual a violência colonial se renova a cada etapa da economia.</p><p>Hoje, o algodão pode passar por vários países antes de virar roupa. Depois da colheita, a fibra é separada da semente e recebe o nome de pluma. Na fiação, a pluma vira fio. A vista põe lado a lado os países que produzem o algodão e os que o consomem na indústria, sobretudo na fiação.</p>
+  <button data-view="?layers=algodao:producao:absolute&amp;mode=stages&amp;compare=producao,mill-use" aria-describedby="lesson1">Abrir vista →</button>
+  <details><summary>Para conduzir em aula</summary><p>Localizem o Brasil e o Vietnã nos dois mapas e descrevam a posição de cada um. Depois, acrescentem os Estados Unidos. A primeira explicação ainda se sustenta?</p></details>
+  <details><summary>Outra vista</summary><p>Procure no Explorar as matérias que estão na etiqueta da sua roupa.</p></details>
+  <details><summary>Ao ler</summary><p>No consumo industrial, poucos países aparecem individualizados, e os demais estão em um agregado. O mapa mostra quantidades por país. As condições de trabalho em cada etapa precisam ser buscadas em outras fontes.</p></details>
+  <details><summary>Referências</summary><ul><li>FAUSTINO, Deivison; LIPPOLD, Walter. Que humano é esse das humanidades digitais? Por uma crítica hacker-fanoniana ao fardo do nerd branco. <b>Revista de Teoria da História</b>, v. 26, n. 1, p. 120-143, 2023. DOI: 10.5216/rth.v26i1.76256.</li></ul></details></div></div></article>
+<article><div class="lesson-head"><h2 id="lesson2">Por onde passa o cobalto antes de chegar à bateria?</h2><p>Compara duas etapas: mineração e refino</p>
+  <p class="lesson-soon" hidden>Em preparação</p></div>
+  <div class="lesson-body"><div><p>O cobalto é um metal usado em baterias recarregáveis, como as de celulares, relógios e fones, objetos que também compõem a aparência de quem os usa. Depois de extraído em minas, ele passa pelo refino, etapa que retira as impurezas e o prepara para a indústria.</p><p>Os pesquisadores Deivison Faustino e Walter Lippold (2023, p. 129) lembram que os programas de computador dependem de equipamentos, feitos com matérias-primas cuja extração carrega a violência da mineração. A vista põe lado a lado os países que extraem o cobalto e os que o refinam.</p>
+  <button data-view="?layers=cobalto:mineracao:absolute&amp;mode=stages&amp;compare=mineracao,refino" aria-describedby="lesson2">Abrir vista →</button>
+  <details><summary>Para conduzir em aula</summary><p>Escolham um aparelho que trazem consigo e anotem de que imaginam que ele é feito. Localizem no mapa a extração e o refino do cobalto. Depois, procurem no site do fabricante o que ele informa sobre a origem dos minerais e o que deixa de fora.</p></details>
+  <details><summary>Outra vista</summary><p>Troque o cobalto por outro mineral e veja se as posições dos países se repetem.</p></details>
+  <details><summary>Ao ler</summary><p>As etapas vêm de fontes e anos diferentes. Um país ausente da tabela pode extrair ou refinar em pequena quantidade. O mapa não mostra as condições de trabalho nas minas.</p></details>
+  <details><summary>Referências</summary><ul><li>FAUSTINO, Deivison; LIPPOLD, Walter. Que humano é esse das humanidades digitais? Por uma crítica hacker-fanoniana ao fardo do nerd branco. <b>Revista de Teoria da História</b>, v. 26, n. 1, p. 120-143, 2023. DOI: 10.5216/rth.v26i1.76256.</li></ul></details></div></div></article>
+<article><div class="lesson-head"><h2 id="lesson3">O que a roupa de poliéster tem a ver com o petróleo?</h2><p>Cruza dois temas: petróleo e gás natural</p>
+  <p class="lesson-soon" hidden>Em preparação</p></div>
+  <div class="lesson-body"><div><p>O poliéster é uma fibra sintética feita com derivados de petróleo e de gás natural (International Energy Agency, 2018, p. 28). Ele aparece em camisetas, roupas esportivas e forros, sozinho ou misturado a outras fibras. Como o petróleo e o gás também movem transportes, indústrias e usinas, a etiqueta de uma roupa leva a uma disputa maior, que envolve quem produz energia, quem depende dela e quem controla sua passagem.</p><p>A vista mostra em cores a produção de petróleo e, em hachuras, a de gás natural.</p>
+  <button data-view="?layers=petroleo:producao:absolute,gas-natural:producao:absolute" aria-describedby="lesson3">Abrir vista →</button>
+  <details><summary>Para conduzir em aula</summary><p>Procurem poliéster nas etiquetas da turma. Depois, escolham um conflito, como os que envolvem Rússia e Ucrânia ou os Estados Unidos com Irã, Venezuela ou Cuba. Localizem os países no mapa e pesquisem em mais de um veículo: que papel a energia tem nesse conflito e que outros motivos aparecem?</p></details>
+  <details><summary>Outra vista</summary><p>Troque o gás natural pela geração de eletricidade e veja se os países que mais produzem petróleo são também os que mais geram energia elétrica.</p></details>
+  <details><summary>Ao ler</summary><p>Os números retratam um único período e não mostram mudanças posteriores. O mapa traz a produção, sem reservas, rotas ou vendas. País sem cor está sem informação individual na fonte, e isso não significa produção zero. O atlas ainda não tem um mapa do poliéster.</p></details>
+  <details><summary>Referências</summary><ul><li>INTERNATIONAL ENERGY AGENCY. <b>The future of petrochemicals</b>: towards more sustainable plastics and fertilisers. Paris: IEA, 2018. Disponível em: https://www.iea.org/reports/the-future-of-petrochemicals. Acesso em: 23 dez. 2026.</li></ul></details></div></div></article>
+<article><div class="lesson-head"><h2 id="lesson4">O que acontece quando poucos países concentram as terras-raras?</h2><p>Compara duas etapas: mineração e refino</p>
+  <p class="lesson-soon" hidden>Em preparação</p></div>
+  <div class="lesson-body"><div><p>Terras-raras são um grupo de 17 elementos químicos usados, entre outras coisas, nos ímãs pequenos e potentes de fones, alto-falantes e motores. O nome engana, já que vários deles são relativamente comuns na crosta terrestre. O difícil é encontrá-los em concentração que compense a extração e separar uns dos outros, porque são quimicamente muito parecidos (Science History Institute, [2026?]).</p><p>A vista põe lado a lado os países que extraem as terras-raras e os que fazem a separação e o refino. Quando poucos países reúnem essas etapas, os demais dependem deles para fabricar aparelhos. Os pesquisadores Deivison Faustino e Walter Lippold (2023, p. 129) falam em uma "partilha do mundo por potências tecnológicas" ao tratar do colonialismo digital.</p>
+  <button data-view="?layers=terras-raras:mineracao:absolute&amp;mode=stages&amp;compare=mineracao,refino" aria-describedby="lesson4">Abrir vista →</button>
+  <details><summary>Para conduzir em aula</summary><p>Contem quantos países aparecem em cada etapa e vejam quais estão nas duas. Depois, procurem uma notícia recente sobre terras-raras e respondam: quem precisa delas, quem pode restringir a venda e o que isso tem a ver com os aparelhos que a turma usa?</p></details>
+  <details><summary>Outra vista</summary><p>Volte ao algodão e compare quem concentra as etapas em cada cadeia.</p></details>
+  <details><summary>Ao ler</summary><p>A extração soma todas as terras-raras, enquanto o refino conta só as usadas em ímãs, por isso as quantidades das duas etapas não se comparam diretamente. As etapas também vêm de fontes e anos diferentes.</p></details>
+  <details><summary>Referências</summary><ul><li>FAUSTINO, Deivison; LIPPOLD, Walter. Que humano é esse das humanidades digitais? Por uma crítica hacker-fanoniana ao fardo do nerd branco. <b>Revista de Teoria da História</b>, v. 26, n. 1, p. 120-143, 2023. DOI: 10.5216/rth.v26i1.76256.</li><li>SCIENCE HISTORY INSTITUTE. <b>Science of rare earth elements</b>. [Philadelphia]: Science History Institute, [2026?]. Disponível em: https://sciencehistory.org/education/classroom-activities/role-playing-games/case-of-rare-earth-elements/science/. Acesso em: 23 dez. 2026.</li></ul></details></div></div></article>
+<article><div class="lesson-head"><h2 id="lesson5">Que eletricidade sustenta o digital em cada país?</h2><p>Cruza dois temas: carvão e intensidade de carbono da eletricidade</p>
+  <p class="lesson-soon" hidden>Em preparação</p></div>
+  <div class="lesson-body"><div><p>Enviar uma foto, assistir a um vídeo ou pedir uma imagem à inteligência artificial consome eletricidade, tanto no aparelho quanto nos centros de dados que guardam e processam a informação. A artista e ensaísta Hito Steyerl (2025, cap. 7) relaciona essa rede digital aos combustíveis fósseis. Um de seus exemplos é o Cazaquistão, onde a eletricidade barata atraiu a mineração de criptomoedas, atividade que mantém muitos computadores ligados sem parar e cujo consumo levou a crises de falta de energia.</p><p>A vista mostra em cores a produção de carvão, um combustível fóssil. As hachuras indicam a intensidade de carbono da eletricidade, ou seja, quanto gás de efeito estufa é emitido para gerar cada quilowatt-hora.</p>
+  <button data-view="?layers=carvao:producao:absolute,eletricidade:intensidade-carbono:absolute" aria-describedby="lesson5">Abrir vista →</button>
+  <details><summary>Para conduzir em aula</summary><p>Comparem o Cazaquistão com o Brasil e procurem no Explorar a participação das fontes renováveis em cada um. O que uma emissão baixa deixa de mostrar sobre os territórios onde a energia é gerada, como as áreas alagadas por hidrelétricas?</p></details>
+  <details><summary>Outra vista</summary><p>Troque o carvão por outra fonte de energia e procure o que muda.</p></details>
+  <details><summary>Ao ler</summary><p>A intensidade de carbono é a média da rede elétrica do país. Parte do carvão produzido pode ser exportada ou ter outros usos. O mapa não traz o consumo de centros de dados nem o da criptomineração.</p></details>
+  <details><summary>Referências</summary><ul><li>STEYERL, Hito. <b>Meio quente</b>: as imagens na era do calor. Tradução de André Albert. São Paulo: Ubu Editora, 2025.</li></ul></details></div></div></article>
+</div></section>
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+<aside class="country-panel" id="countryPanel" aria-label="Perfil do país" aria-hidden="true">
+  <div class="drawer-head">
+    <div>
+      <p class="eyebrow">Perfil do país</p>
+      <h2 id="countryDrawerTitle">Território</h2>
+    </div>
+    <button class="icon-button" id="countryCloseButton" type="button" aria-label="Fechar perfil">×</button>
+  </div>
+  <div class="active-country-summary" id="activeCountrySummary"></div>
+  <div id="countryContent"></div>
+</aside>
+
+
+
+<dialog class="modal" id="accessDialog" aria-labelledby="accessTitle">
+  <div class="dialog-head">
+    <h2 id="accessTitle">Acessibilidade</h2>
+    <button type="button" data-close-dialog="accessDialog">Fechar</button>
+  </div>
+  <div class="dialog-body">
+    <p>As escolhas valem até recarregar ou fechar a página.</p>
+    <label class="access-option">
+      <input type="checkbox" name="contrast" autocomplete="off" aria-labelledby="contrastName" aria-describedby="contrastHelp">
+      <span><strong id="contrastName">Alto contraste</strong><span id="contrastHelp">Reforça textos, bordas e controles. As escalas de cor dos dados não mudam.</span></span>
+    </label>
+    <label class="access-option">
+      <input type="checkbox" name="focusMode" autocomplete="off" aria-labelledby="focusName" aria-describedby="focusHelp">
+      <span><strong id="focusName">Modo foco</strong><span id="focusHelp">Contorna a área onde está o foco e desativa animações e transições.</span></span>
+    </label>
+    <fieldset class="pattern-options" aria-describedby="patternHelp">
+      <legend>Padrão da segunda camada</legend>
+      <label><input type="radio" name="overlayPattern" value="diagonal" checked autocomplete="off"><i aria-hidden="true"></i>Diagonais</label>
+      <label><input type="radio" name="overlayPattern" value="horizontal" autocomplete="off"><i aria-hidden="true"></i>Horizontais</label>
+      <p id="patternHelp">Linhas mais próximas indicam valores maiores. A última faixa usa linhas cruzadas. O contorno indica zero. Veja os demais estados na tabela.</p>
+    </fieldset>
+  </div>
+</dialog>
+
+<dialog class="modal help-dialog" id="helpDialog" aria-labelledby="helpTitle">
+  <div class="dialog-head">
+    <div>
+      <p class="eyebrow">Ajuda</p>
+      <h2 id="helpTitle">Como ler o atlas</h2>
+    </div>
+    <button class="icon-button" type="button" data-close-dialog="helpDialog" aria-label="Fechar ajuda">×</button>
+  </div>
+  <div class="dialog-body">
+    <p>Abra <strong>Temas</strong> e busque um tema ou indicador. Use a tabela para localizar um país. No celular, abra a aba Legenda para trocar ou remover camadas.</p>
+    <p><strong>Cruzar camadas</strong> sobrepõe até dois recursos no mesmo mapa: a camada principal usa cor e a secundária usa padrões. As escalas são independentes e nunca são somadas.</p>
+    <p>Em <strong>Acessibilidade</strong>, escolha linhas diagonais ou horizontais para a segunda camada. Linhas mais próximas indicam valores maiores, a última faixa usa linhas cruzadas e o contorno indica zero. Veja os demais estados na tabela.</p>
+    <p><strong>Comparar</strong> coloca lado a lado dois mapas do mesmo tema, com etapas ou indicadores diferentes. Cada mapa tem a própria escala.</p>
+    <p>Anos, unidades e coberturas variam entre camadas. Ausência de dado não significa zero. Clique em um país para ver os valores dele. Use a <strong>Ficha</strong> da camada para consultar fonte, cobertura e método.</p>
+    <p id="pointsHelp" hidden>Nos mapas de instalações, clique em um marcador para ver os dados de cada uma. A tabela também as lista.</p>
+  </div>
+</dialog>
+
+<dialog class="modal" id="shareDialog" aria-labelledby="shareTitle" data-app="{{APP_INFO}}">
+  <div class="dialog-head">
+    <h2 id="shareTitle">Compartilhar e citar</h2>
+    <button class="icon-button" type="button" data-close-dialog="shareDialog" aria-label="Fechar">×</button>
+  </div>
+  <p id="shareStatus" class="visually-hidden" role="status"></p>
+  <div class="dialog-body" id="shareContent"></div>
+</dialog>
+
+<dialog class="modal layer-info-dialog" id="layerInfoDialog" aria-labelledby="layerInfoTitle">
+  <div class="dialog-head">
+    <div>
+      <p class="eyebrow">Rastreabilidade</p>
+      <h2 id="layerInfoTitle">Ficha da camada</h2>
+    </div>
+    <button class="icon-button" type="button" data-close-dialog="layerInfoDialog" aria-label="Fechar ficha">×</button>
+  </div>
+  <div class="dialog-layer-switch" id="layerInfoSwitch"></div>
+  <div class="dialog-body layer-meta" id="metaPanel"></div>
+</dialog>
+
+<dialog class="modal industrial-site-dialog" id="industrialSiteDialog" aria-labelledby="industrialSiteTitle">
+  <div class="dialog-head">
+    <div>
+      <p class="eyebrow">Evidência industrial localizada</p>
+      <h2 id="industrialSiteTitle">Instalação industrial</h2>
+    </div>
+    <button class="icon-button" type="button" data-close-dialog="industrialSiteDialog" aria-label="Fechar instalação">×</button>
+  </div>
+  <div class="dialog-body layer-meta industrial-site-body" id="industrialSiteContent"></div>
+</dialog>
+
+<section class="editorial page" id="about" tabindex="-1" hidden>
+<header class="page-head"><div>
+<h1>Sobre o ModAtlas</h1>
+<section class="about-section" id="sobre-observatorio" tabindex="-1">
+  <h2>O observatório</h2>
+  <p>O ModAtlas é um observatório para ensino e pesquisa em Moda, concebido por Felipe Fonseca, inspirado pela disciplina Moda e Cultura da Dataficação, ministrada pela Profa. Dra. Suzana Avelar na Universidade de São Paulo (USP), que cursou como aluno especial. No mapa, cada pessoa monta a própria vista para investigar relações materiais, energéticas, territoriais e comerciais da produção têxtil. O projeto é independente, sem vínculo institucional com a universidade.</p>
+</section>
+</div></header>
+<div class="page-body">
+<nav class="toc" aria-label="Seções de Sobre"><ol>
+  <li><a href="#sobre-observatorio">O observatório</a></li>
+  <li><a href="#sobre-fundamentacao">Fundamentação teórica</a></li>
+  <li><a href="#sobre-metodologia">Metodologia e limites</a></li>
+  <li><a href="#sobre-fontes">Fontes</a></li>
+  <li><a href="#sobre-acessibilidade">Acessibilidade</a></li>
+  <li><a href="#sobre-desenvolvimento">Desenvolvimento e transparência</a></li>
+  <li><a href="#sobre-citacao">Autoria e citação</a></li>
+  <li class="toc-page"><a href="#licencas">Licenças e privacidade</a></li>
+</ol></nav>
+<div>
+<section class="about-section" id="sobre-fundamentacao" tabindex="-1">
+  <h2>Fundamentação teórica</h2>
+  <p>Dataficação é a tradução da vida em informação que computadores processam, como acontece com uma compra, um trajeto ou uma curtida. O pesquisador André Lemos (2021, p. 196) observa que esse processo também consome minério e energia da natureza, usados para fabricar os equipamentos e manter em funcionamento a infraestrutura digital.</p>
+  <p>Os pesquisadores Deivison Faustino e Walter Lippold (2023, p. 129) situam a extração de minérios no colonialismo digital, que a combina com a tecnologia concentrada nos países centrais, a extração de informações sobre as pessoas e o racismo reproduzido por sistemas digitais. A partir dessas leituras, o ModAtlas reúne fibras, minerais e energia para investigar de que matérias e territórios a Moda depende, tanto na roupa quanto nos aparelhos e nas redes por onde ela circula.</p>
+  <ul class="about-refs"><li>FAUSTINO, Deivison; LIPPOLD, Walter. Que humano é esse das humanidades digitais? Por uma crítica hacker-fanoniana ao fardo do nerd branco. <b>Revista de Teoria da História</b>, v. 26, n. 1, p. 120-143, 2023. DOI: 10.5216/rth.v26i1.76256.</li><li>LEMOS, André. Dataficação da vida. <b>Civitas: Revista de Ciências Sociais</b>, [Porto Alegre], v. 21, n. 2, p. 193-202, ago. 2021. DOI: 10.15448/1984-7289.2021.2.39638.</li></ul>
+</section>
+
+<section class="about-section" id="sobre-metodologia" tabindex="-1">
+  <h2>Metodologia e limites</h2>
+  <p>Cada camada do mapa mostra um indicador, com unidade, período, fonte e cobertura descritos em sua ficha. Quando duas camadas aparecem juntas, os valores não se somam, já que cada uma tem a própria medida e a própria escala. Um país sem cor não tem valor próprio nesta camada, o que não equivale a zero. Ele pode estar somado em “Outros”, quando a fonte usa esse agregado.</p>
+  <p>Como os indicadores de energia se referem ao país inteiro, eles não medem o consumo da Moda, de uma fábrica ou de uma peça. O mapa tampouco rastreia o caminho de um produto ou demonstra que uma camada seja causa da outra.</p>
+</section>
+
+<section class="about-section" id="sobre-fontes" tabindex="-1">
+  <h2>Fontes</h2>
+  <p>Todos os números desta versão são fictícios e foram criados para testar a interface, por isso não descrevem países ou instalações reais. As fontes reais estão em conferência de direitos e serão incorporadas à medida que forem autorizadas.</p>
+</section>
+
+<section class="about-section" id="sobre-acessibilidade" tabindex="-1">
+  <h2>Acessibilidade</h2>
+  <p>A meta é atender às Diretrizes de Acessibilidade para Conteúdo Web (WCAG) 2.2, no nível AA. A página funciona pelo teclado, respeita a preferência por menos movimento, combina cores com hachuras e oferece em tabela os valores do mapa. O botão Acessibilidade reúne o alto contraste, o modo foco e a direção das linhas da segunda camada. A página já foi testada em um iPhone. Relatos de dificuldade e sugestões são bem-vindos em <a href="mailto:modatlas.observatorio@gmail.com">modatlas.observatorio@gmail.com</a>.</p>
+</section>
+
+<section class="about-section" id="sobre-desenvolvimento" tabindex="-1">
+  <h2>Desenvolvimento e transparência</h2>
+  <p>Agentes de inteligência artificial (IA) auxiliam na programação, na documentação, na conferência de fontes e na redação dos textos, enquanto as decisões cabem ao responsável pelo projeto. Os ícones também foram feitos com IA, sob orientação dele.</p>
+</section>
+
+<section class="about-section" id="sobre-citacao" tabindex="-1">
+  <h2>Autoria e citação</h2>
+  <p>Felipe Fonseca (ORCID 0000-0003-2130-9739) responde pela concepção, pela pesquisa e pelo desenvolvimento. Por trazer números fictícios, esta versão não deve ser citada como fonte.</p>
+</section>
+</div></div>
+<footer class="page-foot">
+  <div class="authorship" id="autoria">
+    <p class="authorship-work">ModAtlas · Observatório para ensino e pesquisa em Moda</p>
+    <p class="authorship-role">Concepção, pesquisa e desenvolvimento</p>
+    <p class="authorship-name"><a href="http://lattes.cnpq.br/3002618607056833" target="_blank" rel="noopener">Felipe Fonseca</a> · <a href="https://orcid.org/0000-0003-2130-9739" target="_blank" rel="noopener">ORCID</a> · 2026</p>
+    <p class="authorship-contact">contato: <a href="mailto:modatlas.observatorio@gmail.com">modatlas.observatorio@gmail.com</a></p>
+  </div>
+  <p><a href="#licencas">Licenças e privacidade</a></p>
+</footer>
+</section>
+
+<section class="editorial page" id="legal" tabindex="-1" hidden>
+<header class="page-head"><div>
+<p><a href="#sobre">← Sobre o ModAtlas</a></p>
+<h1>Licenças e privacidade</h1>
+</div></header>
+<div class="page-body">
+<nav class="toc" aria-label="Seções de Licenças e privacidade"><ol>
+  <li><a href="#licencas-codigo">Código, textos e dados</a></li>
+  <li><a href="#licencas-mapa">Mapa e limites territoriais</a></li>
+  <li><a href="#licencas-nomes">Nomes de países</a></li>
+  <li><a href="#licencas-fontes">Fontes tipográficas</a></li>
+  <li><a href="#licencas-uso">Uso dos dados</a></li>
+  <li><a href="#licencas-privacidade">Privacidade</a></li>
+</ol></nav>
+<div>
+<section class="about-section" id="licencas-codigo" tabindex="-1">
+  <h2>Código, textos e dados</h2>
+  <p>O <a href="https://github.com/fonsecafelipe/modatlas-observatorio" target="_blank" rel="noopener">código</a> é distribuído sob a licença <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener">AGPL-3.0-only</a>, e os textos e dados próprios, sob a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Dados de terceiros, mapa e fontes tipográficas seguem as licenças de origem. O nome ModAtlas e seu logotipo ficam fora dessas licenças.</p>
+</section>
+
+<section class="about-section" id="licencas-mapa" tabindex="-1">
+  <h2>Mapa e limites territoriais</h2>
+  <p>A base cartográfica é do Natural Earth, em domínio público e na escala 1:50 milhões (versão 5.1.2). O ModAtlas simplifica os contornos na vista mundial e usa o traçado completo ao ampliar. Os limites aproximados seguem em geral o controle de fato e não expressam posição sobre soberania ou reconhecimento internacional.</p>
+</section>
+
+<section class="about-section" id="licencas-nomes" tabindex="-1">
+  <h2>Nomes de países</h2>
+  <p>Parte dos nomes de países e territórios em português vem do Unicode CLDR, versão 48. O aviso de direitos e a licença, em inglês, estão a seguir.</p>
+  <details class="font-credits" id="nomes-de-paises">
+    <summary>Nomes de países e licença</summary>
+  </details>
+</section>
+
+<section class="about-section" id="licencas-fontes" tabindex="-1">
+  <h2>Fontes tipográficas</h2>
+  <details class="font-credits" id="fontes-tipograficas">
+    <summary>Fontes tipográficas e licenças</summary>
+  </details>
+</section>
+
+<section class="about-section" id="licencas-uso" tabindex="-1">
+  <h2>Uso dos dados</h2>
+  <p>Os dados se destinam ao ensino e à pesquisa. Para decisões que dependam deles, consulte a fonte indicada na ficha.</p>
+</section>
+
+<section class="about-section" id="licencas-privacidade" tabindex="-1">
+  <h2>Privacidade</h2>
+  <p>O ModAtlas não usa cookies, não pede cadastro e não acompanha a navegação de quem visita a página. As escolhas feitas no mapa ficam no próprio endereço da página, para que a vista possa ser compartilhada.</p>
+  <p>Como acontece em qualquer site, o servidor recebe o endereço IP de quem acessa, para poder entregar a página, mas não mantém registro das visitas. Só um erro técnico ou uma tentativa de acesso bloqueada pode deixar esse endereço nos registros de manutenção, que são substituídos com o tempo. Quem escreve ao projeto informa nome e e-mail, usados apenas para responder. O servidor é alugado de uma empresa de hospedagem, e as mensagens chegam pelo Gmail.</p>
+  <p>Felipe Fonseca responde por esses dados, conforme a Lei Geral de Proteção de Dados (LGPD). Pedidos de acesso, correção ou exclusão podem ser enviados a <a href="mailto:modatlas.observatorio@gmail.com">modatlas.observatorio@gmail.com</a>.</p>
+</section>
+</div></div>
+<footer class="page-foot">
+  <div class="authorship">
+    <p class="authorship-work">ModAtlas · Observatório para ensino e pesquisa em Moda</p>
+    <p class="authorship-role">Concepção, pesquisa e desenvolvimento</p>
+    <p class="authorship-name"><a href="http://lattes.cnpq.br/3002618607056833" target="_blank" rel="noopener">Felipe Fonseca</a> · <a href="https://orcid.org/0000-0003-2130-9739" target="_blank" rel="noopener">ORCID</a> · 2026</p>
+    <p class="authorship-contact">contato: <a href="mailto:modatlas.observatorio@gmail.com">modatlas.observatorio@gmail.com</a></p>
+  </div>
+  <p><a href="#sobre">Sobre o ModAtlas</a></p>
+</footer>
+</section>
+<script>window.__ATLAS_DATA__={{DATA}};</script>
+<script>{{APP}}</script>
+<!-- Textos longos de licença: vêm depois do programa, para não atrasar a abertura, e vão para Licenças e privacidade quando o documento termina de chegar. -->
+<div hidden data-license="nomes-de-paises"><pre class="font-license" lang="en">{{CLDR_LICENSE}}</pre></div>
+<div hidden data-license="fontes-tipograficas"><pre class="font-license">{{FONT_LICENSES}}</pre></div>
+</body>
+</html>
