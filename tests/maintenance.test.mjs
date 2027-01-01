@@ -22,7 +22,7 @@ function fakeGitHub() {
     else Object.assign(issue, body);
   };
   const run = async (r, today) => { state.now = today; const a = plan(r, today, await readAlerts(request, 'x/y')); await applyActions(request, 'x/y', a); return a.map(x => x.type); };
-  return { issues, run, reply: date => issues.at(-1).replies.push({ user: { type: 'User' }, created_at: date + 'T12:00:00Z', body: 'Em análise' }) };
+  return { issues, run, reply: (date, author_association = 'OWNER', type = 'User') => issues.at(-1).replies.push({ user: { type }, author_association, created_at: date + 'T12:00:00Z', body: 'Em análise' }) };
 }
 
 test('registro aceita estreia e verificação com evidência e recusa o resto', () => {
@@ -65,12 +65,24 @@ test('sem resposta, vai ao substituto e depois à curadoria, sem retroceder', as
   assert.deepEqual(await g.run(record(), '2027-02-01'), []);
 });
 
-test('resposta humana reinicia o prazo', async () => {
+test('resposta de quem mantém o projeto reinicia o prazo', async () => {
   const g = fakeGitHub();
   await g.run(record(), '2027-01-15');
   g.reply('2027-01-20');
   assert.deepEqual(await g.run(record(), '2027-01-26'), []);
   assert.deepEqual(await g.run(record(), '2027-01-27'), ['update']);
+});
+
+test('comentário de quem não mantém o projeto não adia o alerta', async () => {
+  const waits = async (...who) => {
+    const g = fakeGitHub();
+    await g.run(record(), '2027-01-15');
+    g.reply('2027-01-20', ...who);
+    return !(await g.run(record(), '2027-01-22')).length;
+  };
+  for (const who of ['OWNER', 'MEMBER', 'COLLABORATOR']) assert.equal(await waits(who), true, who);
+  for (const who of ['CONTRIBUTOR', 'FIRST_TIME_CONTRIBUTOR', 'FIRST_TIMER', 'MANNEQUIN', 'NONE', null]) assert.equal(await waits(who), false, String(who));
+  assert.equal(await waits('COLLABORATOR', 'Bot'), false, 'robô com acesso');
 });
 
 test('registro ausente ou inválido gera alerta, e pacote encerrado não', () => {

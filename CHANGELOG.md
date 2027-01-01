@@ -3,6 +3,7 @@
 Os números de issues e PRs citados nos documentos e no código até a abertura, como #74, são do repositório anterior, que é privado. Não correspondem às issues deste repositório. Os commits citados até a abertura também são de lá.
 
 ## Não publicado
+- No alerta de manutenção, só o comentário de quem mantém o projeto reinicia o prazo. Antes, o de qualquer pessoa adiava o encaminhamento. A página não muda.
 - O README leva à página do ModAtlas, diz que os dados dela são reais e separa a demonstração, que usa números inventados. A política de citação registra os depósitos e a release. A página não muda.
 
 ## 1.0.0 · 01/01/2027
