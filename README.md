@@ -2,9 +2,11 @@
 
 O ModAtlas é um observatório para ensino e pesquisa em Moda. Reúne mapas, dados e documentação sobre as cadeias de produção e os territórios em que elas operam.
 
-Dados reais com direitos abertos ficam em `packages/` ([regras](docs/DATA-GOVERNANCE.md#onde-ficam-os-dados-reais--decisão-15)). O primeiro é o de eletricidade, da Ember, e o segundo, o de algodão, do USDA. Cada edição só vai ao ar com [autorização](docs/HOSPEDAGEM.md#autorização) do responsável.
+**O ModAtlas está em https://modatlas.duckdns.org/.** A edição no ar usa dados reais: eletricidade, da Ember, e algodão, do USDA, com a fonte indicada em cada mapa.
 
-**A demonstração é fictícia: os números, as medidas industriais e os exemplos dela são inventados.** Não use o HTML de demonstração para pesquisa, citação, divulgação pública ou análise sobre países ou instalações reais.
+Os dados reais, com direitos abertos, ficam em `packages/` ([regras](docs/DATA-GOVERNANCE.md#onde-ficam-os-dados-reais--decisão-15)). Cada edição só vai ao ar com [autorização](docs/HOSPEDAGEM.md#autorização) do responsável.
+
+**Para quem programa:** o código também gera uma demonstração com números inventados, para testes. Não a use em pesquisa, citação ou análise.
 
 ## Origem deste repositório
 

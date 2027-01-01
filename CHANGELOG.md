@@ -3,6 +3,9 @@
 Os números de issues e PRs citados nos documentos e no código até a abertura, como #74, são do repositório anterior, que é privado. Não correspondem às issues deste repositório. Os commits citados até a abertura também são de lá.
 
 ## Não publicado
+- O README leva à página do ModAtlas, diz que os dados dela são reais e separa a demonstração, que usa números inventados. A política de citação registra os depósitos e a release. A página não muda.
+
+## 1.0.0 · 01/01/2027
 - A versão da abertura da edição `eletricidade-2025-algodao-2025-26` está autorizada para a saída web (#10). O responsável autorizou em 01/01/2027, depois do CI do GitHub na `main`. Mudança na página, nos dados ou nos componentes pede nova autorização.
 - O endereço do repositório na página e na citação passa a `fonsecafelipe/modatlas-observatorio` (#122). O responsável decidiu em 01/01/2027 criar o repositório público com esse nome e manter o atual privado.
 - `SECURITY.md` diz como avisar uma falha de segurança sem abrir issue pública (#47). Texto aprovado pelo responsável em 01/01/2027. A página não muda.
