@@ -10,6 +10,8 @@ const DAY = 864e5;
 const marker = id => `<!-- modatlas-maintenance:${id} -->`;
 const stageMark = (stage, due) => `<!-- modatlas-stage:${stage}:${due} -->`;
 export const ALERT_AUTHOR = 'github-actions[bot]';
+// Em repositório público, qualquer pessoa comenta. Só quem mantém o projeto reinicia o prazo.
+const MAINTAINERS = ['OWNER', 'MEMBER', 'COLLABORATOR'];
 
 export function recordErrors(record, packageId) {
   const errors = [], bad = (when, code) => { if (when) errors.push(code); };
@@ -71,7 +73,7 @@ export async function readAlerts(request, repo) {
       const replies = [];
       for (let p = 1; i.comments > (p - 1) * 100; p++) replies.push(...await request('GET', `/repos/${repo}/issues/${i.number}/comments?per_page=100&page=${p}`));
       found.push({ number: i.number, body: i.body, author: i.user.login, created_at: i.created_at,
-        last_reply: replies.filter(c => c.user.type !== 'Bot').map(c => c.created_at).sort().at(-1) ?? null });
+        last_reply: replies.filter(c => c.user?.type !== 'Bot' && MAINTAINERS.includes(c.author_association)).map(c => c.created_at).sort().at(-1) ?? null });
     }
     if (rows.length < 100) return found;
   }

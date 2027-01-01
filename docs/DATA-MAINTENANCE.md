@@ -225,7 +225,7 @@ npm run maintenance:check -- --today=2027-01-15
 O workflow [maintenance.yml](../.github/workflows/maintenance.yml) roda às segundas-feiras. Ele **só abre issues quando a variável de repositório `MAINTENANCE_ISSUES` vale `true`**. Sem ela, apenas mostra o que faria.
 
 - Cada pacote vencido, sem registro ou com registro inválido tem uma única issue aberta.
-- Após sete dias sem resposta, a issue passa à equipe substituta. Após mais sete, à curadoria transversal. Um comentário de uma pessoa reinicia o prazo.
+- Após sete dias sem resposta, a issue passa à equipe substituta. Após mais sete, à curadoria transversal. Um comentário de quem mantém o projeto (dono, membro ou colaborador do repositório) reinicia o prazo. O de outra pessoa, não.
 - Quando a nova data chega à `main`, a issue é encerrada.
 - A automação nunca aprova, integra ou altera pacotes.
 
