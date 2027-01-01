@@ -2,7 +2,7 @@
 
 Identificadores estáveis de planejamento; issues detalham aceitação e evidências. Não duplicar tarefas já concluídas. O marco e a prioridade de cada issue estão no GitHub ([desenho](superpowers/specs/2026-12-23-marcos-e-frentes-design.md)). Nas entregas criadas desde 23/12/2026, a coluna Sprint traz o marco.
 
-Os números da coluna Issue são do repositório anterior. As issues recriadas aqui têm outros números e mantêm o código da primeira coluna no título.
+Os números da coluna Issue são do repositório anterior. As issues recriadas aqui têm outros números e mantêm o código da primeira coluna no título. São elas: LIC-01 [#6](https://github.com/fonsecafelipe/modatlas-observatorio/issues/6), CIT-01 [#1](https://github.com/fonsecafelipe/modatlas-observatorio/issues/1), I18N-01 [#2](https://github.com/fonsecafelipe/modatlas-observatorio/issues/2), FLOW-01 [#3](https://github.com/fonsecafelipe/modatlas-observatorio/issues/3), TIME-01 [#4](https://github.com/fonsecafelipe/modatlas-observatorio/issues/4), DATA-01 [#5](https://github.com/fonsecafelipe/modatlas-observatorio/issues/5), DATA-02 [#7](https://github.com/fonsecafelipe/modatlas-observatorio/issues/7), DATA-03 [#8](https://github.com/fonsecafelipe/modatlas-observatorio/issues/8), DATA-01/D06 [#12](https://github.com/fonsecafelipe/modatlas-observatorio/issues/12).
 
 | ID | Issue | Sprint | Entrega | Dependência |
 |---|---|---|---|---|
