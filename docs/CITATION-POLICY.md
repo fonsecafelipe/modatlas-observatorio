@@ -2,7 +2,7 @@
 
 22/12/2026 · Issue #10 do repositório anterior · [Licenciamento](licensing/LICENSING.md) · [Plano de engenharia](DATA-ENGINEERING.md) · [Decisões pendentes](PENDING-DECISIONS.md)
 
-Política aprovada pelo responsável em 23/12/2026 (decisão 27), preparada com assistência de IA. **Nenhuma release nem depósito foi publicado**, e cada um continua dependendo de autorização expressa. A aplicação depende da #8 e da #9.
+Política aprovada pelo responsável em 23/12/2026 (decisão 27), preparada com assistência de IA. **A release 1.0.0 e os dois primeiros depósitos saíram em 01/01/2027.** Cada novo depósito ou release pede autorização expressa. A aplicação depende da #8 e da #9.
 
 ## Autoria
 
@@ -104,7 +104,9 @@ Cada edição de dados terá metadados próprios, com título, autoria, versão,
 
 ## Antes da release · 31/12/2026
 
-Nenhuma release, tag ou depósito foi publicado. O responsável criou a conta no Zenodo e reservou os dois DOIs em 31/12/2026.
+> Registro anterior à abertura. Em 01/01/2027, o responsável publicou os depósitos do [software](https://doi.org/10.5281/zenodo.25842007) e dos [dados](https://doi.org/10.5281/zenodo.25842570) e autorizou a [release 1.0.0](https://github.com/fonsecafelipe/modatlas-observatorio/releases/tag/v1.0.0).
+
+O responsável criou a conta no Zenodo e reservou os dois DOIs em 31/12/2026.
 
 **Situação.** O `CITATION.cff` tem autoria com ORCID, versão igual à do `package.json` e licença. A última validação registrada contra o esquema é de 24/12/2026 (#159), e a frase de `message` mudou em 30/12/2026, então falta validar de novo. **Na versão da abertura** ele passa a 1.0.0, com `url`, `abstract` e `keywords`. Como o arquivo entra nos resumos da página, essa versão pede nova autorização. O `doi` já traz o número reservado, e `date-released`, o dia da abertura, 01/01/2027. O `url`, o `abstract` e as `keywords` não mudam nada visível na página. A versão muda a citação do software, a citação da vista e o rodapé da imagem exportada. O `package.json` acompanha a versão e não entra na página.
 
